@@ -92,7 +92,7 @@ Google weights profiles with real imagery. Upload from the repo:
 |---|---|
 | Logo | `assets/icon-512.png` (the VC mark, 512×512) |
 | Cover | `assets/og.png` (2400×1260) |
-| Work | any of `assets/work/*.webp` — Aeroterra, Por El Deporte, SpatioTerra, BMG Kids, Champy's, The Grove read best |
+| Work | any of `assets/work/*.webp` — EduViola, The Mindful Network, AulaGIS and FC Noise lead the portfolio |
 
 ## 8. Verification
 

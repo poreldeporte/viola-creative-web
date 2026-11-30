@@ -1,58 +1,130 @@
 [
  {
-  "slug": "aeroterra-usa",
-  "name": "Aeroterra USA",
-  "client": "Aeroterra",
-  "kicker": "GIS · PLATFORM",
-  "sector": "Geospatial software",
+  "slug": "eduviola",
+  "name": "EduViola",
+  "kicker": "LEARNING PLATFORM",
+  "sector": "E-learning software",
   "services": [
+   "Product design",
+   "Platform engineering",
+   "Learning management software"
+  ],
+  "paragraphs": [
+   "EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.",
+   "We built the tools on both sides of a course. An instructor can write a lesson, add video or a quiz, schedule a live class and arrange courses into a learning path. Learners can pick up where they left off and earn a certificate. The organization chooses the branding and manages enrollment and progress.",
+   "AulaGIS runs its ArcGIS academy on EduViola. Its instructors publish courses in Spanish for people who work with maps and geographic data. Visitors to aulagis.com see the academy’s own identity, catalog and learning paths."
+  ],
+  "pullQuote": "A provider can teach the same course in several client academies, each with its own seats and access.",
+  "oneLiner": "Branded academies for teams and training providers",
+  "url": "https://eduviola.com/",
+  "host": "eduviola.com",
+  "start": "a learning platform project",
+  "img": "assets/work/eduviola.webp",
+  "mobile": "assets/work/m/eduviola.webp",
+  "phone": "assets/work/phone/eduviola.webp",
+  "alt": "EduViola academy platform homepage with an illustrated open book",
+  "cardText": "E-learning software for organizations and the clients they train",
+  "related": {
+   "label": "CLIENT ACADEMY",
+   "slug": "aulagis"
+  },
+  "screen": {
+   "src": "assets/work/eduviola-editor.webp",
+   "width": 1440,
+   "height": 1000,
+   "caption": "The course editor. An instructor builds a GIS lesson inside an example academy."
+  }
+ },
+ {
+  "slug": "the-mindful-network",
+  "name": "The Mindful Network",
+  "client": "The Mindful Network",
+  "kicker": "DIRECTORY",
+  "sector": "Mental health directory",
+  "services": [
+   "Product strategy",
    "Information architecture",
    "Web platform",
    "Design system",
-   "Editorial and content design"
+   "Content design"
   ],
   "paragraphs": [
-   "Everything happens somewhere, and almost nothing is filed that way. A water utility knows how many kilometres of main it owns without knowing which stretch is failing. An energy company holds decades of survey data in formats nobody opens. Geographic information systems have answered this for decades, but the category still reads as specialist equipment: a back room of cartographers, a licence list running to well over a hundred names. The capability has been there all along. Getting at it is the difficult part.",
-   "Aeroterra is the authorised Esri distributor for Argentina and Uruguay, licensing and supporting the ArcGIS platform across both markets. The site carries the whole of it: ArcGIS Online, Pro and Enterprise, the server extensions, the field apps used to collect data offline, the developer APIs and the data catalogues. Alongside them sit two products Aeroterra builds itself (SmartLIS for cadastral administration, Yacimiento Virtual for oil-field planning). Two regional editions, Argentine and Uruguayan, run from one structure.",
-   "The organising idea is to teach before selling. A primer on what GIS actually is sits at the top level of the site, not buried in a resources tab, and covers mapping, spatial analysis, data management and communication. Industry comes next: water, mining, oil and gas, telecoms, public safety, each carrying an account of a working deployment. Only then the catalogue, grouped the way the platform is bought rather than alphabetised. The typography stays plain; the contact form routes by sector, organisation type and interest."
+   "Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.",
+   "Visitors can search by insurance, language, specialty and age. A counselor can go straight to the student resources. A Spanish-speaking family can open a filtered list of providers, see who offers virtual visits and check which plans a practice accepts.",
+   "The directory puts a provider’s contact details beside the facts a family needs to decide whom to call. Crisis contacts are visible from the homepage, alongside a separate path for caregivers looking for support."
   ],
-  "pullQuote": "The organising idea is to teach before selling.",
-  "oneLiner": "Esri's platform in Argentina and Uruguay",
-  "url": "https://aeroterra.com/",
-  "host": "aeroterra.com",
-  "start": "a GIS platform project",
-  "img": "assets/work/aeroterra.webp",
-  "mobile": "assets/work/m/aeroterra.webp",
-  "alt": "Aeroterra USA geospatial platform",
-  "phone": "assets/work/phone/aeroterra.webp"
+  "pullQuote": "A family can check age range, language and insurance before making the first call.",
+  "oneLiner": "Find local care by insurance, language and specialty",
+  "url": "https://themindfulnetwork.com/",
+  "host": "themindfulnetwork.com",
+  "start": "a directory project",
+  "img": "assets/work/mindfulnetwork.webp",
+  "mobile": "assets/work/m/mindfulnetwork.webp",
+  "alt": "The Mindful Network therapist directory",
+  "phone": "assets/work/phone/mindfulnetwork.webp",
+  "cardText": "A South Florida directory for finding mental health care"
  },
  {
-  "slug": "por-el-deporte",
-  "name": "Por El Deporte",
-  "client": "Por El Deporte",
-  "kicker": "COMMERCE + APP",
-  "sector": "Sports apparel and community",
+  "slug": "aulagis",
+  "name": "AulaGIS",
+  "client": "AulaGIS",
+  "kicker": "CLIENT ACADEMY",
+  "sector": "Professional ArcGIS training",
   "services": [
-   "Brand and art direction",
-   "E-commerce design",
-   "Headless Shopify engineering",
-   "Design system",
-   "Cross-platform product"
+   "Academy design",
+   "EduViola implementation",
+   "Course catalog and learning paths"
   ],
   "paragraphs": [
-   "Most neighbourhood football clubs die in the garage. A crest gets drawn, a batch of shirts gets ordered, and the wrong sizes sit in boxes until someone gives them away. The culture is real enough (the Sunday game, the group chat, the people who keep turning up), but the thing you can actually buy is usually an afterthought. Por El Deporte has been putting on games in Key Biscayne since 2014. The shirt is how the club travels.",
-   "Por El Deporte is a Miami soccer apparel brand and a club that still plays. The storefront carries the \"Palmas\" jersey, a hoodie, tropical tees, hats and totes, all made to order, with free US shipping and about a week to the door. It says plainly on the product page that every order helps fund the next game. One codebase serves the browser and installs to the home screen on iOS and Android, so there is no second app drifting out of step.",
-   "The site owes more to a matchday programme than to a catalogue. Cream sand, crest orange, sea blue, pitch green. A fat display face set enormous over plain Montserrat. Cards and buttons are outlined in ink and dropped onto a solid orange offset, so the page reads as screen print rather than software. The photography does the rest: keepers stretched low, families on the touchline, and shirts worn in the weather they were made for."
+   "AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.",
+   "Someone opening ArcGIS for the first time can start with GIS Primeros Pasos. A more experienced analyst can find instructor-led training in ArcGIS Enterprise or multiuser geodatabases. Course listings show the level, format and, where available, the duration and price.",
+   "The academy also groups courses by the work a learner wants to do, from making a first map to collecting data in the field. Learners can follow a sequence and share a completion certificate that others can verify on the AulaGIS site."
   ],
-  "pullQuote": "The shirt is how the club travels.",
-  "oneLiner": "A Key Biscayne club you can wear",
-  "url": "https://poreldeporte.com/",
-  "host": "poreldeporte.com",
-  "start": "a commerce and app project",
-  "img": "assets/work/poreldeporte.webp",
-  "mobile": "assets/work/m/poreldeporte.webp",
-  "alt": "Por El Deporte storefront",
-  "phone": "assets/work/phone/poreldeporte.webp"
+  "pullQuote": "A learner can start with a first map and come back to learn how to publish it.",
+  "oneLiner": "An ArcGIS academy powered by EduViola",
+  "url": "https://aulagis.com/",
+  "host": "aulagis.com",
+  "start": "a learning platform project",
+  "img": "assets/work/aulagis.webp",
+  "mobile": "assets/work/m/aulagis.webp",
+  "alt": "AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS",
+  "phone": "assets/work/phone/aulagis.webp",
+  "cardText": "ArcGIS training in Spanish, powered by EduViola",
+  "related": {
+   "label": "LEARNING PLATFORM",
+   "slug": "eduviola"
+  }
+ },
+ {
+  "slug": "fc-noise",
+  "name": "FC Noise",
+  "kicker": "LEAGUE MANAGEMENT",
+  "sector": "Soccer league operations",
+  "services": [
+   "Product design",
+   "Platform engineering",
+   "Matchday operations"
+  ],
+  "paragraphs": [
+   "FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.",
+   "On game day, the operations team can see which matches share a venue, which field each one needs and when the next game kicks off. Staff can open a fixture directly from the schedule to review the score, goals and match details.",
+   "Results go through a review step before they reach the league’s public standings. If a result needs a correction, staff can return to the match record and see the goals and assists behind the score."
+  ],
+  "pullQuote": "From the game-day schedule, a league operator can open the match behind a score.",
+  "oneLiner": "Fixtures, matchday operations and verified results",
+  "start": "a sports platform project",
+  "status": "Internal demo",
+  "img": "assets/work/fc-noise.webp",
+  "mobile": "assets/work/m/fc-noise.webp",
+  "phone": "assets/work/phone/fc-noise.webp",
+  "alt": "FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams",
+  "cardText": "Soccer league management, from rosters to match results",
+  "screen": {
+   "src": "assets/work/fc-noise-result.webp",
+   "width": 1400,
+   "height": 700,
+   "caption": "The published match record. League staff can check the score against individual goals and assists. Fictional demo data."
+  }
  },
  {
   "slug": "spatioterra",
@@ -80,34 +152,8 @@
   "img": "assets/work/spatioterra.webp",
   "mobile": "assets/work/m/spatioterra.webp",
   "alt": "SpatioTerra spatiotemporal mesh platform",
-  "phone": "assets/work/phone/spatioterra.webp"
- },
- {
-  "slug": "bmg-kids",
-  "name": "BMG Kids",
-  "client": "Boy Meets Girl",
-  "kicker": "HEADLESS COMMERCE",
-  "sector": "Children's apparel e-commerce",
-  "services": [
-   "Information architecture",
-   "E-commerce design",
-   "Art direction",
-   "Shopify development"
-  ],
-  "paragraphs": [
-   "Children's clothing is bought by adults for people who will have outgrown it by autumn. Sizes are counted in months. The category has organised itself around that fact (volume, replacement, the endless grid, the countdown banner). A boutique works the other way. Its value is in what it decided not to stock: a floor of Bonpoint, Petit Bateau, Bobo Choses, picked by someone with an eye. Most storefronts have no vocabulary for that.",
-   "Boy Meets Girl is a children's boutique in Coral Gables; bmgkids.com is its storefront, running on Shopify. The menu splits four ways into What's New, Brands, Shoes, then Baby and Kids. Brands is a directory. The house list is alphabetised A to I, J to O, P to Z, every label with a collection of its own. Shoes are filed by stage rather than size: crib shoes, first walkers, toddler and kid. Sizing on a romper reads three month, six month, nine month.",
-   "The organising idea is that the label gets billing. Every card names the brand above the product; the product page opens with By Konges Sløjd before it says anything else. One typeface carries the whole site. Josefin Sans is tracked wide and set uppercase for headings, left plain everywhere else. Product rows alternate with three-up image blocks under centred titles. Sold-out pieces stay in the grid rather than vanishing, which is how a shop floor behaves."
-  ],
-  "pullQuote": "A boutique's value is in what it decided not to stock.",
-  "oneLiner": "Where the label gets top billing",
-  "url": "https://bmgkids.com/",
-  "host": "bmgkids.com",
-  "start": "a headless commerce project",
-  "img": "assets/work/bmgkids.webp",
-  "mobile": "assets/work/m/bmgkids.webp",
-  "alt": "Boy Meets Girl children's boutique storefront",
-  "phone": "assets/work/phone/bmgkids.webp"
+  "phone": "assets/work/phone/spatioterra.webp",
+  "cardText": "Millions of spatial records, one source of truth"
  },
  {
   "slug": "por-el-deporte-app",
@@ -135,117 +181,8 @@
   "img": "assets/work/pordeporte-app.webp",
   "mobile": "assets/work/m/pordeporte-app.webp",
   "alt": "Por El Deporte app on the App Store",
-  "phone": null
- },
- {
-  "slug": "the-grove-art-studio",
-  "name": "The Grove Art Studio",
-  "client": "The Grove Art Studio",
-  "kicker": "BRAND + WEB",
-  "sector": "Children's arts education",
-  "services": [
-   "Brand identity",
-   "Art direction",
-   "Web design",
-   "Front-end engineering",
-   "Copywriting"
-  ],
-  "paragraphs": [
-   "Children's art classes are usually discovered the same way: a flyer on a school noticeboard, a friend's recommendation, an Instagram story that disappears in a day. The programme, the dates and the prices all exist. They just live in a message thread, and the same questions come round every term. The category has a visual habit too: balloon fonts, primary colours, clip-art paint splats. What children actually make rarely looks like that.",
-   "The Grove Art Studio works out of a fourth-floor room in The Mayfair, on Grand Avenue in Coconut Grove: after-school classes, no-school-day camps, seasonal camps, pop-ups, private lessons and birthday parties, taught in small groups across three age bands. All six programmes go on one page with the hours, the summer weeks and the prices, and each section has its own anchor. Enrolment runs through the studio's registration system. A parent who would rather ask first gets WhatsApp with the message already written, or a phone number.",
-   "The design idea was to take the register up rather than down: a fat poster face for headings, a serif for body copy, and a palette of soft pink, deep magenta and teal on warm off-white. Those are the colours of the room, not of a toy box. Children's work carries the imagery, and the gallery is framed as a normal week at the studio rather than a portfolio. Practical things stay practical: the camp grid is weeks by age group, one button per cell, and the directions end with \"look for the pink bird\"."
-  ],
-  "pullQuote": "Take the register up rather than down: the colours of the room, not the toy box.",
-  "oneLiner": "Look for the pink bird",
-  "url": "https://www.thegroveartstudio.com/",
-  "host": "thegroveartstudio.com",
-  "start": "a brand and web project",
-  "img": "assets/work/grove.webp",
-  "mobile": "assets/work/m/grove.webp",
-  "alt": "The Grove Art Studio website",
-  "phone": "assets/work/phone/grove.webp"
- },
- {
-  "slug": "champys-seafood",
-  "name": "Champy's Seafood",
-  "client": "Champy's Seafood",
-  "kicker": "COMMERCE",
-  "sector": "Seafood e-commerce",
-  "services": [
-   "E-commerce design",
-   "Shopify build",
-   "Art direction",
-   "Information architecture"
-  ],
-  "paragraphs": [
-   "Stone crab is one of the few foods that still refuses to be available. The claw is taken, the crab goes back in the water, and the season runs from autumn into spring and then simply stops. Nothing about that suits an online shop. Price moves with the market. The unit is a pound rather than an item, and it is perishable enough that the cooler, the bibs and the mallets ship with it.",
-   "Champy's Seafood sells Florida Keys stone crabs to the door. Claws to your crib, as the header puts it, over a phone number in case you would rather call. They are ordered by size: Medium, Large, Jumbo, Colossal. Each is priced by the pound, with a three-pound minimum. Cracking is its own line item, billed by order weight. Around the crab sit the sides (Claw's Slaw, Mac & Cheesy, Spinach Dippy, key lime pie) and a gift card that stays in stock when everything else has gone.",
-   "Nothing in the interface performs. Type is a plain sans, the layout a grid of photographs; the idea underneath is to let the constraints show. Sold out here is simply the calendar, so the shop stays standing through the closed months with its labels honest. Size becomes the variant and the pound becomes the quantity. Cracking is a product you add rather than a service you phone about. Under each item sit the questions people actually ask: claws to a pound, how to keep the ice from melting."
-  ],
-  "pullQuote": "Sold out here is simply the calendar.",
-  "oneLiner": "A shop that keeps the season's hours",
-  "url": "https://champysseafood.com/",
-  "host": "champysseafood.com",
-  "start": "a commerce project",
-  "img": "assets/work/champys.webp",
-  "mobile": "assets/work/m/champys.webp",
-  "alt": "Champy's Seafood storefront",
-  "phone": "assets/work/phone/champys.webp"
- },
- {
-  "slug": "the-mindful-network",
-  "name": "The Mindful Network",
-  "client": "The Mindful Network",
-  "kicker": "DIRECTORY",
-  "sector": "Mental health directory",
-  "services": [
-   "Product strategy",
-   "Information architecture",
-   "Web platform",
-   "Design system",
-   "Content design"
-  ],
-  "paragraphs": [
-   "Looking for a therapist is a research task handed to the person least able to take it on. The usual route runs through an insurer's provider PDF and a directory last updated years ago, then a list of numbers that ring out. Each dead end is absorbed by someone already at the end of their patience. Often that someone is a parent or a caregiver, doing the searching on behalf of somebody else rather than themselves.",
-   "The Mindful Network is a curated directory of mental health professionals across South Florida. Search filters on treatment type, condition, insurance, therapy, city and age: the six things that actually shorten a list. Each listing carries services, specialties, languages, populations served, modalities and the insurance plans accepted. A message form sits on the profile itself. Around it all sit a support-links directory, a student hub that opens prefiltered for children and adolescents, events and a blog.",
-   "The design assumes a bad week. Crisis lines sit high on the home page as tappable numbers, above anything that asks you to browse. Profiles open on an at-a-glance panel (location, populations served, modalities, the full insurance list). The disqualifying facts arrive before the prose. Every listing states plainly that it was independently sourced and carries no endorsement. The whole thing reads more like a reference you can put down and return to than a marketplace."
-  ],
-  "pullQuote": "The design assumes a bad week. Crisis numbers first, disqualifying facts before prose.",
-  "oneLiner": "A directory built for a bad week",
-  "url": "https://themindfulnetwork.com/",
-  "host": "themindfulnetwork.com",
-  "start": "a directory project",
-  "img": "assets/work/mindfulnetwork.webp",
-  "mobile": "assets/work/m/mindfulnetwork.webp",
-  "alt": "The Mindful Network therapist directory",
-  "phone": "assets/work/phone/mindfulnetwork.webp"
- },
- {
-  "slug": "aulagis",
-  "name": "AulaGIS",
-  "client": "AulaGIS",
-  "kicker": "E-LEARNING",
-  "sector": "Professional GIS education",
-  "services": [
-   "Product design",
-   "Web app",
-   "E-commerce",
-   "Front-end engineering"
-  ],
-  "paragraphs": [
-   "GIS is not a subject you can learn by reading about it. It is a set of tools (geodatabases, coordinate systems, field collection apps, web map builders) that only make sense with the software open in front of you. Which is why professional training has stayed stubbornly classroom-shaped: a room, a timetable, an instructor, a week away from the desk. The people who most need it already use the software all day, and they are the ones who cannot spare the week.",
-   "AulaGIS is a Spanish-language course portal built for exactly that. The catalogue runs from GIS Primeros Pasos through geodatabase administration, Survey123 form design, Experience Builder and StoryMaps. The practice is done in ArcGIS Online rather than in the abstract. Every course states the same facts up front: module count, thirty days of access, a certificate of completion, a price in dollars. Accounts, cart, checkout and profile sit behind it, so enrolling is a purchase rather than an enquiry.",
-   "The design idea was to make each course page read like a syllabus rather than a sales page. Its spine is the module list, and the objectives are written as plain verbs; at the foot, the price block repeats so the decision travels with the reading. Every course renders from the same fields, which keeps the catalogue comparable at a glance. Public pages are server-rendered and indexable, while accounts and checkout stay behind the sign-in boundary. The Spanish is Rioplatense throughout, not translated: elegí, descubrí, conocé."
-  ],
-  "pullQuote": "Each course page is built to read as a syllabus rather than a sales page.",
-  "oneLiner": "Professional GIS training, off the timetable",
-  "url": "https://aulagis.com/",
-  "host": "aulagis.com",
-  "start": "an e-learning project",
-  "img": "assets/work/aulagis.webp",
-  "mobile": "assets/work/m/aulagis.webp",
-  "alt": "AulaGIS online course platform",
-  "phone": "assets/work/phone/aulagis.webp"
+  "phone": null,
+  "cardText": "Pick-up football, organised end to end"
  },
  {
   "slug": "moen",
@@ -273,7 +210,63 @@
   "img": "assets/work/moen.webp",
   "mobile": "assets/work/m/moen.webp",
   "alt": "Moen direct-to-consumer storefront",
-  "phone": "assets/work/phone/moen.webp"
+  "phone": "assets/work/phone/moen.webp",
+  "cardText": "A deep catalogue people can actually shop"
+ },
+ {
+  "slug": "symplian",
+  "name": "Symplian",
+  "client": "Symplian",
+  "kicker": "PRODUCT DESIGN",
+  "sector": "Studio management software",
+  "services": [
+   "Website design",
+   "Product design",
+   "Interactive prototyping"
+  ],
+  "paragraphs": [
+   "Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.",
+   "A parent can try registration, open the family calendar and book a make-up class. An instructor opens the day's roster to take attendance or looks up the lesson plan. At the front desk, the studio console brings class capacity, staff schedules and outstanding balances into view.",
+   "On the public site, the words “Go teach.” stretch across a bright yellow screen. The family portal opens more quietly with studio notices, the week's classes and a balance a parent can check on their phone."
+  ],
+  "pullQuote": "Go teach.",
+  "oneLiner": "A class from sign-up to roll call",
+  "url": "https://symplian.com/",
+  "host": "symplian.com",
+  "start": "a studio software project",
+  "img": "assets/work/symplian.webp",
+  "mobile": "assets/work/m/symplian.webp",
+  "alt": "Symplian’s yellow Go teach homepage with a preview of the studio console",
+  "phone": "assets/work/phone/symplian.webp",
+  "cardText": "Studio management for people who teach children"
+ },
+ {
+  "slug": "aeroterra-usa",
+  "name": "Aeroterra USA",
+  "client": "Aeroterra",
+  "kicker": "GIS · PLATFORM",
+  "sector": "Geospatial software",
+  "services": [
+   "Information architecture",
+   "Web platform",
+   "Design system",
+   "Editorial and content design"
+  ],
+  "paragraphs": [
+   "Everything happens somewhere, and almost nothing is filed that way. A water utility knows how many kilometres of main it owns without knowing which stretch is failing. An energy company holds decades of survey data in formats nobody opens. Geographic information systems have answered this for decades, but the category still reads as specialist equipment: a back room of cartographers, a licence list running to well over a hundred names. The capability has been there all along. Getting at it is the difficult part.",
+   "Aeroterra is the authorised Esri distributor for Argentina and Uruguay, licensing and supporting the ArcGIS platform across both markets. The site carries the whole of it: ArcGIS Online, Pro and Enterprise, the server extensions, the field apps used to collect data offline, the developer APIs and the data catalogues. Alongside them sit two products Aeroterra builds itself (SmartLIS for cadastral administration, Yacimiento Virtual for oil-field planning). Two regional editions, Argentine and Uruguayan, run from one structure.",
+   "The organising idea is to teach before selling. A primer on what GIS actually is sits at the top level of the site, not buried in a resources tab, and covers mapping, spatial analysis, data management and communication. Industry comes next: water, mining, oil and gas, telecoms, public safety, each carrying an account of a working deployment. Only then the catalogue, grouped the way the platform is bought rather than alphabetised. The typography stays plain; the contact form routes by sector, organisation type and interest."
+  ],
+  "pullQuote": "The organising idea is to teach before selling.",
+  "oneLiner": "Esri's platform in Argentina and Uruguay",
+  "url": "https://aeroterra.com/",
+  "host": "aeroterra.com",
+  "start": "a GIS platform project",
+  "img": "assets/work/aeroterra.webp",
+  "mobile": "assets/work/m/aeroterra.webp",
+  "alt": "Aeroterra USA geospatial platform",
+  "phone": "assets/work/phone/aeroterra.webp",
+  "cardText": "A platform their own analysts run"
  },
  {
   "slug": "agos",
@@ -301,7 +294,8 @@
   "img": "assets/work/agos.webp",
   "mobile": "assets/work/m/agos.webp",
   "alt": "Agos agentic operating system",
-  "phone": "assets/work/phone/agos.webp"
+  "phone": "assets/work/phone/agos.webp",
+  "cardText": "An agentic operating system for investment management"
  },
  {
   "slug": "veia",
@@ -329,7 +323,8 @@
   "img": "assets/work/veia.webp",
   "mobile": "assets/work/m/veia.webp",
   "alt": "Veia agentic underwriting platform",
-  "phone": "assets/work/phone/veia.webp"
+  "phone": "assets/work/phone/veia.webp",
+  "cardText": "Agentic underwriting for venture teams"
  },
  {
   "slug": "reia",
@@ -357,32 +352,92 @@
   "img": "assets/work/reia.webp",
   "mobile": "assets/work/m/reia.webp",
   "alt": "Reia agentic underwriting platform",
-  "phone": "assets/work/phone/reia.webp"
+  "phone": "assets/work/phone/reia.webp",
+  "cardText": "Agentic underwriting for real-estate teams"
  },
  {
-  "slug": "symplian",
-  "name": "Symplian",
-  "client": "Symplian",
-  "kicker": "PRODUCT DESIGN",
-  "sector": "Studio management software",
+  "slug": "por-el-deporte",
+  "name": "Por El Deporte",
+  "client": "Por El Deporte",
+  "kicker": "COMMERCE + APP",
+  "sector": "Sports apparel and community",
   "services": [
-   "Website design",
-   "Product design",
-   "Interactive prototyping"
+   "Brand and art direction",
+   "E-commerce design",
+   "Headless Shopify engineering",
+   "Design system",
+   "Cross-platform product"
   ],
   "paragraphs": [
-   "Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.",
-   "A parent can try registration, open the family calendar and book a make-up class. An instructor opens the day's roster to take attendance or looks up the lesson plan. At the front desk, the studio console brings class capacity, staff schedules and outstanding balances into view.",
-   "On the public site, the words “Go teach.” stretch across a bright yellow screen. The family portal opens more quietly with studio notices, the week's classes and a balance a parent can check on their phone."
+   "Most neighbourhood football clubs die in the garage. A crest gets drawn, a batch of shirts gets ordered, and the wrong sizes sit in boxes until someone gives them away. The culture is real enough (the Sunday game, the group chat, the people who keep turning up), but the thing you can actually buy is usually an afterthought. Por El Deporte has been putting on games in Key Biscayne since 2014. The shirt is how the club travels.",
+   "Por El Deporte is a Miami soccer apparel brand and a club that still plays. The storefront carries the \"Palmas\" jersey, a hoodie, tropical tees, hats and totes, all made to order, with free US shipping and about a week to the door. It says plainly on the product page that every order helps fund the next game. One codebase serves the browser and installs to the home screen on iOS and Android, so there is no second app drifting out of step.",
+   "The site owes more to a matchday programme than to a catalogue. Cream sand, crest orange, sea blue, pitch green. A fat display face set enormous over plain Montserrat. Cards and buttons are outlined in ink and dropped onto a solid orange offset, so the page reads as screen print rather than software. The photography does the rest: keepers stretched low, families on the touchline, and shirts worn in the weather they were made for."
   ],
-  "pullQuote": "Go teach.",
-  "oneLiner": "A class from sign-up to roll call",
-  "url": "https://symplian.com/",
-  "host": "symplian.com",
-  "start": "a studio software project",
-  "img": "assets/work/symplian.webp",
-  "mobile": "assets/work/m/symplian.webp",
-  "alt": "Symplian’s yellow Go teach homepage with a preview of the studio console",
-  "phone": "assets/work/phone/symplian.webp"
+  "pullQuote": "The shirt is how the club travels.",
+  "oneLiner": "A Key Biscayne club you can wear",
+  "url": "https://poreldeporte.com/",
+  "host": "poreldeporte.com",
+  "start": "a commerce and app project",
+  "img": "assets/work/poreldeporte.webp",
+  "mobile": "assets/work/m/poreldeporte.webp",
+  "alt": "Por El Deporte storefront",
+  "phone": "assets/work/phone/poreldeporte.webp",
+  "cardText": "The storefront for a Miami football club"
+ },
+ {
+  "slug": "bmg-kids",
+  "name": "BMG Kids",
+  "client": "Boy Meets Girl",
+  "kicker": "HEADLESS COMMERCE",
+  "sector": "Children's apparel e-commerce",
+  "services": [
+   "Information architecture",
+   "E-commerce design",
+   "Art direction",
+   "Shopify development"
+  ],
+  "paragraphs": [
+   "Children's clothing is bought by adults for people who will have outgrown it by autumn. Sizes are counted in months. The category has organised itself around that fact (volume, replacement, the endless grid, the countdown banner). A boutique works the other way. Its value is in what it decided not to stock: a floor of Bonpoint, Petit Bateau, Bobo Choses, picked by someone with an eye. Most storefronts have no vocabulary for that.",
+   "Boy Meets Girl is a children's boutique in Coral Gables; bmgkids.com is its storefront, running on Shopify. The menu splits four ways into What's New, Brands, Shoes, then Baby and Kids. Brands is a directory. The house list is alphabetised A to I, J to O, P to Z, every label with a collection of its own. Shoes are filed by stage rather than size: crib shoes, first walkers, toddler and kid. Sizing on a romper reads three month, six month, nine month.",
+   "The organising idea is that the label gets billing. Every card names the brand above the product; the product page opens with By Konges Sløjd before it says anything else. One typeface carries the whole site. Josefin Sans is tracked wide and set uppercase for headings, left plain everywhere else. Product rows alternate with three-up image blocks under centred titles. Sold-out pieces stay in the grid rather than vanishing, which is how a shop floor behaves."
+  ],
+  "pullQuote": "A boutique's value is in what it decided not to stock.",
+  "oneLiner": "Where the label gets top billing",
+  "url": "https://bmgkids.com/",
+  "host": "bmgkids.com",
+  "start": "a headless commerce project",
+  "img": "assets/work/bmgkids.webp",
+  "mobile": "assets/work/m/bmgkids.webp",
+  "alt": "Boy Meets Girl children's boutique storefront",
+  "phone": "assets/work/phone/bmgkids.webp",
+  "cardText": "Storefront rebuilt headless, faster on every page"
+ },
+ {
+  "slug": "champys-seafood",
+  "name": "Champy's Seafood",
+  "client": "Champy's Seafood",
+  "kicker": "COMMERCE",
+  "sector": "Seafood e-commerce",
+  "services": [
+   "E-commerce design",
+   "Shopify build",
+   "Art direction",
+   "Information architecture"
+  ],
+  "paragraphs": [
+   "Stone crab is one of the few foods that still refuses to be available. The claw is taken, the crab goes back in the water, and the season runs from autumn into spring and then simply stops. Nothing about that suits an online shop. Price moves with the market. The unit is a pound rather than an item, and it is perishable enough that the cooler, the bibs and the mallets ship with it.",
+   "Champy's Seafood sells Florida Keys stone crabs to the door. Claws to your crib, as the header puts it, over a phone number in case you would rather call. They are ordered by size: Medium, Large, Jumbo, Colossal. Each is priced by the pound, with a three-pound minimum. Cracking is its own line item, billed by order weight. Around the crab sit the sides (Claw's Slaw, Mac & Cheesy, Spinach Dippy, key lime pie) and a gift card that stays in stock when everything else has gone.",
+   "Nothing in the interface performs. Type is a plain sans, the layout a grid of photographs; the idea underneath is to let the constraints show. Sold out here is simply the calendar, so the shop stays standing through the closed months with its labels honest. Size becomes the variant and the pound becomes the quantity. Cracking is a product you add rather than a service you phone about. Under each item sit the questions people actually ask: claws to a pound, how to keep the ice from melting."
+  ],
+  "pullQuote": "Sold out here is simply the calendar.",
+  "oneLiner": "A shop that keeps the season's hours",
+  "url": "https://champysseafood.com/",
+  "host": "champysseafood.com",
+  "start": "a commerce project",
+  "img": "assets/work/champys.webp",
+  "mobile": "assets/work/m/champys.webp",
+  "alt": "Champy's Seafood storefront",
+  "phone": "assets/work/phone/champys.webp",
+  "cardText": "Stone crab, shipped"
  }
 ]

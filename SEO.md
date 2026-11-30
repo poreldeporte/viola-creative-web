@@ -60,8 +60,8 @@ business. Search Console (below) is how you force the recrawl rather than wait.
 
 ### 3. There is no geographic signal anywhere
 
-The work is visibly South Florida — Por El Deporte (Miami), Champy's (Miami),
-The Grove Art Studio (Coconut Grove), The Mindful Network (South Florida). The
+The work is visibly South Florida — Por El Deporte (Miami), Champy's (Miami)
+and The Mindful Network (South Florida). The
 site never says where the studio is, has no address, and carries no
 `PostalAddress` in its structured data.
 
