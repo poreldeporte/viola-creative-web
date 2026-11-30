@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symplian, Studio management software | Viola Creative</title>
+<meta name="description" content="Symplian is a design prototype for the people who run children&#x27;s dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.">
+<link rel="canonical" href="https://www.violacreative.com/work/symplian">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Symplian, Studio management software | Viola Creative">
+<meta property="og:description" content="Symplian is a design prototype for the people who run children&#x27;s dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.">
+<meta property="og:url" content="https://www.violacreative.com/work/symplian">
+<meta property="og:site_name" content="Viola Creative">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/symplian.webp">
+<meta property="og:image:alt" content="Symplian’s yellow Go teach homepage with a preview of the studio console">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/symplian.webp">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F1ECE2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-400.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-700.woff2">
+<style>
+  @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/space-grotesk-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/space-grotesk-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/space-grotesk-600.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/space-grotesk-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/space-mono-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Mono';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/space-mono-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#F1ECE2;color:#15130E;font-family:'Space Grotesk',sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+  ::selection{background:#FF3D23;color:#fff}
+  a{color:#BE2D18}
+  :focus-visible{outline:2.5px solid #FF3D23;outline-offset:3px;border-radius:4px}
+  img{max-width:100%}
+  .mono{font-family:'Space Mono',monospace}
+  .ital{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic}
+
+  .vc-skip{position:absolute;left:-9999px;top:8px;z-index:9999;background:#15130E;color:#F1ECE2;
+    padding:12px 18px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none}
+  .vc-skip:focus{left:16px!important}
+
+  nav.site{position:sticky;top:0;z-index:400;display:flex;align-items:center;
+    justify-content:space-between;gap:16px;padding:18px 5vw;
+    background:rgba(241,236,226,.86);backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(21,19,14,.1)}
+  nav.site .cta{text-decoration:none;background:#15130E;color:#F1ECE2;padding:11px 20px;
+    border-radius:999px;font-weight:600;white-space:nowrap;font-size:14.5px}
+
+  /* the wipe panel is added by JS, so with no JS the media is simply visible */
+  .media{position:relative;overflow:hidden;display:block}
+  .vc-cover{position:absolute;inset:0;background:#E4DCCB;z-index:2;display:block}
+
+  .topbar{display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+    flex-wrap:wrap;padding:34px 5vw 16px;font-size:11.5px;letter-spacing:.14em;color:#6E675B}
+  .topbar a{color:#6E675B;text-decoration:none}
+  .topbar a:hover{color:#BE2D18}
+  .rule{height:1px;margin:0 5vw;display:block;overflow:hidden}
+  .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
+
+  .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
+
+  .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
+    gap:clamp(28px,4vw,72px);padding:clamp(52px,8vh,110px) 5vw;align-items:start}
+  /* the narrative is long; hold the name and the rail alongside it rather than
+     leaving a column of dead space */
+  .band > .who,.band > .meta{position:sticky;top:104px}
+  /* sized to fit the rail: "The Mindful Network" wraps, "Moen" does not, and
+     neither may spill past the column and get clipped by .clip */
+  h1{font-size:clamp(38px,4.1vw,68px);font-weight:700;letter-spacing:-.038em;
+    line-height:.94;margin:0;overflow-wrap:break-word;hyphens:none}
+  .clip{display:block;overflow:hidden;padding-bottom:.08em}
+  .kicker{font-size:11.5px;letter-spacing:.16em;color:#BE2D18;margin:0 0 20px}
+
+  .meta dl{margin:0}
+  .meta dt{font-size:10.5px;letter-spacing:.15em;color:#BE2D18;margin:0 0 6px}
+  .meta dd{margin:0 0 22px;font-size:15px;line-height:1.5;color:#15130E}
+  .meta dd span{display:block;color:#5d574c}
+  .meta a{color:#15130E;text-decoration:underline;text-underline-offset:3px;
+    text-decoration-color:rgba(21,19,14,.3)}
+
+  .story p{margin:0 0 22px;font-size:clamp(16.5px,1.25vw,19px);line-height:1.6;
+    color:#3c382f;text-wrap:pretty;max-width:62ch}
+  .story p:last-child{margin-bottom:0}
+
+  .quote{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,80px);
+    align-items:center;padding:clamp(46px,7vh,96px) 5vw}
+  .quote blockquote{margin:0;font-size:clamp(26px,3.4vw,52px);line-height:1.12;
+    letter-spacing:-.028em;text-wrap:balance}
+  .quote.solo{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .quote.solo blockquote{max-width:22ch}
+  /* a bare screenshot in a rounded box read as unfinished and ran off the
+     bottom of the section; give it a real handset and a fixed aspect so every
+     project frames identically */
+  .quote .device{width:100%;max-width:284px;margin-left:auto;aspect-ratio:9/19.5;
+    background:#15130E;border-radius:36px;padding:9px;
+    box-shadow:0 34px 80px rgba(21,19,14,.24),0 0 0 1px rgba(21,19,14,.1)}
+  .quote .screen{position:relative;overflow:hidden;width:100%;height:100%;
+    border-radius:28px;background:#0d0c0a;display:block}
+  .quote .screen img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;
+    display:block}
+  .quote .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);
+    width:58px;height:5px;border-radius:3px;background:rgba(241,236,226,.32);z-index:3}
+
+  .next{padding:clamp(46px,7vh,96px) 5vw clamp(60px,9vh,120px)}
+  .next h2{font-size:11.5px;letter-spacing:.16em;color:#BE2D18;font-weight:400;margin:0 0 26px}
+  .next ul{list-style:none;margin:0;padding:0;display:grid;
+    grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,46px)}
+  .next a{text-decoration:none;color:inherit;display:block}
+  .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
+    aspect-ratio:16/9;background:#0d0c0a}
+  .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
+  .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
+    margin:16px 0 4px}
+  .next p{margin:0;font-size:11.5px;letter-spacing:.12em;color:#6E675B}
+  .next a:hover h3{color:#BE2D18}
+
+  .cta{background:#15130E;color:#F1ECE2;padding:clamp(52px,8vh,110px) 5vw}
+  .cta h2{font-size:clamp(30px,4.4vw,64px);font-weight:700;letter-spacing:-.035em;
+    line-height:1.02;margin:0 0 30px;max-width:18ch}
+  .cta .acts{display:flex;gap:12px;flex-wrap:wrap}
+  .primary{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    background:#BE2D18;color:#fff;padding:16px 30px;border-radius:999px;
+    font-weight:600;font-size:15.5px}
+  .ghost{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    color:#F1ECE2;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15.5px;
+    border:1.5px solid rgba(241,236,226,.32)}
+
+  footer{background:#15130E;color:rgba(241,236,226,.56);padding:26px 5vw 34px;
+    font-size:11px;letter-spacing:.08em;display:flex;justify-content:space-between;
+    flex-wrap:wrap;gap:14px;border-top:1px solid rgba(241,236,226,.14)}
+  footer a{color:rgba(241,236,226,.76);text-decoration:underline;
+    text-underline-offset:3px;text-decoration-color:rgba(241,236,226,.4)}
+
+  @media (max-width:1000px){
+    .band{grid-template-columns:1fr;gap:34px}
+    .band > .who,.band > .meta{position:static}
+    .quote{grid-template-columns:1fr;gap:34px}
+    .quote .device{margin:0 auto;max-width:250px}
+    .next ul{grid-template-columns:1fr}
+    .hero{height:clamp(240px,44vh,420px)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  }
+</style>
+<script src="../assets/work.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.violacreative.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work",
+     "item": "https://www.violacreative.com/#work"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Symplian"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://www.violacreative.com/work/symplian#work",
+   "name": "Symplian",
+   "headline": "Symplian",
+   "description": "Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.",
+   "url": "https://www.violacreative.com/work/symplian",
+   "image": "https://www.violacreative.com/assets/work/symplian.webp",
+   "about": "Studio management software",
+   "keywords": "Website design, Product design, Interactive prototyping",
+   "creator": {
+    "@type": "Organization",
+    "name": "Viola Creative",
+    "@id": "https://www.violacreative.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+  <a href="#main" class="vc-skip">Skip to content</a>
+  <nav class="site">
+    <a href="/" aria-label="Viola Creative, home" style="text-decoration:none;display:flex;align-items:center"><img src="../assets/logo-dark.webp" alt="Viola Creative" width="842" height="207" style="height:26px;width:auto;display:block"></a>
+    <a class="cta" href="/#contact">Start a project</a>
+  </nav>
+
+  <main id="main">
+    <div class="topbar mono">
+      <span>PROJECT 14 / 14</span>
+      <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">SYMPLIAN</span></span>
+    </div>
+    <span class="rule"><i data-rule></i></span>
+
+    <div class="hero media" data-cover>
+      <img src="../assets/work/symplian.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Symplian’s yellow Go teach homepage with a preview of the studio console">
+    </div>
+
+    <div class="band">
+      <div class="who">
+        <p class="kicker mono">PRODUCT DESIGN</p>
+        <h1><span class="clip"><span data-line style="display:block">Symplian</span></span></h1>
+      </div>
+      <div class="meta">
+        <dl>
+          <dt class="mono">CLIENT</dt><dd>Symplian</dd>
+          <dt class="mono">SECTOR</dt><dd>Studio management software</dd>
+          <dt class="mono">SERVICES</dt><dd><span>Website design</span><span>Product design</span><span>Interactive prototyping</span></dd>
+          <dt class="mono">SITE</dt><dd><a href="https://symplian.com/" target="_blank" rel="noopener noreferrer">symplian.com &#8599;</a></dd>
+        </dl>
+      </div>
+      <div class="story">
+        <p>Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.</p>
+        <p>A parent can try registration, open the family calendar and book a make-up class. An instructor opens the day's roster to take attendance or looks up the lesson plan. At the front desk, the studio console brings class capacity, staff schedules and outstanding balances into view.</p>
+        <p>On the public site, the words “Go teach.” stretch across a bright yellow screen. The family portal opens more quietly with studio notices, the week's classes and a balance a parent can check on their phone.</p>
+      </div>
+    </div>
+
+    <span class="rule"><i data-rule></i></span>
+
+    <div class="quote">
+      <blockquote><span class="ital">&ldquo;</span>Go teach.<span class="ital">&rdquo;</span></blockquote>
+      <div class="device">
+        <span class="screen media" data-cover data-delay="120">
+          <span class="notch"></span>
+          <img src="../assets/work/phone/symplian.webp" width="620" height="1344" loading="lazy" decoding="async"
+               alt="Symplian on a phone">
+        </span>
+      </div>
+    </div>
+
+    <span class="rule"><i data-rule></i></span>
+
+    <section class="next">
+      <h2 class="mono">NEXT</h2>
+      <ul>
+          <li><a href="/work/aeroterra-usa">
+            <span class="media" data-cover data-delay="0"><img src="../assets/work/aeroterra.webp" width="1400" height="700"
+              loading="lazy" decoding="async" alt="Aeroterra USA geospatial platform"></span>
+            <h3>Aeroterra USA</h3><p class="mono">ESRI&#X27;S PLATFORM IN ARGENTINA AND URUGUAY</p>
+          </a></li>
+          <li><a href="/work/por-el-deporte">
+            <span class="media" data-cover data-delay="90"><img src="../assets/work/poreldeporte.webp" width="1400" height="700"
+              loading="lazy" decoding="async" alt="Por El Deporte storefront"></span>
+            <h3>Por El Deporte</h3><p class="mono">A KEY BISCAYNE CLUB YOU CAN WEAR</p>
+          </a></li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="cta">
+    <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
+    <div class="acts">
+      <a class="primary" href="/#contact">Start a studio software project &rarr;</a>
+      <a class="ghost" href="https://symplian.com/" target="_blank" rel="noopener noreferrer">Visit symplian.com &#8599;</a>
+    </div>
+  </section>
+  <footer>
+    <span>&copy; 2026 VIOLA CREATIVE &nbsp;&middot;&nbsp; <a href="/privacy">PRIVACY</a></span>
+    <span><a href="/#work">ALL WORK</a></span>
+  </footer>
+</body>
+</html>
