@@ -358,5 +358,31 @@
   "mobile": "assets/work/m/reia.webp",
   "alt": "Reia agentic underwriting platform",
   "phone": "assets/work/phone/reia.webp"
+ },
+ {
+  "slug": "symplian",
+  "name": "Symplian",
+  "client": "Symplian",
+  "kicker": "PRODUCT DESIGN",
+  "sector": "Studio management software",
+  "services": [
+   "Website design",
+   "Product design",
+   "Interactive prototyping"
+  ],
+  "paragraphs": [
+   "Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.",
+   "A parent can try registration, open the family calendar and book a make-up class. An instructor opens the day's roster to take attendance or looks up the lesson plan. At the front desk, the studio console brings class capacity, staff schedules and outstanding balances into view.",
+   "On the public site, the words “Go teach.” stretch across a bright yellow screen. The family portal opens more quietly with studio notices, the week's classes and a balance a parent can check on their phone."
+  ],
+  "pullQuote": "Go teach.",
+  "oneLiner": "A class from sign-up to roll call",
+  "url": "https://symplian.com/",
+  "host": "symplian.com",
+  "start": "a studio software project",
+  "img": "assets/work/symplian.webp",
+  "mobile": "assets/work/m/symplian.webp",
+  "alt": "Symplian’s yellow Go teach homepage with a preview of the studio console",
+  "phone": "assets/work/phone/symplian.webp"
  }
 ]

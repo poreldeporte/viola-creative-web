@@ -11,7 +11,7 @@ markup that frames it.
 """
 import pathlib, json, html, subprocess
 
-ROOT = pathlib.Path('/Users/francoviola/Desktop/ViolaCreative/viola-creative-web')
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = 'https://www.violacreative.com'
 FACES = (ROOT / 'tools/fontface.css').read_text().rstrip().replace('url(assets/', 'url(../assets/')
 DATA = json.loads((ROOT / 'tools/narratives.json').read_text())
