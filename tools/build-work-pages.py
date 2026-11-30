@@ -9,12 +9,15 @@ slide up out of a clip.
 Copy comes from tools/narratives.json so the prose is versioned apart from the
 markup that frames it.
 """
-import pathlib, json, html, subprocess
+import pathlib, json, html, re, subprocess
+from string import Template
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = 'https://www.violacreative.com'
 FACES = (ROOT / 'tools/fontface.css').read_text().rstrip().replace('url(assets/', 'url(../assets/')
 DATA = json.loads((ROOT / 'tools/narratives.json').read_text())
+
+PROJECTS = {project['slug']: project for project in DATA}
 
 esc = lambda s: html.escape(str(s), quote=True)
 txt = lambda s: html.escape(str(s), quote=False)
@@ -154,9 +157,25 @@ def page(p, nxt, index, total):
     m_img = f"../{p['phone']}" if p.get('phone') else None
 
     rows = [('CLIENT', esc(p.get('client', name))), ('SECTOR', esc(p['sector'])),
-            ('SERVICES', '<span>' + '</span><span>'.join(esc(s) for s in p['services']) + '</span>'),
-            ('SITE', f'<a href="{p["url"]}" target="_blank" rel="noopener noreferrer">'
-                     f'{esc(p["host"])} &#8599;</a>')]
+            ('SERVICES', '<span>' + '</span><span>'.join(esc(s) for s in p['services']) + '</span>')]
+    visit = ''
+    if p.get('url'):
+        external = f'href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer"'
+        rows.append(('SITE', f'<a {external}>{esc(p["host"])} &#8599;</a>'))
+        visit = f'      <a class="ghost" {external}>Visit {esc(p["host"])} &#8599;</a>'
+    else:
+        rows.append(('STATUS', esc(p['status'])))
+    if related := p.get('related'):
+        project = PROJECTS[related['slug']]
+        rows.append((esc(related['label']), f'<a href="/work/{project["slug"]}">{esc(project["name"])}</a>'))
+    screen = ''
+    if detail := p.get('screen'):
+        full_size = esc("../" + detail["src"])
+        screen = f'''    <figure style="margin:0 5vw clamp(36px,6vh,78px)">
+      <img src="{full_size}" width="{detail['width']}" height="{detail['height']}"
+           loading="lazy" decoding="async" alt="" style="display:block;width:100%;height:auto">
+      <figcaption class="mono" style="margin-top:12px;color:#5d574c;font-size:13px">{txt(detail['caption'])} <a href="{full_size}" target="_blank" rel="noopener noreferrer">View full size &#8599;</a></figcaption>
+    </figure>'''
     meta = '\n'.join(f'          <dt class="mono">{k}</dt><dd>{v}</dd>' for k, v in rows)
     story = '\n'.join(f'        <p>{txt(par)}</p>' for par in p['paragraphs'])
 
@@ -231,7 +250,10 @@ def page(p, nxt, index, total):
     <span class="rule"><i data-rule></i></span>
 
     <div class="hero media" data-cover>
+      <picture style="display:block;height:100%">
+      <source media="(max-width:760px)" srcset="../{esc(p['mobile'])}">
       <img src="{img}" width="1400" height="700" fetchpriority="high" decoding="async" alt="{esc(p['alt'])}">
+      </picture>
     </div>
 
     <div class="band">
@@ -250,7 +272,7 @@ def page(p, nxt, index, total):
     </div>
 
     <span class="rule"><i data-rule></i></span>
-
+{screen}
     <div class="quote{solo}">
       <blockquote><span class="ital">&ldquo;</span>{txt(p['pullQuote'])}<span class="ital">&rdquo;</span></blockquote>
 {device}
@@ -270,7 +292,7 @@ def page(p, nxt, index, total):
     <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
     <div class="acts">
       <a class="primary" href="/#contact">Start {esc(p['start'])} &rarr;</a>
-      <a class="ghost" href="{p['url']}" target="_blank" rel="noopener noreferrer">Visit {esc(p['host'])} &#8599;</a>
+{visit}
     </div>
   </section>
   <footer>
@@ -282,6 +304,28 @@ def page(p, nxt, index, total):
 '''
 
 
+def build_home():
+    template = Template((ROOT / 'tools/work-card.html').read_text().rstrip())
+    cards = []
+    for index, project in enumerate(DATA):
+        cards.append(template.substitute(
+            top=96 + 8 * index, number=f'{index + 1:02d}', total=len(DATA),
+            slug=esc(project['slug']), name=esc(project['name']), image=esc(project['img']),
+            mobile=esc(project['mobile']), alt=esc(project['alt']), summary=esc(project['cardText']),
+        ))
+    home = ROOT / 'index.html'
+    start = '      <!-- project cards -->'
+    end = '      <!-- end project cards -->'
+    before, region = home.read_text().split(start)
+    _, after = region.split(end)
+    before, count = re.subn(r'(<span data-project-count>)\d+(</span>)',
+                            lambda match: f'{match[1]}{len(DATA)}{match[2]}', before)
+    if count != 1:
+        raise ValueError('Expected one project count on the homepage')
+    home.write_text(before + start + '\n' + '\n'.join(cards) + '\n' + end + after)
+
+
+build_home()
 wd = ROOT / 'work'
 wd.mkdir(exist_ok=True)
 total = len(DATA)
