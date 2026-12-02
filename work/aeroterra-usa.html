@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -207,17 +209,13 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 09 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">AEROTERRA USA</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
     <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/aeroterra.webp">
-      <img src="../assets/work/aeroterra.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Aeroterra USA geospatial platform">
-      </picture>
+      <picture><source media="(max-width:760px)" srcset="/assets/work/m/aeroterra.webp"><img src="/assets/work/aeroterra.webp" width="1400" height="700" decoding="async" fetchpriority="high" alt="Aeroterra USA geospatial platform"></picture>
     </div>
 
     <div class="band">
@@ -241,7 +239,6 @@
     </div>
 
     <span class="rule"><i data-rule></i></span>
-
     <div class="quote">
       <blockquote><span class="ital">&ldquo;</span>The organising idea is to teach before selling.<span class="ital">&rdquo;</span></blockquote>
       <div class="device">
@@ -256,16 +253,14 @@
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/agos">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/agos.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Agos agentic operating system"></span>
-            <h3>Agos</h3><p class="mono">AGENTS PROPOSE. THE TEAM STILL DECIDES.</p>
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/agos/cover-small.webp"><img src="/assets/work/agos/cover.webp" width="1440" height="1000" decoding="async" loading="lazy" alt="Agos’s dark platform overview with a visual map of investment workflows"></picture></span>
+            <h3>Agos</h3><p class="mono">A WEB EXPERIENCE FOR AN INVESTMENT OPERATING SYSTEM</p>
           </a></li>
           <li><a href="/work/veia">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/veia.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Veia agentic underwriting platform"></span>
+            <span class="media" data-cover data-delay="90"><picture><img src="/assets/work/veia.webp" width="1400" height="700" decoding="async" loading="lazy" alt="Veia agentic underwriting platform"></picture></span>
             <h3>Veia</h3><p class="mono">UNDERWRITING THAT SHOWS ITS WORK</p>
           </a></li>
       </ul>

@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -207,17 +209,13 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 14 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">BMG KIDS</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
     <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/bmgkids.webp">
-      <img src="../assets/work/bmgkids.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Boy Meets Girl children&#x27;s boutique storefront">
-      </picture>
+      <picture><source media="(max-width:760px)" srcset="/assets/work/m/bmgkids.webp"><img src="/assets/work/bmgkids.webp" width="1400" height="700" decoding="async" fetchpriority="high" alt="Boy Meets Girl children&#x27;s boutique storefront"></picture>
     </div>
 
     <div class="band">
@@ -228,7 +226,7 @@
       <div class="meta">
         <dl>
           <dt class="mono">CLIENT</dt><dd>Boy Meets Girl</dd>
-          <dt class="mono">SECTOR</dt><dd>Children&#x27;s apparel e-commerce</dd>
+          <dt class="mono">SECTOR</dt><dd>Children's apparel e-commerce</dd>
           <dt class="mono">SERVICES</dt><dd><span>Information architecture</span><span>E-commerce design</span><span>Art direction</span><span>Shopify development</span></dd>
           <dt class="mono">SITE</dt><dd><a href="https://bmgkids.com/" target="_blank" rel="noopener noreferrer">bmgkids.com &#8599;</a></dd>
         </dl>
@@ -241,7 +239,6 @@
     </div>
 
     <span class="rule"><i data-rule></i></span>
-
     <div class="quote">
       <blockquote><span class="ital">&ldquo;</span>A boutique's value is in what it decided not to stock.<span class="ital">&rdquo;</span></blockquote>
       <div class="device">
@@ -256,16 +253,14 @@
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/champys-seafood">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/champys.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Champy&#x27;s Seafood storefront"></span>
+            <span class="media" data-cover data-delay="0"><picture><img src="/assets/work/champys.webp" width="1400" height="700" decoding="async" loading="lazy" alt="Champy&#x27;s Seafood storefront"></picture></span>
             <h3>Champy's Seafood</h3><p class="mono">A SHOP THAT KEEPS THE SEASON&#X27;S HOURS</p>
           </a></li>
           <li><a href="/work/eduviola">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/eduviola.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="EduViola academy platform homepage with an illustrated open book"></span>
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/eduviola/cover-small.webp"><img src="/assets/work/eduviola/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="EduViola’s public homepage with its open-book illustration"></picture></span>
             <h3>EduViola</h3><p class="mono">BRANDED ACADEMIES FOR TEAMS AND TRAINING PROVIDERS</p>
           </a></li>
       </ul>

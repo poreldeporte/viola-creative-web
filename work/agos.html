@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agos, Institutional asset management | Viola Creative</title>
-<meta name="description" content="An investment decision is rarely written down in one place. The evidence sits in a data room and the model in a spreadsheet. The argument is in email and a memo, the approval in someone&#x27;s memory of the meeting. Ask, long after the fact, why a particular assumption was accepted and the answ">
+<meta name="description" content="We helped shape Agos’s product story, identity, and website. The interactive examples show how an investment team can trace evidence through a financial model and see where a person approves a decision.">
 <link rel="canonical" href="https://www.violacreative.com/work/agos">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Agos, Institutional asset management | Viola Creative">
-<meta property="og:description" content="An investment decision is rarely written down in one place. The evidence sits in a data room and the model in a spreadsheet. The argument is in email and a memo, the approval in someone&#x27;s memory of the meeting. Ask, long after the fact, why a particular assumption was accepted and the answ">
+<meta property="og:description" content="We helped shape Agos’s product story, identity, and website. The interactive examples show how an investment team can trace evidence through a financial model and see where a person approves a decision.">
 <meta property="og:url" content="https://www.violacreative.com/work/agos">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/agos.webp">
-<meta property="og:image:alt" content="Agos agentic operating system">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/agos/cover.webp">
+<meta property="og:image:alt" content="Agos’s dark platform overview with a visual map of investment workflows">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/agos.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/agos/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -184,11 +233,11 @@
    "@id": "https://www.violacreative.com/work/agos#work",
    "name": "Agos",
    "headline": "Agos",
-   "description": "An investment decision is rarely written down in one place. The evidence sits in a data room and the model in a spreadsheet. The argument is in email and a memo, the approval in someone's memory of the meeting. Ask, long after the fact, why a particular assumption was accepted and the answ",
+   "description": "We helped shape Agos’s product story, identity, and website. The interactive examples show how an investment team can trace evidence through a financial model and see where a person approves a decision.",
    "url": "https://www.violacreative.com/work/agos",
-   "image": "https://www.violacreative.com/assets/work/agos.webp",
+   "image": "https://www.violacreative.com/assets/work/agos/cover.webp",
    "about": "Institutional asset management",
-   "keywords": "Product strategy, Product design, Design system, Web app, Brand and identity",
+   "keywords": "Product strategy, Visual identity, Design system, Interactive website",
    "creator": {
     "@type": "Organization",
     "name": "Viola Creative",
@@ -207,65 +256,102 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 10 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">AGOS</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/agos.webp">
-      <img src="../assets/work/agos.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Agos agentic operating system">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
+    <header class="case-intro">
+      <div>
         <p class="kicker mono">AGENT PLATFORM</p>
-        <h1><span class="clip"><span data-line style="display:block">Agos</span></span></h1>
+        <h1>Agos</h1>
       </div>
-      <div class="meta">
-        <dl>
+      <div class="case-lead">
+        <p>We helped shape Agos’s product story, identity, and website. The interactive examples show how an investment team can trace evidence through a financial model and see where a person approves a decision.</p>
+        <a class="case-pdf" href="/assets/case-studies/agos.pdf" target="_blank" rel="noopener" aria-label="Read the Agos case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/agos/cover-small.webp"><img src="/assets/work/agos/cover.webp" width="1440" height="1000" decoding="async" fetchpriority="high" alt="Agos’s dark platform overview with a visual map of investment workflows"></picture></div>
+      <figcaption class="case-note">Investment, operating, and portfolio examples use synthetic records.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">CLIENT</dt><dd>Agos</dd>
           <dt class="mono">SECTOR</dt><dd>Institutional asset management</dd>
-          <dt class="mono">SERVICES</dt><dd><span>Product strategy</span><span>Product design</span><span>Design system</span><span>Web app</span><span>Brand and identity</span></dd>
+          <dt class="mono">SERVICES</dt><dd><span>Product strategy</span><span>Visual identity</span><span>Design system</span><span>Interactive website</span></dd>
           <dt class="mono">SITE</dt><dd><a href="https://iamagos.com/" target="_blank" rel="noopener noreferrer">iamagos.com &#8599;</a></dd>
-        </dl>
-      </div>
-      <div class="story">
-        <p>An investment decision is rarely written down in one place. The evidence sits in a data room and the model in a spreadsheet. The argument is in email and a memo, the approval in someone's memory of the meeting. Ask, long after the fact, why a particular assumption was accepted and the answer is reconstructed rather than read. Agents make this worse before they make it better: more work produced faster, with the same thin trail behind it.</p>
-        <p>Agos is an agentic operating system for investment management. It connects evidence, relationships, models, Agent work, review and history across the systems a firm already runs, and holds them as one governed operating state. The system carries three responsibilities: context, computation and control. People and agents propose within assigned permissions; named reviewers approve material changes. Two applications sit on that foundation, Reia for real-estate underwriting and Veia for venture. Private equity and AML review are named next. Excel, Word, mail and CRM keep their jobs.</p>
-        <p>The site is drawn as the thing it describes. Its name types itself letter by letter behind a blinking caret; a graph runs beneath the type, dashed strokes travelling its edges so a proposal can be seen moving along a governed path. Motion stops outright under reduced-motion settings. Atkinson Hyperlegible Next carries the prose and Inconsolata carries whatever the machine says (labels, states, connector lists), so a sentence never disguises itself as an output. It is dark by default and light on request.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-
-    <div class="quote">
-      <blockquote><span class="ital">&ldquo;</span>The reasoning behind a position should be read, not reconstructed from memory.<span class="ital">&rdquo;</span></blockquote>
-      <div class="device">
-        <span class="screen media" data-cover data-delay="120">
-          <span class="notch"></span>
-          <img src="../assets/work/phone/agos.webp" width="620" height="1344" loading="lazy" decoding="async"
-               alt="Agos on a phone">
-        </span>
+          <dt class="mono">REAL ESTATE APPLICATION</dt><dd><a href="/work/reia">Reia</a></dd>
+          <dt class="mono">VENTURE APPLICATION</dt><dd><a href="/work/veia">Veia</a></dd>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Make the platform’s capabilities tangible</h2>
+          <p>Agos presents six capabilities, from gathering evidence and carrying context to computing, coordinating, communicating, and monitoring. Visitors can select one to see the inputs, the result, and the records or tools it works with.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/agos/six-capabilities.webp" target="_blank" rel="noopener" aria-label="View full-size image of Agos capability map with evidence, memory, computation, coordination, communication, and monitoring">
+              <img src="/assets/work/agos/six-capabilities.webp" width="1112" height="626"
+                   alt="Agos capability map with evidence, memory, computation, coordination, communication, and monitoring" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The interactive map gives each capability a concrete example.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Show the decision and who approves it</h2>
+          <p>In the operating demo, a cost variance leads back to supporting records. The workflow compares a revised forecast with the accepted case, then sends a proposed rebid to the asset manager for approval. The example tracks the approval and action through follow-up.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/agos/required-review.webp" target="_blank" rel="noopener" aria-label="View full-size image of Agos operating workflow with forecast comparison and required human review">
+              <img src="/assets/work/agos/required-review.webp" width="1440" height="797"
+                   alt="Agos operating workflow with forecast comparison and required human review" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The demo follows the variance from evidence to action.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/agos/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile Agos workflow showing the asset manager’s required review">
+              <img src="/assets/work/agos/mobile.webp" width="390" height="844"
+                   alt="Mobile Agos workflow showing the asset manager’s required review" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The review step on a phone.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Connect the system to investment decisions</h2>
+          <p>Reia illustrates real-estate underwriting with deal evidence and scenario comparisons. Veia shows how venture teams can weigh company evidence, alternatives, and fund consequences. Each example gives visitors a decision to follow through the workspace.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/agos/reia-application.webp" target="_blank" rel="noopener" aria-label="View full-size image of Reia application preview with a property model and scenario comparison">
+              <img src="/assets/work/agos/reia-application.webp" width="1112" height="498"
+                   alt="Reia application preview with a property model and scenario comparison" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Reia shows a real-estate underwriting scenario.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/agos/veia-application.webp" target="_blank" rel="noopener" aria-label="View full-size image of Veia preview with company evidence and fund impact in one workspace">
+              <img src="/assets/work/agos/veia-application.webp" width="1112" height="519"
+                   alt="Veia preview with company evidence and fund impact in one workspace" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Veia shows company and fund evidence together.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/veia">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/veia.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Veia agentic underwriting platform"></span>
+            <span class="media" data-cover data-delay="0"><picture><img src="/assets/work/veia.webp" width="1400" height="700" decoding="async" loading="lazy" alt="Veia agentic underwriting platform"></picture></span>
             <h3>Veia</h3><p class="mono">UNDERWRITING THAT SHOWS ITS WORK</p>
           </a></li>
           <li><a href="/work/reia">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/reia.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Reia agentic underwriting platform"></span>
+            <span class="media" data-cover data-delay="90"><picture><img src="/assets/work/reia.webp" width="1400" height="700" decoding="async" loading="lazy" alt="Reia agentic underwriting platform"></picture></span>
             <h3>Reia</h3><p class="mono">UNDERWRITING THAT SHOWS ITS WORK</p>
           </a></li>
       </ul>

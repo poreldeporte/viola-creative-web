@@ -1,8 +1,8 @@
 # Viola Creative — studio site
 
-The marketing site for Viola Creative, a design and engineering studio. One page,
-plus a 404. Plain HTML, CSS and JavaScript — **no build step, no framework, no
-bundler**. What is in the repo is what gets served.
+The marketing site for Viola Creative, a design and engineering studio. The
+homepage and project pages are static HTML, CSS, and JavaScript. Vercel serves
+the checked-in files without a build step.
 
 Live: https://www.violacreative.com
 
@@ -24,15 +24,17 @@ browsers.
 ## Layout
 
 ```
-index.html      the whole page: <head>, all markup, and the one <style> block
+index.html      homepage, including the generated portfolio cards
 main.js         all behaviour (~500 lines of vanilla DOM code), loaded with defer
-404.html        standalone, self-contained, no JS
+work/           generated project pages
+404.html        standalone error page
 robots.txt
 sitemap.xml
 assets/
   svc/                      six abstract SVG panels for the services rows
-  work/                     work-card and case-study imagery (1400x700)
-  work/m/                   portrait mobile captures, served under 760px
+  case-studies/             portfolio PDFs linked from cards and project pages
+  work/                     portfolio covers and product screenshots
+  work/m/                   alternate covers for narrow screens
   logo-dark.webp            wordmark for light backgrounds
   logo-light.webp           wordmark for the dark footer
   og.png                    2400x1260 link-unfurl card (stays PNG — some
@@ -58,8 +60,19 @@ shared rules — resets, `@keyframes`, the responsive `@media` blocks and the
 `:focus-visible` ring — live in the single `<style>` block in `index.html`.
 
 Do not rename or remove `data-*` attributes. `main.js` selects on nearly all of
-them (`data-reveal`, `data-stack-card`, `data-svc-item`, `data-hub-chip`,
-`data-org-node`, `data-magnetic`, `data-tilt`, `data-case-open`, and more).
+them (`data-reveal`, `data-svc-item`, `data-hub-chip`, `data-org-node`,
+`data-magnetic`, `data-tilt`, and more).
+
+## Update the portfolio
+
+Edit `tools/narratives.json` for project order, copy, and image references.
+Place a study's PDF at `assets/case-studies/<slug>.pdf` when adding its
+`caseStudy` content. Run `python3 tools/build-work-pages.py` to regenerate the
+homepage cards, detail pages, and sitemap. Commit the generated files with their
+sources.
+
+Vercel serves project URLs without `.html`. With Python's static server, open
+detail pages directly by filename, for example `/work/eduviola.html`.
 
 ## Where the assets came from
 
@@ -68,8 +81,8 @@ them (`data-reveal`, `data-stack-card`, `data-svc-item`, `data-hub-chip`,
 | `logo-dark.webp`, `logo-light.webp` | Viola Creative wordmark, supplied with the design as PNG |
 | `og.png` | Generated for this build: the VC mark and hero line on the brand's near-black `#15130E` ground. Rendered at 2400x1260 (2x of the 1.91:1 spec) and composed with no small type, so it stays legible when an unfurl shrinks it to ~340px wide. Regenerate by editing the template and re-capturing at `deviceScaleFactor: 2`. |
 | `anime.min.js` | [anime.js 3.2.1](https://github.com/juliangarnier/anime), MIT. Vendored deliberately — the design file hotlinked jsDelivr, and a third-party CDN is an availability and privacy dependency a marketing site does not need. Pinned; re-vendor by hand to change the version. |
-| `assets/work/*` | Headless captures of each project's live site, cookie banners and modals dismissed first, cropped 2:1 |
-| `assets/work/m/*` | The same sites captured at 430x932 with a mobile UA, cropped to the phone card's 0.63 aspect |
+| `assets/work/` | Product screenshots and captures of published sites, encoded as WebP |
+| `assets/case-studies/` | The original Viola Creative case-study PDFs |
 | `assets/svc/*` | Drawn for this build. One system: near-black ground, the design's 135deg hairline texture, cream geometry, one red accent each |
 | Fonts | Space Grotesk, Space Mono and Instrument Serif from Google Fonts, loaded via `<link>` with `preconnect` |
 
@@ -95,8 +108,8 @@ future edit:
   throwing frame cannot kill scroll tracking for the rest of the session.
 
 With JavaScript disabled the page still reads completely: a `<noscript>` block
-unfolds the services accordion and the case studies, which are otherwise
-script-driven. With `prefers-reduced-motion: reduce` every animation goes static.
+unfolds the services accordion. Project pages and PDFs use ordinary links.
+With `prefers-reduced-motion: reduce` every animation goes static.
 
 ## Deploy
 

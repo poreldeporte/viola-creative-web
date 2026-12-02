@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FC Noise, Soccer league operations | Viola Creative</title>
-<meta name="description" content="FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.">
+<title>FCnoise, Soccer league operations | Viola Creative</title>
+<meta name="description" content="We built a bilingual platform for FCnoise that connects season setup, on-field operations, and the public site. League staff can follow a roster from team registration through the match report and standings.">
 <link rel="canonical" href="https://www.violacreative.com/work/fc-noise">
 <meta property="og:type" content="article">
-<meta property="og:title" content="FC Noise, Soccer league operations | Viola Creative">
-<meta property="og:description" content="FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.">
+<meta property="og:title" content="FCnoise, Soccer league operations | Viola Creative">
+<meta property="og:description" content="We built a bilingual platform for FCnoise that connects season setup, on-field operations, and the public site. League staff can follow a roster from team registration through the match report and standings.">
 <meta property="og:url" content="https://www.violacreative.com/work/fc-noise">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/fc-noise.webp">
-<meta property="og:image:alt" content="FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/fc-noise/cover.webp">
+<meta property="og:image:alt" content="FCnoise’s matchday homepage with players on a Miami soccer field">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/fc-noise.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/fc-noise/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -175,18 +224,18 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "FC Noise"
+     "name": "FCnoise"
     }
    ]
   },
   {
    "@type": "CreativeWork",
    "@id": "https://www.violacreative.com/work/fc-noise#work",
-   "name": "FC Noise",
-   "headline": "FC Noise",
-   "description": "FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.",
+   "name": "FCnoise",
+   "headline": "FCnoise",
+   "description": "We built a bilingual platform for FCnoise that connects season setup, on-field operations, and the public site. League staff can follow a roster from team registration through the match report and standings.",
    "url": "https://www.violacreative.com/work/fc-noise",
-   "image": "https://www.violacreative.com/assets/work/fc-noise.webp",
+   "image": "https://www.violacreative.com/assets/work/fc-noise/cover.webp",
    "about": "Soccer league operations",
    "keywords": "Product design, Platform engineering, Matchday operations",
    "creator": {
@@ -207,70 +256,113 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 04 / 15</span>
-      <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">FC NOISE</span></span>
-    </div>
+    <nav class="topbar mono" aria-label="Breadcrumb">
+      <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">FCNOISE</span></span>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/fc-noise.webp">
-      <img src="../assets/work/fc-noise.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
+    <header class="case-intro">
+      <div>
         <p class="kicker mono">LEAGUE MANAGEMENT</p>
-        <h1><span class="clip"><span data-line style="display:block">FC Noise</span></span></h1>
+        <h1>FCnoise</h1>
       </div>
-      <div class="meta">
-        <dl>
-          <dt class="mono">CLIENT</dt><dd>FC Noise</dd>
+      <div class="case-lead">
+        <p>We built a bilingual platform for FCnoise that connects season setup, on-field operations, and the public site. League staff can follow a roster from team registration through the match report and standings.</p>
+        <a class="case-pdf" href="/assets/case-studies/fc-noise.pdf" target="_blank" rel="noopener" aria-label="Read the FCnoise case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/fc-noise/cover-small.webp"><img src="/assets/work/fc-noise/cover.webp" width="1600" height="1112" decoding="async" fetchpriority="high" alt="FCnoise’s matchday homepage with players on a Miami soccer field"></picture></div>
+      <figcaption class="case-note">This internal demo uses fictional operational records and FCnoise’s public photography and stories.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">SECTOR</dt><dd>Soccer league operations</dd>
           <dt class="mono">SERVICES</dt><dd><span>Product design</span><span>Platform engineering</span><span>Matchday operations</span></dd>
           <dt class="mono">STATUS</dt><dd>Internal demo</dd>
-        </dl>
-      </div>
-      <div class="story">
-        <p>FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.</p>
-        <p>On game day, the operations team can see which matches share a venue, which field each one needs and when the next game kicks off. Staff can open a fixture directly from the schedule to review the score, goals and match details.</p>
-        <p>Results go through a review step before they reach the league’s public standings. If a result needs a correction, staff can return to the match record and see the goals and assists behind the score.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-    <figure style="margin:0 5vw clamp(36px,6vh,78px)">
-      <img src="../assets/work/fc-noise-result.webp" width="1400" height="700"
-           loading="lazy" decoding="async" alt="" style="display:block;width:100%;height:auto">
-      <figcaption class="mono" style="margin-top:12px;color:#5d574c;font-size:13px">The published match record. League staff can check the score against individual goals and assists. Fictional demo data. <a href="../assets/work/fc-noise-result.webp" target="_blank" rel="noopener noreferrer">View full size &#8599;</a></figcaption>
-    </figure>
-    <div class="quote">
-      <blockquote><span class="ital">&ldquo;</span>From the game-day schedule, a league operator can open the match behind a score.<span class="ital">&rdquo;</span></blockquote>
-      <div class="device">
-        <span class="screen media" data-cover data-delay="120">
-          <span class="notch"></span>
-          <img src="../assets/work/phone/fc-noise.webp" width="620" height="1344" loading="lazy" decoding="async"
-               alt="FC Noise on a phone">
-        </span>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Set up the season once</h2>
+          <p>League staff register teams and rosters for a season, then use those records across its league stage and cups. Administrators schedule fixtures and control cup advancement.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/fc-noise/season.webp" target="_blank" rel="noopener" aria-label="View full-size image of FCnoise administration view listing the tournaments in an example season">
+              <img src="/assets/work/fc-noise/season.webp" width="1600" height="1112"
+                   alt="FCnoise administration view listing the tournaments in an example season" loading="lazy" decoding="async">
+            </a>
+            <figcaption>One season holds the league stage and cups.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Check in players and record the match</h2>
+          <p>The matchday crew confirms players and shirt numbers from the team roster. The referee logs goals and cards against those players and prepares the report. A confirmed check-in becomes a player appearance when the result is published.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/fc-noise/checkin-detail.webp" target="_blank" rel="noopener" aria-label="View full-size image of Match check-in screen showing confirmed players for both teams">
+              <img src="/assets/work/fc-noise/checkin-detail.webp" width="1180" height="1000"
+                   alt="Match check-in screen showing confirmed players for both teams" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The operations team checks in both squads.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/fc-noise/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile referee view with the running score and event controls">
+              <img src="/assets/work/fc-noise/mobile.webp" width="390" height="844"
+                   alt="Mobile referee view with the running score and event controls" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The referee records the match on a phone.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Publish the record the standings use</h2>
+          <p>An administrator reviews the score and scorers before publishing. The public score, standings, and player statistics then use that approved record. Corrections keep the previous revision and the reason for the change.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/fc-noise/match-result.webp" target="_blank" rel="noopener" aria-label="View full-size image of Match result editor with scores and named scorers for both teams">
+              <img src="/assets/work/fc-noise/match-result.webp" width="1600" height="1112"
+                   alt="Match result editor with scores and named scorers for both teams" loading="lazy" decoding="async">
+            </a>
+            <figcaption>An administrator reviews the score and scorers.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/fc-noise/standings.webp" target="_blank" rel="noopener" aria-label="View full-size image of Public FCnoise league table ranked by results and points">
+              <img src="/assets/work/fc-noise/standings.webp" width="1440" height="1000"
+                   alt="Public FCnoise league table ranked by results and points" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The league table reflects the published result.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Give the league a public home</h2>
+          <p>The same site publishes fixtures, statistics, and league stories in English and Spanish. Teams and individual players can enquire through the site. Staff follow up in a private inbox.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/fc-noise/news.webp" target="_blank" rel="noopener" aria-label="View full-size image of FCnoise stories page with league articles and match photography">
+              <img src="/assets/work/fc-noise/news.webp" width="1600" height="1112"
+                   alt="FCnoise stories page with league articles and match photography" loading="lazy" decoding="async">
+            </a>
+            <figcaption>FCnoise can publish and update its own league stories.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/spatioterra">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/spatioterra.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="SpatioTerra spatiotemporal mesh platform"></span>
+            <span class="media" data-cover data-delay="0"><picture><img src="/assets/work/spatioterra.webp" width="1400" height="700" decoding="async" loading="lazy" alt="SpatioTerra spatiotemporal mesh platform"></picture></span>
             <h3>SpatioTerra</h3><p class="mono">ONE GOVERNED LAYER FOR THE PHYSICAL WORLD</p>
           </a></li>
           <li><a href="/work/por-el-deporte-app">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/pordeporte-app.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Por El Deporte app on the App Store"></span>
-            <h3>Por El Deporte App</h3><p class="mono">THE WEEKLY RUN, FINALLY ON THE RECORD</p>
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/por-el-deporte-app/cover-small.webp"><img src="/assets/work/por-el-deporte-app/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="Por El Deporte web app with the upcoming kickoff, roster status, and community activity"></picture></span>
+            <h3>Por El Deporte App</h3><p class="mono">THE WEEKLY GAME, FROM ROSTER TO MATCH REPORT</p>
           </a></li>
       </ul>
     </section>

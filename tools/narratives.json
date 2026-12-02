@@ -9,30 +9,87 @@
    "Platform engineering",
    "Learning management software"
   ],
-  "paragraphs": [
-   "EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.",
-   "We built the tools on both sides of a course. An instructor can write a lesson, add video or a quiz, schedule a live class and arrange courses into a learning path. Learners can pick up where they left off and earn a certificate. The organization chooses the branding and manages enrollment and progress.",
-   "AulaGIS runs its ArcGIS academy on EduViola. Its instructors publish courses in Spanish for people who work with maps and geographic data. Visitors to aulagis.com see the academy’s own identity, catalog and learning paths."
-  ],
-  "pullQuote": "A provider can teach the same course in several client academies, each with its own seats and access.",
   "oneLiner": "Branded academies for teams and training providers",
   "url": "https://eduviola.com/",
   "host": "eduviola.com",
   "start": "a learning platform project",
-  "img": "assets/work/eduviola.webp",
-  "mobile": "assets/work/m/eduviola.webp",
-  "phone": "assets/work/phone/eduviola.webp",
-  "alt": "EduViola academy platform homepage with an illustrated open book",
-  "cardText": "E-learning software for organizations and the clients they train",
-  "related": {
-   "label": "CLIENT ACADEMY",
-   "slug": "aulagis"
-  },
-  "screen": {
-   "src": "assets/work/eduviola-editor.webp",
-   "width": 1440,
-   "height": 1000,
-   "caption": "The course editor. An instructor builds a GIS lesson inside an example academy."
+  "img": "assets/work/eduviola/cover.webp",
+  "mobile": "assets/work/eduviola/cover-small.webp",
+  "alt": "EduViola’s public homepage with its open-book illustration",
+  "cardText": "Branded academies, course licensing, and verifiable credentials",
+  "related": [
+   {
+    "label": "CLIENT ACADEMY",
+    "slug": "aulagis"
+   }
+  ],
+  "width": 1600,
+  "height": 1067,
+  "caseStudy": {
+   "intro": "We built EduViola so a training provider can license a course to an employer, the employer can assign seats in its own academy, and each learner keeps a record of what they earned.",
+   "note": "The academy workspaces show fictional organizations, learners, and training records.",
+   "sections": [
+    {
+     "title": "From license to assignment",
+     "text": "The provider sets the access dates and seat limit for each course. The employer sees which seats are still available, can bring in its roster by CSV, and assigns a single course or a sequence of courses under its own academy identity.",
+     "images": [
+      {
+       "src": "assets/work/eduviola/provider-license.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Provider license showing course access dates and seat limits",
+       "caption": "The provider sets terms by course."
+      },
+      {
+       "src": "assets/work/eduviola/team-assignments.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Employer workspace listing learners, course assignments, and progress",
+       "caption": "The employer assigns courses to its team."
+      }
+     ]
+    },
+    {
+     "title": "A lesson can lead to practical work",
+     "text": "Instructors can combine readings, videos, labs, and quizzes. Learners resume where they left off, including on a phone, and can send practical work for review. An instructor can request a revision and return feedback alongside the submission.",
+     "images": [
+      {
+       "src": "assets/work/eduviola/learner-feedback.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Vehicle Inspection Lab with the reviewer’s feedback and a resubmission option",
+       "caption": "An instructor returns feedback on a practical submission."
+      },
+      {
+       "src": "assets/work/eduviola/mobile.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Road Safety Essentials lesson with a vehicle inspection scenario",
+       "caption": "A learner resumes a safety lesson on a phone."
+      }
+     ]
+    },
+    {
+     "title": "Credentials with a record behind them",
+     "text": "A learner can share a verification link showing the issuer, course, dates, and current validity. When the course requires practical approval, that decision controls the final award. For webinars, staff review live attendance and replay activity, then confirm attendance before issuing a certificate.",
+     "images": [
+      {
+       "src": "assets/work/eduviola/credential-verification.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Credential verification page showing the course, learner, issuer, and validity",
+       "caption": "A public page verifies a learner’s credential."
+      },
+      {
+       "src": "assets/work/eduviola/webinar-attendance.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Webinar attendance report with a connection timeline and participant records",
+       "caption": "Staff review attendance for a live briefing."
+      }
+     ]
+    }
+   ]
   }
  },
  {
@@ -48,21 +105,82 @@
    "Design system",
    "Content design"
   ],
-  "paragraphs": [
-   "Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.",
-   "Visitors can search by insurance, language, specialty and age. A counselor can go straight to the student resources. A Spanish-speaking family can open a filtered list of providers, see who offers virtual visits and check which plans a practice accepts.",
-   "The directory puts a provider’s contact details beside the facts a family needs to decide whom to call. Crisis contacts are visible from the homepage, alongside a separate path for caregivers looking for support."
-  ],
-  "pullQuote": "A family can check age range, language and insurance before making the first call.",
   "oneLiner": "Find local care by insurance, language and specialty",
   "url": "https://themindfulnetwork.com/",
   "host": "themindfulnetwork.com",
   "start": "a directory project",
-  "img": "assets/work/mindfulnetwork.webp",
-  "mobile": "assets/work/m/mindfulnetwork.webp",
-  "alt": "The Mindful Network therapist directory",
-  "phone": "assets/work/phone/mindfulnetwork.webp",
-  "cardText": "A South Florida directory for finding mental health care"
+  "img": "assets/work/the-mindful-network/cover.webp",
+  "mobile": "assets/work/the-mindful-network/cover-small.webp",
+  "alt": "The Mindful Network directory homepage with search by specialty, location, and insurance",
+  "cardText": "A South Florida directory for finding mental health care",
+  "width": 1440,
+  "height": 980,
+  "caseStudy": {
+   "intro": "We designed and built a South Florida mental health directory that lets families check a provider’s listed insurance, age groups, language, and session format before reaching out.",
+   "note": "Screens are from the public directory and resource pages.",
+   "sections": [
+    {
+     "title": "Start with what the family needs",
+     "text": "People can search directly or choose a starting point such as child and adolescent care, evaluations, or care in Spanish. The selected filters travel with the directory link, so a family can return to the same results or share them.",
+     "images": [
+      {
+       "src": "assets/work/the-mindful-network/browse-by-need.webp",
+       "width": 1080,
+       "height": 534,
+       "alt": "Directory shortcuts for therapy, psychiatry, children and teens, and evaluations",
+       "caption": "Each shortcut opens a filtered search."
+      },
+      {
+       "src": "assets/work/the-mindful-network/filtered-results.webp",
+       "width": 1080,
+       "height": 375,
+       "alt": "Spanish-language filter applied to a list of mental health providers",
+       "caption": "Results show the facts people use to make a shortlist."
+      }
+     ]
+    },
+    {
+     "title": "Check the details before calling",
+     "text": "Search cards summarize each listing. Profiles put insurance plans and payment options beside age groups and session formats. The responsive search keeps those filters within reach on a phone.",
+     "images": [
+      {
+       "src": "assets/work/the-mindful-network/provider-insurance.webp",
+       "width": 716,
+       "height": 326,
+       "alt": "Provider profile with insurance carriers and a sliding-scale option",
+       "caption": "A profile lists insurance and payment options."
+      },
+      {
+       "src": "assets/work/the-mindful-network/mobile.webp",
+       "width": 390,
+       "height": 844,
+       "alt": "Mobile directory search with specialty, location, and insurance fields",
+       "caption": "Specialty, location, and insurance filters on mobile."
+      }
+     ]
+    },
+    {
+     "title": "Give students and caregivers a next step",
+     "text": "The student page opens a search with relevant age groups selected. The caregiver page describes what a coaching session can cover and how to request one. The team maintains the directory’s structured listings and resource pages in Sanity.",
+     "images": [
+      {
+       "src": "assets/work/the-mindful-network/student-resources.webp",
+       "width": 1080,
+       "height": 521,
+       "alt": "Student resources and instructions for a focused directory search",
+       "caption": "The student page explains how to find care."
+      },
+      {
+       "src": "assets/work/the-mindful-network/caregiver-resources.webp",
+       "width": 1080,
+       "height": 441,
+       "alt": "Caregiver coaching page offering mentorship and practical tools",
+       "caption": "Caregivers can see what support covers."
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "aulagis",
@@ -75,29 +193,92 @@
    "EduViola implementation",
    "Course catalog and learning paths"
   ],
-  "paragraphs": [
-   "AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.",
-   "Someone opening ArcGIS for the first time can start with GIS Primeros Pasos. A more experienced analyst can find instructor-led training in ArcGIS Enterprise or multiuser geodatabases. Course listings show the level, format and, where available, the duration and price.",
-   "The academy also groups courses by the work a learner wants to do, from making a first map to collecting data in the field. Learners can follow a sequence and share a completion certificate that others can verify on the AulaGIS site."
-  ],
-  "pullQuote": "A learner can start with a first map and come back to learn how to publish it.",
   "oneLiner": "An ArcGIS academy powered by EduViola",
-  "url": "https://aulagis.com/",
+  "url": "https://www.aulagis.com/o/aulagis",
   "host": "aulagis.com",
   "start": "a learning platform project",
-  "img": "assets/work/aulagis.webp",
-  "mobile": "assets/work/m/aulagis.webp",
-  "alt": "AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS",
-  "phone": "assets/work/phone/aulagis.webp",
-  "cardText": "ArcGIS training in Spanish, powered by EduViola",
-  "related": {
-   "label": "LEARNING PLATFORM",
-   "slug": "eduviola"
+  "img": "assets/work/aulagis/cover.webp",
+  "mobile": "assets/work/aulagis/cover-small.webp",
+  "alt": "AulaGIS academy homepage with a dotted globe and the heading Capacitación en ArcGIS",
+  "cardText": "ArcGIS training in Spanish, from the catalog to the map",
+  "related": [
+   {
+    "label": "LEARNING PLATFORM",
+    "slug": "eduviola"
+   }
+  ],
+  "width": 1600,
+  "height": 1067,
+  "caseStudy": {
+   "intro": "We built AulaGIS’s Spanish-language ArcGIS academy on EduViola. Learners can find courses by the tools they use, work with live maps inside their lessons, and attend instructor-led webinars.",
+   "note": "The catalog is public. The lesson, webinar, and account examples use demonstration data.",
+   "sections": [
+    {
+     "title": "Find training by tool or by goal",
+     "text": "The academy’s dotted globe resolves into the AulaGIS wordmark as visitors scroll. Its catalog uses tags from published courses to build the ArcGIS tool directory. A learner can choose StoryMaps, read the full syllabus before enrolling, or follow a learning path organized around a task like publishing a web map.",
+     "images": [
+      {
+       "src": "assets/work/aulagis/arcgis-tool-directory.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "AulaGIS directory with filters for ArcGIS tools",
+       "caption": "The tool directory is drawn from the public catalog."
+      },
+      {
+       "src": "assets/work/aulagis/storymaps-course.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Public ArcGIS StoryMaps course page with a description and enrollment panel",
+       "caption": "Course pages show the syllabus and enrollment options."
+      }
+     ]
+    },
+    {
+     "title": "Work with the map inside the lesson",
+     "text": "In a river-access exercise, learners explore a published Esri Canada StoryMap with the instructor’s question still in view. Authors can preview Markdown, callouts, and embedded maps as students see them. An academy can import revised lesson files into the same draft and review it again before publishing.",
+     "images": [
+      {
+       "src": "assets/work/aulagis/storymap-in-lesson.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Esri Canada StoryMap embedded in the AulaGIS lesson player",
+       "caption": "An interactive StoryMap inside the desktop lesson."
+      },
+      {
+       "src": "assets/work/aulagis/mobile.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile AulaGIS lesson with a StoryMap and instructions for the exercise",
+       "caption": "The same exercise on a phone."
+      }
+     ]
+    },
+    {
+     "title": "Teach live and review the replay",
+     "text": "Staff manage registrations and waitlists. Cohosts can share a map, narrate, and run polls or moderate questions. Afterward, staff review edits and correct the transcript before publishing an approved replay to verified attendees.",
+     "images": [
+      {
+       "src": "assets/work/aulagis/cohost-production.webp",
+       "width": 1366,
+       "height": 768,
+       "alt": "Webinar production view with two presenters and a shared screen",
+       "caption": "Cohosts preview a rehearsal before going live."
+      },
+      {
+       "src": "assets/work/aulagis/recording-editor.webp",
+       "width": 1366,
+       "height": 1259,
+       "alt": "Recording editor with replay preview and segment controls",
+       "caption": "Staff can review an edited recording before publishing."
+      }
+     ]
+    }
+   ]
   }
  },
  {
   "slug": "fc-noise",
-  "name": "FC Noise",
+  "name": "FCnoise",
   "kicker": "LEAGUE MANAGEMENT",
   "sector": "Soccer league operations",
   "services": [
@@ -105,25 +286,86 @@
    "Platform engineering",
    "Matchday operations"
   ],
-  "paragraphs": [
-   "FC Noise gives soccer league staff one place to run a season. They can set up competitions and tournaments, register teams and rosters, and schedule fixtures by field and kickoff time. The internal demo shown here uses fictional teams and match records.",
-   "On game day, the operations team can see which matches share a venue, which field each one needs and when the next game kicks off. Staff can open a fixture directly from the schedule to review the score, goals and match details.",
-   "Results go through a review step before they reach the league’s public standings. If a result needs a correction, staff can return to the match record and see the goals and assists behind the score."
-  ],
-  "pullQuote": "From the game-day schedule, a league operator can open the match behind a score.",
   "oneLiner": "Fixtures, matchday operations and verified results",
   "start": "a sports platform project",
   "status": "Internal demo",
-  "img": "assets/work/fc-noise.webp",
-  "mobile": "assets/work/m/fc-noise.webp",
-  "phone": "assets/work/phone/fc-noise.webp",
-  "alt": "FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams",
-  "cardText": "Soccer league management, from rosters to match results",
-  "screen": {
-   "src": "assets/work/fc-noise-result.webp",
-   "width": 1400,
-   "height": 700,
-   "caption": "The published match record. League staff can check the score against individual goals and assists. Fictional demo data."
+  "img": "assets/work/fc-noise/cover.webp",
+  "mobile": "assets/work/fc-noise/cover-small.webp",
+  "alt": "FCnoise’s matchday homepage with players on a Miami soccer field",
+  "cardText": "Miami soccer league operations, from team rosters to official results",
+  "width": 1600,
+  "height": 1112,
+  "caseStudy": {
+   "intro": "We built a bilingual platform for FCnoise that connects season setup, on-field operations, and the public site. League staff can follow a roster from team registration through the match report and standings.",
+   "note": "This internal demo uses fictional operational records and FCnoise’s public photography and stories.",
+   "sections": [
+    {
+     "title": "Set up the season once",
+     "text": "League staff register teams and rosters for a season, then use those records across its league stage and cups. Administrators schedule fixtures and control cup advancement.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/season.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "FCnoise administration view listing the tournaments in an example season",
+       "caption": "One season holds the league stage and cups."
+      }
+     ]
+    },
+    {
+     "title": "Check in players and record the match",
+     "text": "The matchday crew confirms players and shirt numbers from the team roster. The referee logs goals and cards against those players and prepares the report. A confirmed check-in becomes a player appearance when the result is published.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/checkin-detail.webp",
+       "width": 1180,
+       "height": 1000,
+       "alt": "Match check-in screen showing confirmed players for both teams",
+       "caption": "The operations team checks in both squads."
+      },
+      {
+       "src": "assets/work/fc-noise/mobile.webp",
+       "width": 390,
+       "height": 844,
+       "alt": "Mobile referee view with the running score and event controls",
+       "caption": "The referee records the match on a phone."
+      }
+     ]
+    },
+    {
+     "title": "Publish the record the standings use",
+     "text": "An administrator reviews the score and scorers before publishing. The public score, standings, and player statistics then use that approved record. Corrections keep the previous revision and the reason for the change.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/match-result.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "Match result editor with scores and named scorers for both teams",
+       "caption": "An administrator reviews the score and scorers."
+      },
+      {
+       "src": "assets/work/fc-noise/standings.webp",
+       "width": 1440,
+       "height": 1000,
+       "alt": "Public FCnoise league table ranked by results and points",
+       "caption": "The league table reflects the published result."
+      }
+     ]
+    },
+    {
+     "title": "Give the league a public home",
+     "text": "The same site publishes fixtures, statistics, and league stories in English and Spanish. Teams and individual players can enquire through the site. Staff follow up in a private inbox.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/news.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "FCnoise stories page with league articles and match photography",
+       "caption": "FCnoise can publish and update its own league stories."
+      }
+     ]
+    }
+   ]
   }
  },
  {
@@ -159,30 +401,95 @@
   "slug": "por-el-deporte-app",
   "name": "Por El Deporte App",
   "client": "Por El Deporte",
-  "kicker": "MOBILE APP",
+  "kicker": "WEB & IOS APP",
   "sector": "Community sports software",
   "services": [
-   "Product strategy",
    "Product design",
-   "iOS engineering",
    "Design system",
-   "App Store creative"
+   "iOS and web engineering"
   ],
-  "paragraphs": [
-   "The weekly run has all the apparatus of a real competition and none of its record. Twelve places, two captains, and a scoreline that mattered on Sunday night. By Tuesday it has scrolled out of a group chat. So have the waitlist, the drop-outs and the argument about who was actually on the winning side. Recreational sport is still organised the way it has been for decades, on a thread, a spreadsheet and one person's memory.",
-   "Por El Deporte is an iPhone app for a community that plays together regularly. The home screen answers two questions. What am I in for, and what can I claim? Each game carries capacity counters, open spots, waitlist status and a single button. A live draft room runs the pick in real time: rounds, captains, who is still available. When it is over the game closes into a recap with both sides and the score, and the table moves.",
-   "The idea behind it is that a kickabout deserves the furniture of a proper league. Every player row carries a form guide, the last five results as W and L chips, so a captain picks on evidence rather than memory. The leaderboard has a podium; profiles keep a rating and badges that fill as you keep turning up. All of it sits in near-black, which leaves the club crest and its orange to do the only shouting. Every card offers one clear thing to do."
-  ],
-  "pullQuote": "A kickabout deserves the furniture of a proper league.",
-  "oneLiner": "The weekly run, finally on the record",
+  "oneLiner": "The weekly game, from roster to match report",
   "url": "https://apps.apple.com/us/app/por-el-deporte/id6756241207",
   "host": "the App Store",
-  "start": "a mobile app project",
-  "img": "assets/work/pordeporte-app.webp",
-  "mobile": "assets/work/m/pordeporte-app.webp",
-  "alt": "Por El Deporte app on the App Store",
-  "phone": null,
-  "cardText": "Pick-up football, organised end to end"
+  "start": "a community sports project",
+  "img": "assets/work/por-el-deporte-app/cover.webp",
+  "mobile": "assets/work/por-el-deporte-app/cover-small.webp",
+  "alt": "Por El Deporte web app with the upcoming kickoff, roster status, and community activity",
+  "cardText": "A community football platform for pickup games, drafts, and seasons",
+  "width": 1600,
+  "height": 1067,
+  "caseStudy": {
+   "intro": "We designed and built Por El Deporte for iOS and web so football communities can organize pickup games, run a season, and keep a record of who played and what happened.",
+   "note": "Product screens show fictional players, fixtures, and results.",
+   "sections": [
+    {
+     "title": "Get from an invitation to a lineup",
+     "text": "Organizers publish community pages and share invitations by link or QR code. Players confirm places or join a waitlist from the game page. When captains pick teams, everyone in the draft room can follow the turn, available players, and live team boards.",
+     "images": [
+      {
+       "src": "assets/work/por-el-deporte-app/live-draft.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Live draft room with a team board, formations, and available players",
+       "caption": "Captains and players follow the same draft."
+      },
+      {
+       "src": "assets/work/por-el-deporte-app/mobile.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile game page showing kickoff, venue, and the roster",
+       "caption": "The game page shows kickoff and who has confirmed."
+      }
+     ]
+    },
+    {
+     "title": "Manage the fixtures for a lasting team",
+     "text": "Managers can give a team its own crest and squad, import a schedule from a photo, PDF, or spreadsheet, and review the extracted fixtures. Players mark availability and managers save a formation. Members can share the fixture with lineups, venue, and kickoff details in view.",
+     "images": [
+      {
+       "src": "assets/work/por-el-deporte-app/team-overview.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Team overview with crest, upcoming fixture, and season details",
+       "caption": "A persistent squad keeps its own fixtures and record."
+      },
+      {
+       "src": "assets/work/por-el-deporte-app/team-fixture.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile team fixture showing kickoff time, opponent, and availability",
+       "caption": "The fixture brings availability and lineup together."
+      }
+     ]
+    },
+    {
+     "title": "Keep the match in the record",
+     "text": "Confirmed scores, MVP votes, and playing history carry into each community’s records. El Diario writes a readable report from recorded match facts. A read-only assistant can answer questions about permitted fixtures, standings, and player history.",
+     "images": [
+      {
+       "src": "assets/work/por-el-deporte-app/match-report.webp",
+       "width": 1600,
+       "height": 397,
+       "alt": "El Diario match report beside a recorded three–nil score",
+       "caption": "El Diario presents an account of the match alongside the score."
+      },
+      {
+       "src": "assets/work/por-el-deporte-app/player-profile.webp",
+       "width": 1560,
+       "height": 456,
+       "alt": "Player profile with community rating, appearance count, and honors",
+       "caption": "Player profiles keep a community-level record."
+      }
+     ]
+    }
+   ]
+  },
+  "related": [
+   {
+    "label": "STOREFRONT",
+    "slug": "por-el-deporte"
+   }
+  ]
  },
  {
   "slug": "moen",
@@ -220,25 +527,159 @@
   "kicker": "PRODUCT DESIGN",
   "sector": "Studio management software",
   "services": [
-   "Website design",
    "Product design",
-   "Interactive prototyping"
+   "Interactive prototyping",
+   "Design system and handoff"
   ],
-  "paragraphs": [
-   "Symplian is a design prototype for the people who run children's dance, music and art studios. We designed the public website and four connected experiences around the everyday work of booking a class, teaching it and keeping the books.",
-   "A parent can try registration, open the family calendar and book a make-up class. An instructor opens the day's roster to take attendance or looks up the lesson plan. At the front desk, the studio console brings class capacity, staff schedules and outstanding balances into view.",
-   "On the public site, the words “Go teach.” stretch across a bright yellow screen. The family portal opens more quietly with studio notices, the week's classes and a balance a parent can check on their phone."
-  ],
-  "pullQuote": "Go teach.",
   "oneLiner": "A class from sign-up to roll call",
   "url": "https://symplian.com/",
   "host": "symplian.com",
   "start": "a studio software project",
-  "img": "assets/work/symplian.webp",
-  "mobile": "assets/work/m/symplian.webp",
-  "alt": "Symplian’s yellow Go teach homepage with a preview of the studio console",
-  "phone": "assets/work/phone/symplian.webp",
-  "cardText": "Studio management for people who teach children"
+  "img": "assets/work/symplian/cover.webp",
+  "mobile": "assets/work/symplian/cover-small.webp",
+  "alt": "Symplian’s yellow product site featuring a preview of the studio console",
+  "cardText": "Studio operations from family registration to attendance and billing",
+  "status": "Interactive prototype",
+  "width": 1440,
+  "height": 980,
+  "caseStudy": {
+   "intro": "We designed and prototyped Symplian so a teaching studio can connect registration, attendance, make-up classes, and family billing across its public site and staff and family portals.",
+   "note": "The interactive prototype uses illustrative studio records and figures.",
+   "sections": [
+    {
+     "title": "Register for the right kind of program",
+     "text": "A family begins by choosing a term, camp, single-day program, private lesson, pop-up, or party. The form asks for the dates, details, and policies that apply. Private lessons go through approval, and parties start with an enquiry.",
+     "images": [
+      {
+       "src": "assets/work/symplian/registration.webp",
+       "width": 1440,
+       "height": 980,
+       "alt": "Symplian registration picker with six program types",
+       "caption": "Families begin by choosing a program."
+      },
+      {
+       "src": "assets/work/symplian/camp-registration.webp",
+       "width": 1440,
+       "height": 980,
+       "alt": "Camp enrollment form with family details and enrollment summary",
+       "caption": "Camp registration asks for details that apply to the program."
+      }
+     ]
+    },
+    {
+     "title": "Give families and teachers a view of the same class",
+     "text": "Families can see each child’s bookings, upcoming classes, and balance. Instructors see the day’s roster, attendance, and class alerts. A guardian can report an absence and request an eligible make-up slot for the front desk to review.",
+     "images": [
+      {
+       "src": "assets/work/symplian/instructor-portal.webp",
+       "width": 1440,
+       "height": 980,
+       "alt": "Instructor portal with today’s sessions and attendance registers",
+       "caption": "Instructors start with their teaching schedule."
+      },
+      {
+       "src": "assets/work/symplian/mobile.webp",
+       "width": 390,
+       "height": 844,
+       "alt": "Mobile family portal with upcoming classes and an account balance",
+       "caption": "Guardians can check their schedule and account on mobile."
+      }
+     ]
+    },
+    {
+     "title": "Keep a billing history for the household",
+     "text": "The console shows the front desk where capacity, waitlists, and failed payments need attention. Siblings share the same family account. A billing correction creates an adjustment on that account and preserves the original charge.",
+     "images": [
+      {
+       "src": "assets/work/symplian/studio-console.webp",
+       "width": 1440,
+       "height": 980,
+       "alt": "Symplian studio console with schedule, capacity alerts, and operational totals",
+       "caption": "The console shows what needs attention today."
+      },
+      {
+       "src": "assets/work/symplian/studio-billing.webp",
+       "width": 1440,
+       "height": 980,
+       "alt": "Symplian billing workspace with an itemized transaction ledger",
+       "caption": "The billing view keeps invoices, credits, and refunds together."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cobranzas",
+  "name": "Cobranzas",
+  "kicker": "FINANCE OPERATIONS",
+  "sector": "Accounts receivable",
+  "services": [
+   "Product design",
+   "Microsoft Teams app engineering",
+   "Data and workflow design"
+  ],
+  "status": "Internal tool",
+  "start": "an operations software project",
+  "img": "assets/work/cobranzas/cover.webp",
+  "mobile": "assets/work/cobranzas/cover-small.webp",
+  "oneLiner": "Accounts receivable in Microsoft Teams",
+  "cardText": "Invoice follow-up and workbook review inside Microsoft Teams",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Cobranzas receivables dashboard with a balance breakdown and overdue portfolio chart",
+  "caseStudy": {
+   "intro": "We built a Spanish-language Microsoft Teams app that puts approved Excel balances and the collections team’s follow-up on the same invoice.",
+   "note": "The client is anonymized. The examples use fictional accounts and figures.",
+   "sections": [
+    {
+     "title": "Review a workbook before balances go live",
+     "text": "Accounting keeps Excel as its source. Every upload shows what changed from the last published workbook so an administrator can review and approve it. An invoice keeps its notes, assignments, and follow-up history across uploads.",
+     "images": [
+      {
+       "src": "assets/work/cobranzas/import-review.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Workbook import review comparing current balances with the last published records",
+       "caption": "An administrator checks the differences before publishing."
+      }
+     ]
+    },
+    {
+     "title": "Work from an invoice with a next action",
+     "text": "The queue separates overdue invoices and those without an expected payment date. A collector can open an invoice, record a payment promise, and assign the follow-up to a teammate. That teammate sees the last conversation and the date to check for the transfer.",
+     "images": [
+      {
+       "src": "assets/work/cobranzas/follow-up-agenda.webp",
+       "width": 1600,
+       "height": 1067,
+       "alt": "Collections follow-up agenda showing due dates, assignments, and invoice activity",
+       "caption": "The agenda shows where follow-up is due."
+      },
+      {
+       "src": "assets/work/cobranzas/mobile-invoice.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile invoice detail with an approved balance and the customer’s payment promise",
+       "caption": "An invoice keeps the balance and the next action together."
+      }
+     ]
+    },
+    {
+     "title": "Trace an answer to the published records",
+     "text": "Collectors can ask the read-only assistant a portfolio question in Spanish. The application calculates the figures and links the answer to its cutoff date, invoices, and workbook rows. Staff still record follow-ups and approve balance updates.",
+     "images": [
+      {
+       "src": "assets/work/cobranzas/assistant-with-sources.webp",
+       "width": 1600,
+       "height": 1334,
+       "alt": "Portfolio assistant showing open balances alongside the invoices used to calculate them",
+       "caption": "The answer points back to its source records."
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "aeroterra-usa",
@@ -276,26 +717,89 @@
   "sector": "Institutional asset management",
   "services": [
    "Product strategy",
-   "Product design",
+   "Visual identity",
    "Design system",
-   "Web app",
-   "Brand and identity"
+   "Interactive website"
   ],
-  "paragraphs": [
-   "An investment decision is rarely written down in one place. The evidence sits in a data room and the model in a spreadsheet. The argument is in email and a memo, the approval in someone's memory of the meeting. Ask, long after the fact, why a particular assumption was accepted and the answer is reconstructed rather than read. Agents make this worse before they make it better: more work produced faster, with the same thin trail behind it.",
-   "Agos is an agentic operating system for investment management. It connects evidence, relationships, models, Agent work, review and history across the systems a firm already runs, and holds them as one governed operating state. The system carries three responsibilities: context, computation and control. People and agents propose within assigned permissions; named reviewers approve material changes. Two applications sit on that foundation, Reia for real-estate underwriting and Veia for venture. Private equity and AML review are named next. Excel, Word, mail and CRM keep their jobs.",
-   "The site is drawn as the thing it describes. Its name types itself letter by letter behind a blinking caret; a graph runs beneath the type, dashed strokes travelling its edges so a proposal can be seen moving along a governed path. Motion stops outright under reduced-motion settings. Atkinson Hyperlegible Next carries the prose and Inconsolata carries whatever the machine says (labels, states, connector lists), so a sentence never disguises itself as an output. It is dark by default and light on request."
-  ],
-  "pullQuote": "The reasoning behind a position should be read, not reconstructed from memory.",
-  "oneLiner": "Agents propose. The team still decides.",
+  "oneLiner": "A web experience for an investment operating system",
   "url": "https://iamagos.com/",
   "host": "iamagos.com",
   "start": "an agent platform project",
-  "img": "assets/work/agos.webp",
-  "mobile": "assets/work/m/agos.webp",
-  "alt": "Agos agentic operating system",
-  "phone": "assets/work/phone/agos.webp",
-  "cardText": "An agentic operating system for investment management"
+  "img": "assets/work/agos/cover.webp",
+  "mobile": "assets/work/agos/cover-small.webp",
+  "alt": "Agos’s dark platform overview with a visual map of investment workflows",
+  "cardText": "Product identity and interactive demos for an investment operating system",
+  "width": 1440,
+  "height": 1000,
+  "caseStudy": {
+   "intro": "We helped shape Agos’s product story, identity, and website. The interactive examples show how an investment team can trace evidence through a financial model and see where a person approves a decision.",
+   "note": "Investment, operating, and portfolio examples use synthetic records.",
+   "sections": [
+    {
+     "title": "Make the platform’s capabilities tangible",
+     "text": "Agos presents six capabilities, from gathering evidence and carrying context to computing, coordinating, communicating, and monitoring. Visitors can select one to see the inputs, the result, and the records or tools it works with.",
+     "images": [
+      {
+       "src": "assets/work/agos/six-capabilities.webp",
+       "width": 1112,
+       "height": 626,
+       "alt": "Agos capability map with evidence, memory, computation, coordination, communication, and monitoring",
+       "caption": "The interactive map gives each capability a concrete example."
+      }
+     ]
+    },
+    {
+     "title": "Show the decision and who approves it",
+     "text": "In the operating demo, a cost variance leads back to supporting records. The workflow compares a revised forecast with the accepted case, then sends a proposed rebid to the asset manager for approval. The example tracks the approval and action through follow-up.",
+     "images": [
+      {
+       "src": "assets/work/agos/required-review.webp",
+       "width": 1440,
+       "height": 797,
+       "alt": "Agos operating workflow with forecast comparison and required human review",
+       "caption": "The demo follows the variance from evidence to action."
+      },
+      {
+       "src": "assets/work/agos/mobile.webp",
+       "width": 390,
+       "height": 844,
+       "alt": "Mobile Agos workflow showing the asset manager’s required review",
+       "caption": "The review step on a phone."
+      }
+     ]
+    },
+    {
+     "title": "Connect the system to investment decisions",
+     "text": "Reia illustrates real-estate underwriting with deal evidence and scenario comparisons. Veia shows how venture teams can weigh company evidence, alternatives, and fund consequences. Each example gives visitors a decision to follow through the workspace.",
+     "images": [
+      {
+       "src": "assets/work/agos/reia-application.webp",
+       "width": 1112,
+       "height": 498,
+       "alt": "Reia application preview with a property model and scenario comparison",
+       "caption": "Reia shows a real-estate underwriting scenario."
+      },
+      {
+       "src": "assets/work/agos/veia-application.webp",
+       "width": 1112,
+       "height": 519,
+       "alt": "Veia preview with company evidence and fund impact in one workspace",
+       "caption": "Veia shows company and fund evidence together."
+      }
+     ]
+    }
+   ]
+  },
+  "related": [
+   {
+    "label": "REAL ESTATE APPLICATION",
+    "slug": "reia"
+   },
+   {
+    "label": "VENTURE APPLICATION",
+    "slug": "veia"
+   }
+  ]
  },
  {
   "slug": "veia",
@@ -382,7 +886,13 @@
   "mobile": "assets/work/m/poreldeporte.webp",
   "alt": "Por El Deporte storefront",
   "phone": "assets/work/phone/poreldeporte.webp",
-  "cardText": "The storefront for a Miami football club"
+  "cardText": "The storefront for a Miami football club",
+  "related": [
+   {
+    "label": "COMMUNITY APP",
+    "slug": "por-el-deporte-app"
+   }
+  ]
  },
  {
   "slug": "bmg-kids",

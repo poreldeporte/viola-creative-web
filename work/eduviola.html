@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EduViola, E-learning software | Viola Creative</title>
-<meta name="description" content="EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.">
+<meta name="description" content="We built EduViola so a training provider can license a course to an employer, the employer can assign seats in its own academy, and each learner keeps a record of what they earned.">
 <link rel="canonical" href="https://www.violacreative.com/work/eduviola">
 <meta property="og:type" content="article">
 <meta property="og:title" content="EduViola, E-learning software | Viola Creative">
-<meta property="og:description" content="EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.">
+<meta property="og:description" content="We built EduViola so a training provider can license a course to an employer, the employer can assign seats in its own academy, and each learner keeps a record of what they earned.">
 <meta property="og:url" content="https://www.violacreative.com/work/eduviola">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/eduviola.webp">
-<meta property="og:image:alt" content="EduViola academy platform homepage with an illustrated open book">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/eduviola/cover.webp">
+<meta property="og:image:alt" content="EduViola’s public homepage with its open-book illustration">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/eduviola.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/eduviola/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -184,9 +233,9 @@
    "@id": "https://www.violacreative.com/work/eduviola#work",
    "name": "EduViola",
    "headline": "EduViola",
-   "description": "EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.",
+   "description": "We built EduViola so a training provider can license a course to an employer, the employer can assign seats in its own academy, and each learner keeps a record of what they earned.",
    "url": "https://www.violacreative.com/work/eduviola",
-   "image": "https://www.violacreative.com/assets/work/eduviola.webp",
+   "image": "https://www.violacreative.com/assets/work/eduviola/cover.webp",
    "about": "E-learning software",
    "keywords": "Product design, Platform engineering, Learning management software",
    "creator": {
@@ -207,70 +256,107 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 01 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">EDUVIOLA</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/eduviola.webp">
-      <img src="../assets/work/eduviola.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="EduViola academy platform homepage with an illustrated open book">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
+    <header class="case-intro">
+      <div>
         <p class="kicker mono">LEARNING PLATFORM</p>
-        <h1><span class="clip"><span data-line style="display:block">EduViola</span></span></h1>
+        <h1>EduViola</h1>
       </div>
-      <div class="meta">
-        <dl>
-          <dt class="mono">CLIENT</dt><dd>EduViola</dd>
+      <div class="case-lead">
+        <p>We built EduViola so a training provider can license a course to an employer, the employer can assign seats in its own academy, and each learner keeps a record of what they earned.</p>
+        <a class="case-pdf" href="/assets/case-studies/eduviola.pdf" target="_blank" rel="noopener" aria-label="Read the EduViola case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/eduviola/cover-small.webp"><img src="/assets/work/eduviola/cover.webp" width="1600" height="1067" decoding="async" fetchpriority="high" alt="EduViola’s public homepage with its open-book illustration"></picture></div>
+      <figcaption class="case-note">The academy workspaces show fictional organizations, learners, and training records.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">SECTOR</dt><dd>E-learning software</dd>
           <dt class="mono">SERVICES</dt><dd><span>Product design</span><span>Platform engineering</span><span>Learning management software</span></dd>
           <dt class="mono">SITE</dt><dd><a href="https://eduviola.com/" target="_blank" rel="noopener noreferrer">eduviola.com &#8599;</a></dd>
           <dt class="mono">CLIENT ACADEMY</dt><dd><a href="/work/aulagis">AulaGIS</a></dd>
-        </dl>
-      </div>
-      <div class="story">
-        <p>EduViola gives organizations an academy of their own. A company can train its staff in private. An independent educator can sell courses under their own name. A training provider can create a separate academy for each client and decide which courses and how many seats each one gets.</p>
-        <p>We built the tools on both sides of a course. An instructor can write a lesson, add video or a quiz, schedule a live class and arrange courses into a learning path. Learners can pick up where they left off and earn a certificate. The organization chooses the branding and manages enrollment and progress.</p>
-        <p>AulaGIS runs its ArcGIS academy on EduViola. Its instructors publish courses in Spanish for people who work with maps and geographic data. Visitors to aulagis.com see the academy’s own identity, catalog and learning paths.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-    <figure style="margin:0 5vw clamp(36px,6vh,78px)">
-      <img src="../assets/work/eduviola-editor.webp" width="1440" height="1000"
-           loading="lazy" decoding="async" alt="" style="display:block;width:100%;height:auto">
-      <figcaption class="mono" style="margin-top:12px;color:#5d574c;font-size:13px">The course editor. An instructor builds a GIS lesson inside an example academy. <a href="../assets/work/eduviola-editor.webp" target="_blank" rel="noopener noreferrer">View full size &#8599;</a></figcaption>
-    </figure>
-    <div class="quote">
-      <blockquote><span class="ital">&ldquo;</span>A provider can teach the same course in several client academies, each with its own seats and access.<span class="ital">&rdquo;</span></blockquote>
-      <div class="device">
-        <span class="screen media" data-cover data-delay="120">
-          <span class="notch"></span>
-          <img src="../assets/work/phone/eduviola.webp" width="620" height="1344" loading="lazy" decoding="async"
-               alt="EduViola on a phone">
-        </span>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>From license to assignment</h2>
+          <p>The provider sets the access dates and seat limit for each course. The employer sees which seats are still available, can bring in its roster by CSV, and assigns a single course or a sequence of courses under its own academy identity.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/eduviola/provider-license.webp" target="_blank" rel="noopener" aria-label="View full-size image of Provider license showing course access dates and seat limits">
+              <img src="/assets/work/eduviola/provider-license.webp" width="1600" height="1067"
+                   alt="Provider license showing course access dates and seat limits" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The provider sets terms by course.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/eduviola/team-assignments.webp" target="_blank" rel="noopener" aria-label="View full-size image of Employer workspace listing learners, course assignments, and progress">
+              <img src="/assets/work/eduviola/team-assignments.webp" width="1600" height="1067"
+                   alt="Employer workspace listing learners, course assignments, and progress" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The employer assigns courses to its team.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>A lesson can lead to practical work</h2>
+          <p>Instructors can combine readings, videos, labs, and quizzes. Learners resume where they left off, including on a phone, and can send practical work for review. An instructor can request a revision and return feedback alongside the submission.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/eduviola/learner-feedback.webp" target="_blank" rel="noopener" aria-label="View full-size image of Vehicle Inspection Lab with the reviewer’s feedback and a resubmission option">
+              <img src="/assets/work/eduviola/learner-feedback.webp" width="1600" height="1067"
+                   alt="Vehicle Inspection Lab with the reviewer’s feedback and a resubmission option" loading="lazy" decoding="async">
+            </a>
+            <figcaption>An instructor returns feedback on a practical submission.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/eduviola/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Road Safety Essentials lesson with a vehicle inspection scenario">
+              <img src="/assets/work/eduviola/mobile.webp" width="780" height="1688"
+                   alt="Road Safety Essentials lesson with a vehicle inspection scenario" loading="lazy" decoding="async">
+            </a>
+            <figcaption>A learner resumes a safety lesson on a phone.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Credentials with a record behind them</h2>
+          <p>A learner can share a verification link showing the issuer, course, dates, and current validity. When the course requires practical approval, that decision controls the final award. For webinars, staff review live attendance and replay activity, then confirm attendance before issuing a certificate.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/eduviola/credential-verification.webp" target="_blank" rel="noopener" aria-label="View full-size image of Credential verification page showing the course, learner, issuer, and validity">
+              <img src="/assets/work/eduviola/credential-verification.webp" width="1600" height="1067"
+                   alt="Credential verification page showing the course, learner, issuer, and validity" loading="lazy" decoding="async">
+            </a>
+            <figcaption>A public page verifies a learner’s credential.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/eduviola/webinar-attendance.webp" target="_blank" rel="noopener" aria-label="View full-size image of Webinar attendance report with a connection timeline and participant records">
+              <img src="/assets/work/eduviola/webinar-attendance.webp" width="1600" height="1067"
+                   alt="Webinar attendance report with a connection timeline and participant records" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Staff review attendance for a live briefing.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/the-mindful-network">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/mindfulnetwork.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="The Mindful Network therapist directory"></span>
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/the-mindful-network/cover-small.webp"><img src="/assets/work/the-mindful-network/cover.webp" width="1440" height="980" decoding="async" loading="lazy" alt="The Mindful Network directory homepage with search by specialty, location, and insurance"></picture></span>
             <h3>The Mindful Network</h3><p class="mono">FIND LOCAL CARE BY INSURANCE, LANGUAGE AND SPECIALTY</p>
           </a></li>
           <li><a href="/work/aulagis">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/aulagis.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS"></span>
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/aulagis/cover-small.webp"><img src="/assets/work/aulagis/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="AulaGIS academy homepage with a dotted globe and the heading Capacitación en ArcGIS"></picture></span>
             <h3>AulaGIS</h3><p class="mono">AN ARCGIS ACADEMY POWERED BY EDUVIOLA</p>
           </a></li>
       </ul>
