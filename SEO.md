@@ -20,34 +20,19 @@ tags.
 - Canonicals self-reference and match the sitemap byte-for-byte
 - `/index.html`, `//`, `/privacy/` and the whole apex all 308 to the canonical
 - Valid HTTPS, no mixed content, security headers set
-- Content is server-rendered — the crawled HTML and the rendered DOM are
-  identical, and a `<noscript>` block unfolds the accordion and case studies
+- Project content and links are in the served HTML. A `<noscript>` block opens
+  the services accordion when JavaScript is disabled.
 - Lighthouse SEO **100**, accessibility **100**, best practices **100**
 
 ## Three things that actually limit this site
 
-### 1. One URL, twelve case studies, six services
+### 1. Portfolio pages
 
-Everything lives at `/`. Google can rank one page for one dominant intent. This
-site is trying to be found for GIS platform work, headless commerce, mobile
-apps, AI agent workflows, e-learning and brand sites simultaneously — from a
-single document, with the case studies inside a `display:none` modal that has no
-address of its own.
-
-Googlebot *can* read that text. But you cannot rank a modal, you cannot link to
-one, and a visitor arriving from search lands on the homepage rather than the
-case study that matched their query.
-
-**Done.** Twelve `/work/<slug>` pages, each with its own title, description,
-canonical, OG tags, `BreadcrumbList` and `CreativeWork` node. The homepage cards
-are real anchors to them and the `display:none` overlay is gone — a modal cannot
-rank and cannot be linked to, and keeping it alongside twelve real pages would
-have duplicated every case study across two URLs. Sitemap went from 1 URL to 13.
-
-**Caveat worth naming:** each page is about 150 words. The structure is right and
-the URLs are rankable, but that is thin against real competition. They need
-depth — engagement dates, scope, the outcome numbers, more detail on what was
-actually built. That is content only you can supply.
+The homepage links to 16 project pages with their own titles, descriptions,
+canonical URLs, social previews, and structured data. Eight of those pages
+include a case study with on-page screenshots and a link to the original PDF.
+The project inventory in `tools/narratives.json` drives both the site navigation
+and the sitemap.
 
 ### 2. The domain has a previous life in the index
 
@@ -116,18 +101,16 @@ founding year, principals and their background. That unblocks the About page,
 the `LocalBusiness` and `founder` schema, and the geographic signal — three
 items in one pass.
 
-**4. Give the twelve work pages real depth.** They are ~150 words each. The
-outcome numbers, engagement dates and scope are the difference between a
-rankable URL and a page that actually wins the query.
+**4. Extend the remaining project summaries.** Use documented engagement dates,
+scope, and measured outcomes where a project can support them.
 
 **5. Finish `/privacy`, then tell me.** Six `[TO CONFIRM]` slots left — entity,
 address, jurisdiction, retention, date. I remove the `noindex` and put it back
 in the sitemap the moment they are filled. (The fonts placeholder is already
 resolved.)
 
-**6. Ask your twelve clients for a link.** Twelve shipped projects and no
-backlinks from any of them. A footer credit or a case-study mention is the most
-natural link profile a studio can have, and it costs an email.
+**6. Ask clients to link to their project page.** A footer credit or case-study
+mention can link directly to the work.
 
 ## Deliberately not doing
 

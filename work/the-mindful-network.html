@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Mindful Network, Mental health directory | Viola Creative</title>
-<meta name="description" content="Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.">
+<meta name="description" content="We designed and built a South Florida mental health directory that lets families check a provider’s listed insurance, age groups, language, and session format before reaching out.">
 <link rel="canonical" href="https://www.violacreative.com/work/the-mindful-network">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The Mindful Network, Mental health directory | Viola Creative">
-<meta property="og:description" content="Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.">
+<meta property="og:description" content="We designed and built a South Florida mental health directory that lets families check a provider’s listed insurance, age groups, language, and session format before reaching out.">
 <meta property="og:url" content="https://www.violacreative.com/work/the-mindful-network">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/mindfulnetwork.webp">
-<meta property="og:image:alt" content="The Mindful Network therapist directory">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/the-mindful-network/cover.webp">
+<meta property="og:image:alt" content="The Mindful Network directory homepage with search by specialty, location, and insurance">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/mindfulnetwork.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/the-mindful-network/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -184,9 +233,9 @@
    "@id": "https://www.violacreative.com/work/the-mindful-network#work",
    "name": "The Mindful Network",
    "headline": "The Mindful Network",
-   "description": "Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.",
+   "description": "We designed and built a South Florida mental health directory that lets families check a provider’s listed insurance, age groups, language, and session format before reaching out.",
    "url": "https://www.violacreative.com/work/the-mindful-network",
-   "image": "https://www.violacreative.com/assets/work/mindfulnetwork.webp",
+   "image": "https://www.violacreative.com/assets/work/the-mindful-network/cover.webp",
    "about": "Mental health directory",
    "keywords": "Product strategy, Information architecture, Web platform, Design system, Content design",
    "creator": {
@@ -207,66 +256,108 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 02 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">THE MINDFUL NETWORK</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/mindfulnetwork.webp">
-      <img src="../assets/work/mindfulnetwork.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="The Mindful Network therapist directory">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
+    <header class="case-intro">
+      <div>
         <p class="kicker mono">DIRECTORY</p>
-        <h1><span class="clip"><span data-line style="display:block">The Mindful Network</span></span></h1>
+        <h1>The Mindful Network</h1>
       </div>
-      <div class="meta">
-        <dl>
+      <div class="case-lead">
+        <p>We designed and built a South Florida mental health directory that lets families check a provider’s listed insurance, age groups, language, and session format before reaching out.</p>
+        <a class="case-pdf" href="/assets/case-studies/the-mindful-network.pdf" target="_blank" rel="noopener" aria-label="Read the The Mindful Network case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/the-mindful-network/cover-small.webp"><img src="/assets/work/the-mindful-network/cover.webp" width="1440" height="980" decoding="async" fetchpriority="high" alt="The Mindful Network directory homepage with search by specialty, location, and insurance"></picture></div>
+      <figcaption class="case-note">Screens are from the public directory and resource pages.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">CLIENT</dt><dd>The Mindful Network</dd>
           <dt class="mono">SECTOR</dt><dd>Mental health directory</dd>
           <dt class="mono">SERVICES</dt><dd><span>Product strategy</span><span>Information architecture</span><span>Web platform</span><span>Design system</span><span>Content design</span></dd>
           <dt class="mono">SITE</dt><dd><a href="https://themindfulnetwork.com/" target="_blank" rel="noopener noreferrer">themindfulnetwork.com &#8599;</a></dd>
-        </dl>
-      </div>
-      <div class="story">
-        <p>Finding a therapist for a teenager often starts with two questions. Does the practice see adolescents, and will it take the family’s insurance? We built The Mindful Network with a South Florida family to help people answer those questions before they make a call.</p>
-        <p>Visitors can search by insurance, language, specialty and age. A counselor can go straight to the student resources. A Spanish-speaking family can open a filtered list of providers, see who offers virtual visits and check which plans a practice accepts.</p>
-        <p>The directory puts a provider’s contact details beside the facts a family needs to decide whom to call. Crisis contacts are visible from the homepage, alongside a separate path for caregivers looking for support.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-
-    <div class="quote">
-      <blockquote><span class="ital">&ldquo;</span>A family can check age range, language and insurance before making the first call.<span class="ital">&rdquo;</span></blockquote>
-      <div class="device">
-        <span class="screen media" data-cover data-delay="120">
-          <span class="notch"></span>
-          <img src="../assets/work/phone/mindfulnetwork.webp" width="620" height="1344" loading="lazy" decoding="async"
-               alt="The Mindful Network on a phone">
-        </span>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Start with what the family needs</h2>
+          <p>People can search directly or choose a starting point such as child and adolescent care, evaluations, or care in Spanish. The selected filters travel with the directory link, so a family can return to the same results or share them.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/the-mindful-network/browse-by-need.webp" target="_blank" rel="noopener" aria-label="View full-size image of Directory shortcuts for therapy, psychiatry, children and teens, and evaluations">
+              <img src="/assets/work/the-mindful-network/browse-by-need.webp" width="1080" height="534"
+                   alt="Directory shortcuts for therapy, psychiatry, children and teens, and evaluations" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Each shortcut opens a filtered search.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/the-mindful-network/filtered-results.webp" target="_blank" rel="noopener" aria-label="View full-size image of Spanish-language filter applied to a list of mental health providers">
+              <img src="/assets/work/the-mindful-network/filtered-results.webp" width="1080" height="375"
+                   alt="Spanish-language filter applied to a list of mental health providers" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Results show the facts people use to make a shortlist.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Check the details before calling</h2>
+          <p>Search cards summarize each listing. Profiles put insurance plans and payment options beside age groups and session formats. The responsive search keeps those filters within reach on a phone.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/the-mindful-network/provider-insurance.webp" target="_blank" rel="noopener" aria-label="View full-size image of Provider profile with insurance carriers and a sliding-scale option">
+              <img src="/assets/work/the-mindful-network/provider-insurance.webp" width="716" height="326"
+                   alt="Provider profile with insurance carriers and a sliding-scale option" loading="lazy" decoding="async">
+            </a>
+            <figcaption>A profile lists insurance and payment options.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/the-mindful-network/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile directory search with specialty, location, and insurance fields">
+              <img src="/assets/work/the-mindful-network/mobile.webp" width="390" height="844"
+                   alt="Mobile directory search with specialty, location, and insurance fields" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Specialty, location, and insurance filters on mobile.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Give students and caregivers a next step</h2>
+          <p>The student page opens a search with relevant age groups selected. The caregiver page describes what a coaching session can cover and how to request one. The team maintains the directory’s structured listings and resource pages in Sanity.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/the-mindful-network/student-resources.webp" target="_blank" rel="noopener" aria-label="View full-size image of Student resources and instructions for a focused directory search">
+              <img src="/assets/work/the-mindful-network/student-resources.webp" width="1080" height="521"
+                   alt="Student resources and instructions for a focused directory search" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The student page explains how to find care.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/the-mindful-network/caregiver-resources.webp" target="_blank" rel="noopener" aria-label="View full-size image of Caregiver coaching page offering mentorship and practical tools">
+              <img src="/assets/work/the-mindful-network/caregiver-resources.webp" width="1080" height="441"
+                   alt="Caregiver coaching page offering mentorship and practical tools" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Caregivers can see what support covers.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/aulagis">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/aulagis.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS"></span>
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/aulagis/cover-small.webp"><img src="/assets/work/aulagis/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="AulaGIS academy homepage with a dotted globe and the heading Capacitación en ArcGIS"></picture></span>
             <h3>AulaGIS</h3><p class="mono">AN ARCGIS ACADEMY POWERED BY EDUVIOLA</p>
           </a></li>
           <li><a href="/work/fc-noise">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/fc-noise.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams"></span>
-            <h3>FC Noise</h3><p class="mono">FIXTURES, MATCHDAY OPERATIONS AND VERIFIED RESULTS</p>
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/fc-noise/cover-small.webp"><img src="/assets/work/fc-noise/cover.webp" width="1600" height="1112" decoding="async" loading="lazy" alt="FCnoise’s matchday homepage with players on a Miami soccer field"></picture></span>
+            <h3>FCnoise</h3><p class="mono">FIXTURES, MATCHDAY OPERATIONS AND VERIFIED RESULTS</p>
           </a></li>
       </ul>
     </section>

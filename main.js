@@ -25,7 +25,6 @@
       this.drawOrg();
       this.setupChart();
       this.setupNavCondense();
-      this.setupStack();
       this.setupHovers();
       this.setupFaqMotion();
       this.setupFieldFocus();
@@ -115,14 +114,6 @@
         });
       };
 
-      this.q('[data-stack-card]').forEach((card) => {
-        const btn = card.querySelector('a,button');
-        if (btn) btn.style.transition = 'border-color .3s ease';
-        bind(card,
-          () => { if (btn) btn.style.borderColor = 'rgba(255,61,35,.55)'; },
-          () => { if (btn) btn.style.borderColor = 'rgba(21,19,14,.16)'; });
-      });
-
       this.q('[data-svc-item]').forEach((row) => {
         const title = row.querySelector('[data-svc-title]');
         bind(row,
@@ -171,45 +162,6 @@
         f.addEventListener('blur', off);
         this.cleanups.push(() => { f.removeEventListener('focus', on); f.removeEventListener('blur', off); });
       });
-    }
-
-    /* Each card is sticky, so the next one physically covers it. anime.js holds a
-       paused timeline per card that we seek() to the coverage ratio — the card
-       underneath recedes as the next slides over it. */
-    setupStack() {
-      const cards = this.q('[data-stack-card]');
-      if (cards.length < 2 || this.reduce || !window.anime) return;
-      const anims = [];
-      for (let i = 0; i < cards.length - 1; i++) {
-        const btn = cards[i].querySelector('a,button');
-        if (!btn) continue;
-        btn.style.transformOrigin = '50% 0%';
-        anims.push({
-          card: cards[i],
-          next: cards[i + 1],
-          top: parseFloat(cards[i].style.top) || 96,
-          a: window.anime({
-            targets: btn,
-            scale: [1, 0.912],
-            translateY: [0, -26],
-            filter: ['brightness(1)', 'brightness(0.55)'],
-            easing: 'linear',
-            autoplay: false,
-            duration: 1000
-          })
-        });
-      }
-      this.stackApply = () => {
-        const vh = window.innerHeight;
-        for (let i = 0; i < anims.length; i++) {
-          const it = anims[i];
-          const nextTop = it.next.getBoundingClientRect().top;
-          const span = vh - it.top;
-          const p = span > 0 ? Math.max(0, Math.min(1, (vh - nextTop) / span)) : 0;
-          it.a.seek(it.a.duration * p);
-        }
-      };
-      this.stackApply();
     }
 
     setupNavCondense() {
@@ -276,7 +228,6 @@
           if (bar) bar.style.width = (max > 0 ? Math.max(0, Math.min(100, (y / max) * 100)) : 0).toFixed(2) + '%';
           if (this.hubApply) this.hubApply(y);
           if (this.navTick) this.navTick(y);
-          if (this.stackApply) this.stackApply();
         } catch (e) {
           last = -1;
         }

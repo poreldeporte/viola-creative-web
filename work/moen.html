@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -207,17 +209,13 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 07 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">MOEN</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
     <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/moen.webp">
-      <img src="../assets/work/moen.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Moen direct-to-consumer storefront">
-      </picture>
+      <picture><source media="(max-width:760px)" srcset="/assets/work/m/moen.webp"><img src="/assets/work/moen.webp" width="1400" height="700" decoding="async" fetchpriority="high" alt="Moen direct-to-consumer storefront"></picture>
     </div>
 
     <div class="band">
@@ -241,7 +239,6 @@
     </div>
 
     <span class="rule"><i data-rule></i></span>
-
     <div class="quote">
       <blockquote><span class="ital">&ldquo;</span>One storefront holds the person planning a bathroom and the person holding a worn cartridge.<span class="ital">&rdquo;</span></blockquote>
       <div class="device">
@@ -256,17 +253,15 @@
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/symplian">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/symplian.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Symplian’s yellow Go teach homepage with a preview of the studio console"></span>
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/symplian/cover-small.webp"><img src="/assets/work/symplian/cover.webp" width="1440" height="980" decoding="async" loading="lazy" alt="Symplian’s yellow product site featuring a preview of the studio console"></picture></span>
             <h3>Symplian</h3><p class="mono">A CLASS FROM SIGN-UP TO ROLL CALL</p>
           </a></li>
-          <li><a href="/work/aeroterra-usa">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/aeroterra.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Aeroterra USA geospatial platform"></span>
-            <h3>Aeroterra USA</h3><p class="mono">ESRI&#X27;S PLATFORM IN ARGENTINA AND URUGUAY</p>
+          <li><a href="/work/cobranzas">
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/cobranzas/cover-small.webp"><img src="/assets/work/cobranzas/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="Cobranzas receivables dashboard with a balance breakdown and overdue portfolio chart"></picture></span>
+            <h3>Cobranzas</h3><p class="mono">ACCOUNTS RECEIVABLE IN MICROSOFT TEAMS</p>
           </a></li>
       </ul>
     </section>

@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Por El Deporte App, Community sports software | Viola Creative</title>
-<meta name="description" content="The weekly run has all the apparatus of a real competition and none of its record. Twelve places, two captains, and a scoreline that mattered on Sunday night. By Tuesday it has scrolled out of a group chat. So have the waitlist, the drop-outs and the argument about who was actually on the ">
+<meta name="description" content="We designed and built Por El Deporte for iOS and web so football communities can organize pickup games, run a season, and keep a record of who played and what happened.">
 <link rel="canonical" href="https://www.violacreative.com/work/por-el-deporte-app">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Por El Deporte App, Community sports software | Viola Creative">
-<meta property="og:description" content="The weekly run has all the apparatus of a real competition and none of its record. Twelve places, two captains, and a scoreline that mattered on Sunday night. By Tuesday it has scrolled out of a group chat. So have the waitlist, the drop-outs and the argument about who was actually on the ">
+<meta property="og:description" content="We designed and built Por El Deporte for iOS and web so football communities can organize pickup games, run a season, and keep a record of who played and what happened.">
 <meta property="og:url" content="https://www.violacreative.com/work/por-el-deporte-app">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/pordeporte-app.webp">
-<meta property="og:image:alt" content="Por El Deporte app on the App Store">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/por-el-deporte-app/cover.webp">
+<meta property="og:image:alt" content="Por El Deporte web app with the upcoming kickoff, roster status, and community activity">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/pordeporte-app.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/por-el-deporte-app/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -184,11 +233,11 @@
    "@id": "https://www.violacreative.com/work/por-el-deporte-app#work",
    "name": "Por El Deporte App",
    "headline": "Por El Deporte App",
-   "description": "The weekly run has all the apparatus of a real competition and none of its record. Twelve places, two captains, and a scoreline that mattered on Sunday night. By Tuesday it has scrolled out of a group chat. So have the waitlist, the drop-outs and the argument about who was actually on the ",
+   "description": "We designed and built Por El Deporte for iOS and web so football communities can organize pickup games, run a season, and keep a record of who played and what happened.",
    "url": "https://www.violacreative.com/work/por-el-deporte-app",
-   "image": "https://www.violacreative.com/assets/work/pordeporte-app.webp",
+   "image": "https://www.violacreative.com/assets/work/por-el-deporte-app/cover.webp",
    "about": "Community sports software",
-   "keywords": "Product strategy, Product design, iOS engineering, Design system, App Store creative",
+   "keywords": "Product design, Design system, iOS and web engineering",
    "creator": {
     "@type": "Organization",
     "name": "Viola Creative",
@@ -207,59 +256,108 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 06 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">POR EL DEPORTE APP</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/pordeporte-app.webp">
-      <img src="../assets/work/pordeporte-app.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Por El Deporte app on the App Store">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
-        <p class="kicker mono">MOBILE APP</p>
-        <h1><span class="clip"><span data-line style="display:block">Por El Deporte App</span></span></h1>
+    <header class="case-intro">
+      <div>
+        <p class="kicker mono">WEB &amp; IOS APP</p>
+        <h1>Por El Deporte App</h1>
       </div>
-      <div class="meta">
-        <dl>
+      <div class="case-lead">
+        <p>We designed and built Por El Deporte for iOS and web so football communities can organize pickup games, run a season, and keep a record of who played and what happened.</p>
+        <a class="case-pdf" href="/assets/case-studies/por-el-deporte-app.pdf" target="_blank" rel="noopener" aria-label="Read the Por El Deporte App case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/por-el-deporte-app/cover-small.webp"><img src="/assets/work/por-el-deporte-app/cover.webp" width="1600" height="1067" decoding="async" fetchpriority="high" alt="Por El Deporte web app with the upcoming kickoff, roster status, and community activity"></picture></div>
+      <figcaption class="case-note">Product screens show fictional players, fixtures, and results.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">CLIENT</dt><dd>Por El Deporte</dd>
           <dt class="mono">SECTOR</dt><dd>Community sports software</dd>
-          <dt class="mono">SERVICES</dt><dd><span>Product strategy</span><span>Product design</span><span>iOS engineering</span><span>Design system</span><span>App Store creative</span></dd>
+          <dt class="mono">SERVICES</dt><dd><span>Product design</span><span>Design system</span><span>iOS and web engineering</span></dd>
           <dt class="mono">SITE</dt><dd><a href="https://apps.apple.com/us/app/por-el-deporte/id6756241207" target="_blank" rel="noopener noreferrer">the App Store &#8599;</a></dd>
-        </dl>
+          <dt class="mono">STOREFRONT</dt><dd><a href="/work/por-el-deporte">Por El Deporte</a></dd>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Get from an invitation to a lineup</h2>
+          <p>Organizers publish community pages and share invitations by link or QR code. Players confirm places or join a waitlist from the game page. When captains pick teams, everyone in the draft room can follow the turn, available players, and live team boards.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/por-el-deporte-app/live-draft.webp" target="_blank" rel="noopener" aria-label="View full-size image of Live draft room with a team board, formations, and available players">
+              <img src="/assets/work/por-el-deporte-app/live-draft.webp" width="1600" height="1067"
+                   alt="Live draft room with a team board, formations, and available players" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Captains and players follow the same draft.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/por-el-deporte-app/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile game page showing kickoff, venue, and the roster">
+              <img src="/assets/work/por-el-deporte-app/mobile.webp" width="780" height="1688"
+                   alt="Mobile game page showing kickoff, venue, and the roster" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The game page shows kickoff and who has confirmed.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Manage the fixtures for a lasting team</h2>
+          <p>Managers can give a team its own crest and squad, import a schedule from a photo, PDF, or spreadsheet, and review the extracted fixtures. Players mark availability and managers save a formation. Members can share the fixture with lineups, venue, and kickoff details in view.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/por-el-deporte-app/team-overview.webp" target="_blank" rel="noopener" aria-label="View full-size image of Team overview with crest, upcoming fixture, and season details">
+              <img src="/assets/work/por-el-deporte-app/team-overview.webp" width="1600" height="1067"
+                   alt="Team overview with crest, upcoming fixture, and season details" loading="lazy" decoding="async">
+            </a>
+            <figcaption>A persistent squad keeps its own fixtures and record.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/por-el-deporte-app/team-fixture.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile team fixture showing kickoff time, opponent, and availability">
+              <img src="/assets/work/por-el-deporte-app/team-fixture.webp" width="780" height="1688"
+                   alt="Mobile team fixture showing kickoff time, opponent, and availability" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The fixture brings availability and lineup together.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Keep the match in the record</h2>
+          <p>Confirmed scores, MVP votes, and playing history carry into each community’s records. El Diario writes a readable report from recorded match facts. A read-only assistant can answer questions about permitted fixtures, standings, and player history.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/por-el-deporte-app/match-report.webp" target="_blank" rel="noopener" aria-label="View full-size image of El Diario match report beside a recorded three–nil score">
+              <img src="/assets/work/por-el-deporte-app/match-report.webp" width="1600" height="397"
+                   alt="El Diario match report beside a recorded three–nil score" loading="lazy" decoding="async">
+            </a>
+            <figcaption>El Diario presents an account of the match alongside the score.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/por-el-deporte-app/player-profile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Player profile with community rating, appearance count, and honors">
+              <img src="/assets/work/por-el-deporte-app/player-profile.webp" width="1560" height="456"
+                   alt="Player profile with community rating, appearance count, and honors" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Player profiles keep a community-level record.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
-      <div class="story">
-        <p>The weekly run has all the apparatus of a real competition and none of its record. Twelve places, two captains, and a scoreline that mattered on Sunday night. By Tuesday it has scrolled out of a group chat. So have the waitlist, the drop-outs and the argument about who was actually on the winning side. Recreational sport is still organised the way it has been for decades, on a thread, a spreadsheet and one person's memory.</p>
-        <p>Por El Deporte is an iPhone app for a community that plays together regularly. The home screen answers two questions. What am I in for, and what can I claim? Each game carries capacity counters, open spots, waitlist status and a single button. A live draft room runs the pick in real time: rounds, captains, who is still available. When it is over the game closes into a recap with both sides and the score, and the table moves.</p>
-        <p>The idea behind it is that a kickabout deserves the furniture of a proper league. Every player row carries a form guide, the last five results as W and L chips, so a captain picks on evidence rather than memory. The leaderboard has a podium; profiles keep a rating and badges that fill as you keep turning up. All of it sits in near-black, which leaves the club crest and its orange to do the only shouting. Every card offers one clear thing to do.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-
-    <div class="quote solo">
-      <blockquote><span class="ital">&ldquo;</span>A kickabout deserves the furniture of a proper league.<span class="ital">&rdquo;</span></blockquote>
-
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/moen">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/moen.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Moen direct-to-consumer storefront"></span>
+            <span class="media" data-cover data-delay="0"><picture><img src="/assets/work/moen.webp" width="1400" height="700" decoding="async" loading="lazy" alt="Moen direct-to-consumer storefront"></picture></span>
             <h3>Moen</h3><p class="mono">EVERY FAUCET, AND EVERY PART INSIDE IT</p>
           </a></li>
           <li><a href="/work/symplian">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/symplian.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="Symplian’s yellow Go teach homepage with a preview of the studio console"></span>
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/symplian/cover-small.webp"><img src="/assets/work/symplian/cover.webp" width="1440" height="980" decoding="async" loading="lazy" alt="Symplian’s yellow product site featuring a preview of the studio console"></picture></span>
             <h3>Symplian</h3><p class="mono">A CLASS FROM SIGN-UP TO ROLL CALL</p>
           </a></li>
       </ul>
@@ -269,7 +367,7 @@
   <section class="cta">
     <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
     <div class="acts">
-      <a class="primary" href="/#contact">Start a mobile app project &rarr;</a>
+      <a class="primary" href="/#contact">Start a community sports project &rarr;</a>
       <a class="ghost" href="https://apps.apple.com/us/app/por-el-deporte/id6756241207" target="_blank" rel="noopener noreferrer">Visit the App Store &#8599;</a>
     </div>
   </section>

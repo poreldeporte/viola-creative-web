@@ -1,15 +1,7 @@
-"""Build the project pages.
-
-Full-bleed, not a reading column: a wide hero, then an asymmetric three-column
-band — name, meta rail, narrative — then a pull quote against the mobile
-render, then the next two projects. Motion lives in assets/work.js: a cover
-panel wipes off each piece of media, hairlines draw themselves in, headings
-slide up out of a clip.
-
-Copy comes from tools/narratives.json so the prose is versioned apart from the
-markup that frames it.
-"""
-import pathlib, json, html, re, subprocess
+"""Render the static portfolio cards, project pages, and sitemap."""
+import html
+import json
+import pathlib
 from string import Template
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -58,6 +50,7 @@ CSS = """
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -109,6 +102,7 @@ CSS = """
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -147,38 +141,122 @@ CSS = """
 """
 
 
-def page(p, nxt, index, total):
-    slug, name = p['slug'], p['name']
-    url = f'{SITE}/work/{slug}'
-    desc = p['paragraphs'][0][:290]
-    img = f"../{p['img']}"
-    # the phone frame is 9/19.5, so it takes the uncropped mobile capture
-    # rather than the 0.63 crop the homepage cards use
+CASE_CSS = """
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
+"""
+
+
+def picture(project, *, mobile, eager=False):
+    source = (f'<source media="(max-width:760px)" srcset="/{esc(project["mobile"])}">'
+              if mobile else '')
+    priority = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    width, height = project.get('width', 1400), project.get('height', 700)
+    return (f'<picture>{source}<img src="/{esc(project["img"])}" width="{width}" height="{height}" '
+            f'decoding="async" {priority} alt="{esc(project["alt"])}"></picture>')
+
+
+def pdf_link(project, label, css_class):
+    return (f'<a class="{css_class}" href="/assets/case-studies/{esc(project["slug"])}.pdf" '
+            f'target="_blank" rel="noopener" aria-label="Read the {esc(project["name"])} case study (PDF)">'
+            f'{label} <span aria-hidden="true">↗</span></a>')
+
+
+def case_study(project, study, meta):
+    sections = []
+    for section in study['sections']:
+        figures = []
+        for view in section['images']:
+            portrait = ' portrait' if view['height'] > view['width'] else ''
+            src = f'/{esc(view["src"])}'
+            figures.append(f'''          <figure class="case-image{portrait}">
+            <a href="{src}" target="_blank" rel="noopener" aria-label="View full-size image of {esc(view['alt'])}">
+              <img src="{src}" width="{view['width']}" height="{view['height']}"
+                   alt="{esc(view['alt'])}" loading="lazy" decoding="async">
+            </a>
+            <figcaption>{txt(view['caption'])}</figcaption>
+          </figure>''')
+        gallery = '\n'.join(figures)
+        sections.append(f'''        <section class="case-section">
+          <h2>{txt(section['title'])}</h2>
+          <p>{txt(section['text'])}</p>
+          <div class="case-images">
+{gallery}
+          </div>
+        </section>''')
+    story = '\n'.join(sections)
+    return f'''    <header class="case-intro">
+      <div>
+        <p class="kicker mono">{txt(project['kicker'])}</p>
+        <h1>{txt(project['name'])}</h1>
+      </div>
+      <div class="case-lead">
+        <p>{txt(study['intro'])}</p>
+        {pdf_link(project, 'Read the case study (PDF)', 'case-pdf')}
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover>{picture(project, mobile=True, eager=True)}</div>
+      <figcaption class="case-note">{txt(study['note'])}</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
+{meta}
+      </dl></aside>
+      <div>
+{story}
+      </div>
+    </div>'''
+
+
+def project_summary(p, meta):
+    name = p['name']
     m_img = f"../{p['phone']}" if p.get('phone') else None
-
-    rows = [('CLIENT', esc(p.get('client', name))), ('SECTOR', esc(p['sector'])),
-            ('SERVICES', '<span>' + '</span><span>'.join(esc(s) for s in p['services']) + '</span>')]
-    visit = ''
-    if p.get('url'):
-        external = f'href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer"'
-        rows.append(('SITE', f'<a {external}>{esc(p["host"])} &#8599;</a>'))
-        visit = f'      <a class="ghost" {external}>Visit {esc(p["host"])} &#8599;</a>'
-    else:
-        rows.append(('STATUS', esc(p['status'])))
-    if related := p.get('related'):
-        project = PROJECTS[related['slug']]
-        rows.append((esc(related['label']), f'<a href="/work/{project["slug"]}">{esc(project["name"])}</a>'))
-    screen = ''
-    if detail := p.get('screen'):
-        full_size = esc("../" + detail["src"])
-        screen = f'''    <figure style="margin:0 5vw clamp(36px,6vh,78px)">
-      <img src="{full_size}" width="{detail['width']}" height="{detail['height']}"
-           loading="lazy" decoding="async" alt="" style="display:block;width:100%;height:auto">
-      <figcaption class="mono" style="margin-top:12px;color:#5d574c;font-size:13px">{txt(detail['caption'])} <a href="{full_size}" target="_blank" rel="noopener noreferrer">View full size &#8599;</a></figcaption>
-    </figure>'''
-    meta = '\n'.join(f'          <dt class="mono">{k}</dt><dd>{v}</dd>' for k, v in rows)
     story = '\n'.join(f'        <p>{txt(par)}</p>' for par in p['paragraphs'])
-
     solo = '' if m_img else ' solo'
     device = (f'''      <div class="device">
         <span class="screen media" data-cover data-delay="120">
@@ -188,9 +266,60 @@ def page(p, nxt, index, total):
         </span>
       </div>''' if m_img else '')
 
+    return f'''    <div class="hero media" data-cover>
+      {picture(p, mobile=True, eager=True)}
+    </div>
+
+    <div class="band">
+      <div class="who">
+        <p class="kicker mono">{esc(p['kicker'])}</p>
+        <h1><span class="clip"><span data-line style="display:block">{txt(name)}</span></span></h1>
+      </div>
+      <div class="meta">
+        <dl>
+{meta}
+        </dl>
+      </div>
+      <div class="story">
+{story}
+      </div>
+    </div>
+
+    <span class="rule"><i data-rule></i></span>
+    <div class="quote{solo}">
+      <blockquote><span class="ital">&ldquo;</span>{txt(p['pullQuote'])}<span class="ital">&rdquo;</span></blockquote>
+{device}
+    </div>'''
+
+
+def page(p, nxt):
+    slug, name = p['slug'], p['name']
+    url = f'{SITE}/work/{slug}'
+    study = p.get('caseStudy')
+    desc = study['intro'] if study else p['paragraphs'][0][:290]
+
+    rows = []
+    if not study or p.get('client'):
+        rows.append(('CLIENT', txt(p.get('client', name))))
+    rows.extend([
+        ('SECTOR', txt(p['sector'])),
+        ('SERVICES', ''.join(f'<span>{txt(service)}</span>' for service in p['services'])),
+    ])
+    if p.get('status'):
+        rows.append(('STATUS', txt(p['status'])))
+    visit = ''
+    if p.get('url'):
+        external = f'href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer"'
+        rows.append(('SITE', f'<a {external}>{esc(p["host"])} &#8599;</a>'))
+        visit = f'      <a class="ghost" {external}>Visit {esc(p["host"])} &#8599;</a>'
+    for related in p.get('related', []):
+        project = PROJECTS[related['slug']]
+        rows.append((txt(related['label']), f'<a href="/work/{project["slug"]}">{txt(project["name"])}</a>'))
+    meta = '\n'.join(f'          <dt class="mono">{label}</dt><dd>{value}</dd>' for label, value in rows)
+    content = case_study(p, study, meta) if study else project_summary(p, meta)
+
     nxt_items = '\n'.join(f'''          <li><a href="/work/{n['slug']}">
-            <span class="media" data-cover data-delay="{i * 90}"><img src="../{n['img']}" width="1400" height="700"
-              loading="lazy" decoding="async" alt="{esc(n['alt'])}"></span>
+            <span class="media" data-cover data-delay="{i * 90}">{picture(n, mobile=bool(n.get('caseStudy')))}</span>
             <h3>{txt(n['name'])}</h3><p class="mono">{esc(n['oneLiner']).upper()}</p>
           </a></li>''' for i, n in enumerate(nxt))
 
@@ -229,7 +358,7 @@ def page(p, nxt, index, total):
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-700.woff2">
 <style>
 {FACES}
-{CSS}</style>
+{CSS}{CASE_CSS if study else ''}</style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
@@ -243,45 +372,17 @@ def page(p, nxt, index, total):
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT {index:02d} / {total}</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">{esc(name).upper()}</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../{esc(p['mobile'])}">
-      <img src="{img}" width="1400" height="700" fetchpriority="high" decoding="async" alt="{esc(p['alt'])}">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
-        <p class="kicker mono">{esc(p['kicker'])}</p>
-        <h1><span class="clip"><span data-line style="display:block">{txt(name)}</span></span></h1>
-      </div>
-      <div class="meta">
-        <dl>
-{meta}
-        </dl>
-      </div>
-      <div class="story">
-{story}
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-{screen}
-    <div class="quote{solo}">
-      <blockquote><span class="ital">&ldquo;</span>{txt(p['pullQuote'])}<span class="ital">&rdquo;</span></blockquote>
-{device}
-    </div>
+{content}
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
 {nxt_items}
       </ul>
@@ -307,39 +408,41 @@ def page(p, nxt, index, total):
 def build_home():
     template = Template((ROOT / 'tools/work-card.html').read_text().rstrip())
     cards = []
-    for index, project in enumerate(DATA):
+    for project in DATA:
+        study = project.get('caseStudy')
+        action = 'Read case study' if study else 'View project'
+        pdf = ('\n              ' + pdf_link(project, 'PDF', 'work-pdf')) if study else ''
         cards.append(template.substitute(
-            top=96 + 8 * index, number=f'{index + 1:02d}', total=len(DATA),
-            slug=esc(project['slug']), name=esc(project['name']), image=esc(project['img']),
-            mobile=esc(project['mobile']), alt=esc(project['alt']), summary=esc(project['cardText']),
+            slug=esc(project['slug']), name=txt(project['name']), summary=txt(project['cardText']),
+            picture=picture(project, mobile=bool(study)), action=action,
+            action_label=esc(f"{action}: {project['name']}"), pdf=pdf,
         ))
     home = ROOT / 'index.html'
     start = '      <!-- project cards -->'
     end = '      <!-- end project cards -->'
     before, region = home.read_text().split(start)
     _, after = region.split(end)
-    before, count = re.subn(r'(<span data-project-count>)\d+(</span>)',
-                            lambda match: f'{match[1]}{len(DATA)}{match[2]}', before)
-    if count != 1:
-        raise ValueError('Expected one project count on the homepage')
     home.write_text(before + start + '\n' + '\n'.join(cards) + '\n' + end + after)
 
 
-build_home()
-wd = ROOT / 'work'
-wd.mkdir(exist_ok=True)
-total = len(DATA)
-for i, p in enumerate(DATA):
-    nxt = [DATA[(i + 1) % total], DATA[(i + 2) % total]]
-    (wd / f"{p['slug']}.html").write_text(page(p, nxt, i + 1, total))
-print(f'wrote {total} project pages')
+def build():
+    build_home()
+    directory = ROOT / 'work'
+    directory.mkdir(exist_ok=True)
+    for i, project in enumerate(DATA):
+        following = [DATA[(i + offset) % len(DATA)] for offset in (1, 2)]
+        (directory / f"{project['slug']}.html").write_text(page(project, following))
+    print(f'wrote {len(DATA)} project pages')
 
-ts = subprocess.run(['date', '-u', '+%Y-%m-%dT%H:%M:%S+00:00'],
-                    capture_output=True, text=True).stdout.strip()
-urls = [f'{SITE}/'] + [f"{SITE}/work/{p['slug']}" for p in DATA]
-(ROOT / 'sitemap.xml').write_text(
-    '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + ''.join(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{ts}</lastmod>\n  </url>\n' for u in urls)
-    + '</urlset>\n')
-print(f'sitemap.xml: {len(urls)} urls')
+    urls = [f'{SITE}/'] + [f"{SITE}/work/{project['slug']}" for project in DATA]
+    (ROOT / 'sitemap.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + ''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls)
+        + '</urlset>\n'
+    )
+    print(f'sitemap.xml: {len(urls)} urls')
+
+
+if __name__ == '__main__':
+    build()

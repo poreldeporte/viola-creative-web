@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AulaGIS, Professional ArcGIS training | Viola Creative</title>
-<meta name="description" content="AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.">
+<meta name="description" content="We built AulaGIS’s Spanish-language ArcGIS academy on EduViola. Learners can find courses by the tools they use, work with live maps inside their lessons, and attend instructor-led webinars.">
 <link rel="canonical" href="https://www.violacreative.com/work/aulagis">
 <meta property="og:type" content="article">
 <meta property="og:title" content="AulaGIS, Professional ArcGIS training | Viola Creative">
-<meta property="og:description" content="AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.">
+<meta property="og:description" content="We built AulaGIS’s Spanish-language ArcGIS academy on EduViola. Learners can find courses by the tools they use, work with live maps inside their lessons, and attend instructor-led webinars.">
 <meta property="og:url" content="https://www.violacreative.com/work/aulagis">
 <meta property="og:site_name" content="Viola Creative">
-<meta property="og:image" content="https://www.violacreative.com/assets/work/aulagis.webp">
-<meta property="og:image:alt" content="AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/aulagis/cover.webp">
+<meta property="og:image:alt" content="AulaGIS academy homepage with a dotted globe and the heading Capacitación en ArcGIS">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.violacreative.com/assets/work/aulagis.webp">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/aulagis/cover.webp">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F1ECE2">
@@ -65,6 +65,7 @@
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
@@ -116,6 +117,7 @@
   .next a{text-decoration:none;color:inherit;display:block}
   .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
     aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
   .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
   .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
     margin:16px 0 4px}
@@ -151,6 +153,53 @@
     html{scroll-behavior:auto}
     *{animation-duration:.001ms!important;transition-duration:.001ms!important}
   }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
 </style>
 <script src="../assets/work.js" defer></script>
 <script type="application/ld+json">
@@ -184,9 +233,9 @@
    "@id": "https://www.violacreative.com/work/aulagis#work",
    "name": "AulaGIS",
    "headline": "AulaGIS",
-   "description": "AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.",
+   "description": "We built AulaGIS’s Spanish-language ArcGIS academy on EduViola. Learners can find courses by the tools they use, work with live maps inside their lessons, and attend instructor-led webinars.",
    "url": "https://www.violacreative.com/work/aulagis",
-   "image": "https://www.violacreative.com/assets/work/aulagis.webp",
+   "image": "https://www.violacreative.com/assets/work/aulagis/cover.webp",
    "about": "Professional ArcGIS training",
    "keywords": "Academy design, EduViola implementation, Course catalog and learning paths",
    "creator": {
@@ -207,66 +256,108 @@
   </nav>
 
   <main id="main">
-    <div class="topbar mono">
-      <span>PROJECT 03 / 15</span>
+    <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">AULAGIS</span></span>
-    </div>
+    </nav>
     <span class="rule"><i data-rule></i></span>
 
-    <div class="hero media" data-cover>
-      <picture style="display:block;height:100%">
-      <source media="(max-width:760px)" srcset="../assets/work/m/aulagis.webp">
-      <img src="../assets/work/aulagis.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="AulaGIS academy entrance with a dotted globe and the heading Capacitación en ArcGIS">
-      </picture>
-    </div>
-
-    <div class="band">
-      <div class="who">
+    <header class="case-intro">
+      <div>
         <p class="kicker mono">CLIENT ACADEMY</p>
-        <h1><span class="clip"><span data-line style="display:block">AulaGIS</span></span></h1>
+        <h1>AulaGIS</h1>
       </div>
-      <div class="meta">
-        <dl>
+      <div class="case-lead">
+        <p>We built AulaGIS’s Spanish-language ArcGIS academy on EduViola. Learners can find courses by the tools they use, work with live maps inside their lessons, and attend instructor-led webinars.</p>
+        <a class="case-pdf" href="/assets/case-studies/aulagis.pdf" target="_blank" rel="noopener" aria-label="Read the AulaGIS case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/aulagis/cover-small.webp"><img src="/assets/work/aulagis/cover.webp" width="1600" height="1067" decoding="async" fetchpriority="high" alt="AulaGIS academy homepage with a dotted globe and the heading Capacitación en ArcGIS"></picture></div>
+      <figcaption class="case-note">The catalog is public. The lesson, webinar, and account examples use demonstration data.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
           <dt class="mono">CLIENT</dt><dd>AulaGIS</dd>
           <dt class="mono">SECTOR</dt><dd>Professional ArcGIS training</dd>
           <dt class="mono">SERVICES</dt><dd><span>Academy design</span><span>EduViola implementation</span><span>Course catalog and learning paths</span></dd>
-          <dt class="mono">SITE</dt><dd><a href="https://aulagis.com/" target="_blank" rel="noopener noreferrer">aulagis.com &#8599;</a></dd>
+          <dt class="mono">SITE</dt><dd><a href="https://www.aulagis.com/o/aulagis" target="_blank" rel="noopener noreferrer">aulagis.com &#8599;</a></dd>
           <dt class="mono">LEARNING PLATFORM</dt><dd><a href="/work/eduviola">EduViola</a></dd>
-        </dl>
-      </div>
-      <div class="story">
-        <p>AulaGIS uses EduViola to teach ArcGIS in Spanish. Its academy runs at aulagis.com, with its own branding and a catalog for people who make maps, manage geographic data or publish it for others.</p>
-        <p>Someone opening ArcGIS for the first time can start with GIS Primeros Pasos. A more experienced analyst can find instructor-led training in ArcGIS Enterprise or multiuser geodatabases. Course listings show the level, format and, where available, the duration and price.</p>
-        <p>The academy also groups courses by the work a learner wants to do, from making a first map to collecting data in the field. Learners can follow a sequence and share a completion certificate that others can verify on the AulaGIS site.</p>
-      </div>
-    </div>
-
-    <span class="rule"><i data-rule></i></span>
-
-    <div class="quote">
-      <blockquote><span class="ital">&ldquo;</span>A learner can start with a first map and come back to learn how to publish it.<span class="ital">&rdquo;</span></blockquote>
-      <div class="device">
-        <span class="screen media" data-cover data-delay="120">
-          <span class="notch"></span>
-          <img src="../assets/work/phone/aulagis.webp" width="620" height="1344" loading="lazy" decoding="async"
-               alt="AulaGIS on a phone">
-        </span>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Find training by tool or by goal</h2>
+          <p>The academy’s dotted globe resolves into the AulaGIS wordmark as visitors scroll. Its catalog uses tags from published courses to build the ArcGIS tool directory. A learner can choose StoryMaps, read the full syllabus before enrolling, or follow a learning path organized around a task like publishing a web map.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/aulagis/arcgis-tool-directory.webp" target="_blank" rel="noopener" aria-label="View full-size image of AulaGIS directory with filters for ArcGIS tools">
+              <img src="/assets/work/aulagis/arcgis-tool-directory.webp" width="1600" height="1067"
+                   alt="AulaGIS directory with filters for ArcGIS tools" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The tool directory is drawn from the public catalog.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/aulagis/storymaps-course.webp" target="_blank" rel="noopener" aria-label="View full-size image of Public ArcGIS StoryMaps course page with a description and enrollment panel">
+              <img src="/assets/work/aulagis/storymaps-course.webp" width="1600" height="1067"
+                   alt="Public ArcGIS StoryMaps course page with a description and enrollment panel" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Course pages show the syllabus and enrollment options.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Work with the map inside the lesson</h2>
+          <p>In a river-access exercise, learners explore a published Esri Canada StoryMap with the instructor’s question still in view. Authors can preview Markdown, callouts, and embedded maps as students see them. An academy can import revised lesson files into the same draft and review it again before publishing.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/aulagis/storymap-in-lesson.webp" target="_blank" rel="noopener" aria-label="View full-size image of Esri Canada StoryMap embedded in the AulaGIS lesson player">
+              <img src="/assets/work/aulagis/storymap-in-lesson.webp" width="1600" height="1067"
+                   alt="Esri Canada StoryMap embedded in the AulaGIS lesson player" loading="lazy" decoding="async">
+            </a>
+            <figcaption>An interactive StoryMap inside the desktop lesson.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/aulagis/mobile.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile AulaGIS lesson with a StoryMap and instructions for the exercise">
+              <img src="/assets/work/aulagis/mobile.webp" width="780" height="1688"
+                   alt="Mobile AulaGIS lesson with a StoryMap and instructions for the exercise" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The same exercise on a phone.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>Teach live and review the replay</h2>
+          <p>Staff manage registrations and waitlists. Cohosts can share a map, narrate, and run polls or moderate questions. Afterward, staff review edits and correct the transcript before publishing an approved replay to verified attendees.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/aulagis/cohost-production.webp" target="_blank" rel="noopener" aria-label="View full-size image of Webinar production view with two presenters and a shared screen">
+              <img src="/assets/work/aulagis/cohost-production.webp" width="1366" height="768"
+                   alt="Webinar production view with two presenters and a shared screen" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Cohosts preview a rehearsal before going live.</figcaption>
+          </figure>
+          <figure class="case-image">
+            <a href="/assets/work/aulagis/recording-editor.webp" target="_blank" rel="noopener" aria-label="View full-size image of Recording editor with replay preview and segment controls">
+              <img src="/assets/work/aulagis/recording-editor.webp" width="1366" height="1259"
+                   alt="Recording editor with replay preview and segment controls" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Staff can review an edited recording before publishing.</figcaption>
+          </figure>
+          </div>
+        </section>
       </div>
     </div>
 
     <span class="rule"><i data-rule></i></span>
 
     <section class="next">
-      <h2 class="mono">NEXT</h2>
+      <h2 class="mono">MORE WORK</h2>
       <ul>
           <li><a href="/work/fc-noise">
-            <span class="media" data-cover data-delay="0"><img src="../assets/work/fc-noise.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="FC Noise game-day schedule showing the venue, field, kickoff and match result for two demo teams"></span>
-            <h3>FC Noise</h3><p class="mono">FIXTURES, MATCHDAY OPERATIONS AND VERIFIED RESULTS</p>
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/fc-noise/cover-small.webp"><img src="/assets/work/fc-noise/cover.webp" width="1600" height="1112" decoding="async" loading="lazy" alt="FCnoise’s matchday homepage with players on a Miami soccer field"></picture></span>
+            <h3>FCnoise</h3><p class="mono">FIXTURES, MATCHDAY OPERATIONS AND VERIFIED RESULTS</p>
           </a></li>
           <li><a href="/work/spatioterra">
-            <span class="media" data-cover data-delay="90"><img src="../assets/work/spatioterra.webp" width="1400" height="700"
-              loading="lazy" decoding="async" alt="SpatioTerra spatiotemporal mesh platform"></span>
+            <span class="media" data-cover data-delay="90"><picture><img src="/assets/work/spatioterra.webp" width="1400" height="700" decoding="async" loading="lazy" alt="SpatioTerra spatiotemporal mesh platform"></picture></span>
             <h3>SpatioTerra</h3><p class="mono">ONE GOVERNED LAYER FOR THE PHYSICAL WORLD</p>
           </a></li>
       </ul>
@@ -277,7 +368,7 @@
     <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
     <div class="acts">
       <a class="primary" href="/#contact">Start a learning platform project &rarr;</a>
-      <a class="ghost" href="https://aulagis.com/" target="_blank" rel="noopener noreferrer">Visit aulagis.com &#8599;</a>
+      <a class="ghost" href="https://www.aulagis.com/o/aulagis" target="_blank" rel="noopener noreferrer">Visit aulagis.com &#8599;</a>
     </div>
   </section>
   <footer>
