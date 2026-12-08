@@ -28,7 +28,7 @@ tags.
 
 ### 1. Portfolio pages
 
-The homepage links to 16 project pages with their own titles, descriptions,
+The homepage links to project pages with their own titles, descriptions,
 canonical URLs, social previews, and structured data. Eight of those pages
 include a case study with on-page screenshots and a link to the original PDF.
 The project inventory in `tools/narratives.json` drives both the site navigation
