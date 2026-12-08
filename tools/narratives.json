@@ -923,6 +923,35 @@
   "cardText": "Storefront rebuilt headless, faster on every page"
  },
  {
+  "slug": "schwarzer-huf",
+  "name": "Schwarzer Huf",
+  "client": "Schwarzer Huf",
+  "kicker": "SHOPIFY STOREFRONT",
+  "sector": "Specialty food retail",
+  "services": [
+   "Storefront design",
+   "Shopify setup",
+   "Product migration"
+  ],
+  "paragraphs": [
+   "We designed and set up the Shopify storefront for Schwarzer Huf, a specialist in Jamón Ibérico in Erlangen, Germany. We migrated its existing products into the new shop.",
+   "Collections give whole cuts, hand-carved portions, and cured meats their own places in the shop. Product pages pair close-up photography with details like the cut, weight, and serving format.",
+   "The homepage offers a direct route to the shop and another to event enquiries. Visitors can explore catering, live ham carving, and the La Jamoneta food truck, then share the date, location, and size of their event."
+  ],
+  "pullQuote": "Order a 90-gram pack for the table, or enquire about having a whole leg carved in front of your guests.",
+  "oneLiner": "A Shopify storefront for an Ibérico specialist",
+  "url": "https://schwarzer-huf.com/",
+  "host": "schwarzer-huf.com",
+  "start": "a Shopify project",
+  "img": "assets/work/schwarzer-huf/cover.webp",
+  "width": 1440,
+  "height": 800,
+  "mobile": "assets/work/schwarzer-huf/product-mobile.webp",
+  "alt": "Jamón Ibérico on the Schwarzer Huf Shopify storefront",
+  "phone": "assets/work/schwarzer-huf/storefront-mobile.webp",
+  "cardText": "Shopify storefront design, setup, and product migration for an Ibérico specialist"
+ },
+ {
   "slug": "champys-seafood",
   "name": "Champy's Seafood",
   "client": "Champy's Seafood",
