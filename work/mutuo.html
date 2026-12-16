@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutuo, Music and fan memberships | Viola Creative</title>
+<meta name="description" content="We designed Mutuo’s fan club experience from both sides of the stage. Artists plan releases and presales. Members listen early and claim codes for the shows they want to see.">
+<link rel="canonical" href="https://www.violacreative.com/work/mutuo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mutuo, Music and fan memberships | Viola Creative">
+<meta property="og:description" content="We designed Mutuo’s fan club experience from both sides of the stage. Artists plan releases and presales. Members listen early and claim codes for the shows they want to see.">
+<meta property="og:url" content="https://www.violacreative.com/work/mutuo">
+<meta property="og:site_name" content="Viola Creative">
+<meta property="og:image" content="https://www.violacreative.com/assets/work/mutuo/cover.webp">
+<meta property="og:image:alt" content="Mutuo homepage with a blue record sleeve, vinyl record and red membership pass">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.violacreative.com/assets/work/mutuo/cover.webp">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F1ECE2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-400.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-700.woff2">
+<style>
+  @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/space-grotesk-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/space-grotesk-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/space-grotesk-600.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/space-grotesk-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/space-mono-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  @font-face{font-family:'Space Mono';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/space-mono-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#F1ECE2;color:#15130E;font-family:'Space Grotesk',sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+  ::selection{background:#FF3D23;color:#fff}
+  a{color:#BE2D18}
+  :focus-visible{outline:2.5px solid #FF3D23;outline-offset:3px;border-radius:4px}
+  img{max-width:100%}
+  .mono{font-family:'Space Mono',monospace}
+  .ital{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic}
+
+  .vc-skip{position:absolute;left:-9999px;top:8px;z-index:9999;background:#15130E;color:#F1ECE2;
+    padding:12px 18px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none}
+  .vc-skip:focus{left:16px!important}
+
+  nav.site{position:sticky;top:0;z-index:400;display:flex;align-items:center;
+    justify-content:space-between;gap:16px;padding:18px 5vw;
+    background:rgba(241,236,226,.86);backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(21,19,14,.1)}
+  nav.site .cta{text-decoration:none;background:#15130E;color:#F1ECE2;padding:11px 20px;
+    border-radius:999px;font-weight:600;white-space:nowrap;font-size:14.5px}
+
+  /* the wipe panel is added by JS, so with no JS the media is simply visible */
+  .media{position:relative;overflow:hidden;display:block}
+  .vc-cover{position:absolute;inset:0;background:#E4DCCB;z-index:2;display:block}
+
+  .topbar{display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+    flex-wrap:wrap;padding:34px 5vw 16px;font-size:11.5px;letter-spacing:.14em;color:#6E675B}
+  .topbar a{color:#6E675B;text-decoration:none}
+  .topbar a:hover{color:#BE2D18}
+  .rule{height:1px;margin:0 5vw;display:block;overflow:hidden}
+  .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
+
+  .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
+  .hero picture{display:block;height:100%}
+  .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
+
+  .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
+    gap:clamp(28px,4vw,72px);padding:clamp(52px,8vh,110px) 5vw;align-items:start}
+  /* the narrative is long; hold the name and the rail alongside it rather than
+     leaving a column of dead space */
+  .band > .who,.band > .meta{position:sticky;top:104px}
+  /* sized to fit the rail: "The Mindful Network" wraps, "Moen" does not, and
+     neither may spill past the column and get clipped by .clip */
+  h1{font-size:clamp(38px,4.1vw,68px);font-weight:700;letter-spacing:-.038em;
+    line-height:.94;margin:0;overflow-wrap:break-word;hyphens:none}
+  .clip{display:block;overflow:hidden;padding-bottom:.08em}
+  .kicker{font-size:11.5px;letter-spacing:.16em;color:#BE2D18;margin:0 0 20px}
+
+  .meta dl{margin:0}
+  .meta dt{font-size:10.5px;letter-spacing:.15em;color:#BE2D18;margin:0 0 6px}
+  .meta dd{margin:0 0 22px;font-size:15px;line-height:1.5;color:#15130E}
+  .meta dd span{display:block;color:#5d574c}
+  .meta a{color:#15130E;text-decoration:underline;text-underline-offset:3px;
+    text-decoration-color:rgba(21,19,14,.3)}
+
+  .story p{margin:0 0 22px;font-size:clamp(16.5px,1.25vw,19px);line-height:1.6;
+    color:#3c382f;text-wrap:pretty;max-width:62ch}
+  .story p:last-child{margin-bottom:0}
+
+  .quote{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,80px);
+    align-items:center;padding:clamp(46px,7vh,96px) 5vw}
+  .quote blockquote{margin:0;font-size:clamp(26px,3.4vw,52px);line-height:1.12;
+    letter-spacing:-.028em;text-wrap:balance}
+  .quote.solo{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .quote.solo blockquote{max-width:22ch}
+  /* a bare screenshot in a rounded box read as unfinished and ran off the
+     bottom of the section; give it a real handset and a fixed aspect so every
+     project frames identically */
+  .quote .device{width:100%;max-width:284px;margin-left:auto;aspect-ratio:9/19.5;
+    background:#15130E;border-radius:36px;padding:9px;
+    box-shadow:0 34px 80px rgba(21,19,14,.24),0 0 0 1px rgba(21,19,14,.1)}
+  .quote .screen{position:relative;overflow:hidden;width:100%;height:100%;
+    border-radius:28px;background:#0d0c0a;display:block}
+  .quote .screen img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;
+    display:block}
+  .quote .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);
+    width:58px;height:5px;border-radius:3px;background:rgba(241,236,226,.32);z-index:3}
+
+  .next{padding:clamp(46px,7vh,96px) 5vw clamp(60px,9vh,120px)}
+  .next h2{font-size:11.5px;letter-spacing:.16em;color:#BE2D18;font-weight:400;margin:0 0 26px}
+  .next ul{list-style:none;margin:0;padding:0;display:grid;
+    grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,46px)}
+  .next a{text-decoration:none;color:inherit;display:block}
+  .next .media{border-radius:16px;border:1px solid rgba(21,19,14,.14);
+    aspect-ratio:16/9;background:#0d0c0a}
+  .next picture{display:block;height:100%}
+  .next .media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
+  .next h3{font-size:clamp(21px,2.2vw,31px);font-weight:700;letter-spacing:-.028em;
+    margin:16px 0 4px}
+  .next p{margin:0;font-size:11.5px;letter-spacing:.12em;color:#6E675B}
+  .next a:hover h3{color:#BE2D18}
+
+  .cta{background:#15130E;color:#F1ECE2;padding:clamp(52px,8vh,110px) 5vw}
+  .cta h2{font-size:clamp(30px,4.4vw,64px);font-weight:700;letter-spacing:-.035em;
+    line-height:1.02;margin:0 0 30px;max-width:18ch}
+  .cta .acts{display:flex;gap:12px;flex-wrap:wrap}
+  .primary{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    background:#BE2D18;color:#fff;padding:16px 30px;border-radius:999px;
+    font-weight:600;font-size:15.5px}
+  .ghost{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    color:#F1ECE2;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15.5px;
+    border:1.5px solid rgba(241,236,226,.32)}
+
+  footer{background:#15130E;color:rgba(241,236,226,.56);padding:26px 5vw 34px;
+    font-size:11px;letter-spacing:.08em;display:flex;justify-content:space-between;
+    flex-wrap:wrap;gap:14px;border-top:1px solid rgba(241,236,226,.14)}
+  footer a{color:rgba(241,236,226,.76);text-decoration:underline;
+    text-underline-offset:3px;text-decoration-color:rgba(241,236,226,.4)}
+
+  @media (max-width:1000px){
+    .band{grid-template-columns:1fr;gap:34px}
+    .band > .who,.band > .meta{position:static}
+    .quote{grid-template-columns:1fr;gap:34px}
+    .quote .device{margin:0 auto;max-width:250px}
+    .next ul{grid-template-columns:1fr}
+    .hero{height:clamp(240px,44vh,420px)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  }
+
+  .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+  .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
+    text-wrap:balance}
+  .case-intro .kicker{margin:0 0 14px}
+  .case-lead p{margin:0 0 18px;max-width:54ch;color:#3c382f;
+    font-size:clamp(17px,1.45vw,22px);line-height:1.5;text-wrap:pretty}
+  .case-pdf{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;
+    border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .case-pdf:hover{color:#fff;background:#BE2D18}
+
+  .case-hero{margin:0 5vw}
+  .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
+  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+    border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
+  .case-hero img,.case-image img{display:block;width:100%;height:auto}
+  .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
+  .case-note{margin:12px 0 0}
+
+  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body .meta{position:sticky;top:102px}
+  .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
+    margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
+  .case-section h2{margin:0 0 14px;font-size:clamp(26px,3.25vw,48px);
+    line-height:1.08;letter-spacing:-.038em;text-wrap:balance}
+  .case-section p{margin:0 0 22px;max-width:64ch;color:#3c382f;
+    font-size:clamp(16px,1.3vw,19px);line-height:1.6;text-wrap:pretty}
+  .case-images{display:flex;align-items:flex-start;gap:clamp(12px,2vw,28px)}
+  .case-image{flex:1;min-width:0;margin:0}
+  .case-image.portrait{flex:0 0 clamp(140px,19vw,245px)}
+  .case-image a{display:block;scroll-margin-top:90px;border:1px solid rgba(21,19,14,.18);border-radius:10px;
+    overflow:hidden;background:#E1D8C9}
+  .case-image a:hover{border-color:#BE2D18}
+  .case-image figcaption{margin-top:8px}
+
+  @media (max-width:760px){
+    .case-intro,.case-body{grid-template-columns:1fr}
+    .case-body .meta{position:static}
+    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+      align-items:baseline;gap:12px 18px}
+    .case-body .meta dt,.case-body .meta dd{margin:0}
+    .case-images{flex-direction:column}
+    .case-image{width:100%;flex:none}
+    .case-image.portrait{width:min(72%,245px);flex:none;align-self:center}
+  }
+</style>
+<script src="../assets/work.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.violacreative.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work",
+     "item": "https://www.violacreative.com/#work"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Mutuo"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://www.violacreative.com/work/mutuo#work",
+   "name": "Mutuo",
+   "headline": "Mutuo",
+   "description": "We designed Mutuo’s fan club experience from both sides of the stage. Artists plan releases and presales. Members listen early and claim codes for the shows they want to see.",
+   "url": "https://www.violacreative.com/work/mutuo",
+   "image": "https://www.violacreative.com/assets/work/mutuo/cover.webp",
+   "about": "Music and fan memberships",
+   "keywords": "Product design, Interactive prototyping, Web development, Design system",
+   "creator": {
+    "@type": "Organization",
+    "name": "Viola Creative",
+    "@id": "https://www.violacreative.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+  <a href="#main" class="vc-skip">Skip to content</a>
+  <nav class="site">
+    <a href="/" aria-label="Viola Creative, home" style="text-decoration:none;display:flex;align-items:center"><img src="../assets/logo-dark.webp" alt="Viola Creative" width="842" height="207" style="height:26px;width:auto;display:block"></a>
+    <a class="cta" href="/#contact">Start a project</a>
+  </nav>
+
+  <main id="main">
+    <nav class="topbar mono" aria-label="Breadcrumb">
+      <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">MUTUO</span></span>
+    </nav>
+    <span class="rule"><i data-rule></i></span>
+
+    <header class="case-intro">
+      <div>
+        <p class="kicker mono">FAN CLUB PLATFORM</p>
+        <h1>Mutuo</h1>
+      </div>
+      <div class="case-lead">
+        <p>We designed Mutuo’s fan club experience from both sides of the stage. Artists plan releases and presales. Members listen early and claim codes for the shows they want to see.</p>
+        <a class="case-pdf" href="/assets/case-studies/mutuo.pdf" target="_blank" rel="noopener" aria-label="Read the Mutuo case study (PDF)">Read the case study (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <figure class="case-hero">
+      <div class="media" data-cover><picture><source media="(max-width:760px)" srcset="/assets/work/mutuo/cover-small.webp"><img src="/assets/work/mutuo/cover.webp" width="1440" height="960" decoding="async" fetchpriority="high" alt="Mutuo homepage with a blue record sleeve, vinyl record and red membership pass"></picture></div>
+      <figcaption class="case-note">The public site, interactive platform prototype and design system use fictional artists, members and tour data.</figcaption>
+    </figure>
+    <div class="case-body">
+      <aside class="meta" aria-label="Project details"><dl>
+          <dt class="mono">SECTOR</dt><dd>Music and fan memberships</dd>
+          <dt class="mono">SERVICES</dt><dd><span>Product design</span><span>Interactive prototyping</span><span>Web development</span><span>Design system</span></dd>
+          <dt class="mono">SITE</dt><dd><a href="https://mutuohub.com/" target="_blank" rel="noopener noreferrer">mutuohub.com &#8599;</a></dd>
+          <dt class="mono">PLATFORM</dt><dd><a href="https://mutuohub.com/platform" target="_blank" rel="noopener noreferrer">Explore the demo &#8599;</a></dd>
+          <dt class="mono">DESIGN SYSTEM</dt><dd><a href="https://mutuohub.com/system" target="_blank" rel="noopener noreferrer">Browse patterns &#8599;</a></dd>
+      </dl></aside>
+      <div>
+        <section class="case-section">
+          <h2>Who gets the first listen?</h2>
+          <p>On the homepage, visitors can switch between a member and a guest. The same track is ready to play for one listener and still a day away for the other. Inside the club, the artist can send a recording straight to a member’s phone with a note about the show.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/mutuo/first-listen.webp" target="_blank" rel="noopener" aria-label="View full-size image of Headphones beside a phone with a play button for Line check in Mutuo’s member preview">
+              <img src="/assets/work/mutuo/first-listen.webp" width="1440" height="960"
+                   alt="Headphones beside a phone with a play button for Line check in Mutuo’s member preview" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Switching to Guest replaces the play button with a release time.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/mutuo/member-player.webp" target="_blank" rel="noopener" aria-label="View full-size image of Afterglow record sleeve, audio controls and a note from Sol Vega on a phone">
+              <img src="/assets/work/mutuo/member-player.webp" width="780" height="1688"
+                   alt="Afterglow record sleeve, audio controls and a note from Sol Vega on a phone" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Sol shares a live recording from Lisbon.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>A reminder for the right fans</h2>
+          <p>Sol Vega’s team has a presale email, an early release and a vinyl drop to review. Selecting Lisbon on the tour map brings up the local sale time and a count of who needs a reminder. Of 80 eligible fans, 20 already have codes and 12 more have opted out. That leaves 48.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/mutuo/artist-home.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mutuo artist dashboard with a review queue, European tour map and Lisbon email audience">
+              <img src="/assets/work/mutuo/artist-home.webp" width="1440" height="960"
+                   alt="Mutuo artist dashboard with a review queue, European tour map and Lisbon email audience" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The artist can check the audience before scheduling the email.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/mutuo/mobile-presale.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mobile presale screen comparing three required months with six paid months">
+              <img src="/assets/work/mutuo/mobile-presale.webp" width="780" height="1688"
+                   alt="Mobile presale screen comparing three required months with six paid months" loading="lazy" decoding="async">
+            </a>
+            <figcaption>On her phone, Luna can see why she qualifies.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>One claim, one fewer email</h2>
+          <p>Luna has six paid months in the club. Lisbon requires three. When she claims a code, Mutuo saves it in her account and takes her off the reminder list. Switch back to the artist view and the audience has dropped from 48 to 47.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/mutuo/lisbon-code.webp" target="_blank" rel="noopener" aria-label="View full-size image of Lisbon presale code with controls to copy it and visit the official seller">
+              <img src="/assets/work/mutuo/lisbon-code.webp" width="1152" height="710"
+                   alt="Lisbon presale code with controls to copy it and visit the official seller" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Luna can copy her code and go to the official ticket seller.</figcaption>
+          </figure>
+          <figure class="case-image portrait">
+            <a href="/assets/work/mutuo/reminder-list.webp" target="_blank" rel="noopener" aria-label="View full-size image of Lisbon email audience showing 21 claims, 12 opt-outs and 47 people left to email">
+              <img src="/assets/work/mutuo/reminder-list.webp" width="982" height="1192"
+                   alt="Lisbon email audience showing 21 claims, 12 opt-outs and 47 people left to email" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Sol’s team can see who still needs the email.</figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2>A design system you can try</h2>
+          <p>We built the same decisions into the design system. A designer can move a slider to see how new claims change the email list, or try the presale with no codes left. Each example sits alongside the code and a map of where the pattern appears.</p>
+          <div class="case-images">
+          <figure class="case-image">
+            <a href="/assets/work/mutuo/design-system.webp" target="_blank" rel="noopener" aria-label="View full-size image of Mutuo design system with foundations, components and interactive workflow examples">
+              <img src="/assets/work/mutuo/design-system.webp" width="1440" height="960"
+                   alt="Mutuo design system with foundations, components and interactive workflow examples" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The library covers the artist dashboard, member experience and venue tools.</figcaption>
+          </figure>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <span class="rule"><i data-rule></i></span>
+
+    <section class="next">
+      <h2 class="mono">MORE WORK</h2>
+      <ul>
+          <li><a href="/work/canchie">
+            <span class="media" data-cover data-delay="0"><picture><source media="(max-width:760px)" srcset="/assets/work/canchie/cover-small.webp"><img src="/assets/work/canchie/cover.webp" width="1440" height="960" decoding="async" loading="lazy" alt="Canchie homepage with team photographs and a green Matchday 07 ticket"></picture></span>
+            <h3>Canchie</h3><p class="mono">AN INTERACTIVE MATCHDAY AND LEAGUE HANDBOOK</p>
+          </a></li>
+          <li><a href="/work/eduviola">
+            <span class="media" data-cover data-delay="90"><picture><source media="(max-width:760px)" srcset="/assets/work/eduviola/cover-small.webp"><img src="/assets/work/eduviola/cover.webp" width="1600" height="1067" decoding="async" loading="lazy" alt="EduViola’s public homepage with its open-book illustration"></picture></span>
+            <h3>EduViola</h3><p class="mono">BRANDED ACADEMIES FOR TEAMS AND TRAINING PROVIDERS</p>
+          </a></li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="cta">
+    <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
+    <div class="acts">
+      <a class="primary" href="/#contact">Start a membership platform project &rarr;</a>
+      <a class="ghost" href="https://mutuohub.com/" target="_blank" rel="noopener noreferrer">Visit mutuohub.com &#8599;</a>
+    </div>
+  </section>
+  <footer>
+    <span>&copy; 2026 VIOLA CREATIVE &nbsp;&middot;&nbsp; <a href="/privacy">PRIVACY</a></span>
+    <span><a href="/#work">ALL WORK</a></span>
+  </footer>
+</body>
+</html>

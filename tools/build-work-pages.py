@@ -312,6 +312,10 @@ def page(p, nxt):
         external = f'href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer"'
         rows.append(('SITE', f'<a {external}>{esc(p["host"])} &#8599;</a>'))
         visit = f'      <a class="ghost" {external}>Visit {esc(p["host"])} &#8599;</a>'
+    for resource in p.get('resources', []):
+        rows.append((txt(resource['label']),
+                     f'<a href="{esc(resource["url"])}" target="_blank" rel="noopener noreferrer">'
+                     f'{txt(resource["name"])} &#8599;</a>'))
     for related in p.get('related', []):
         project = PROJECTS[related['slug']]
         rows.append((txt(related['label']), f'<a href="/work/{project["slug"]}">{txt(project["name"])}</a>'))
