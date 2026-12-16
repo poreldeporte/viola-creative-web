@@ -115,18 +115,25 @@
  {
   "slug": "canchie",
   "name": "Canchie",
-  "kicker": "SOCCER LEAGUE SOFTWARE",
+  "kicker": "LEAGUE MANAGEMENT PLATFORM",
   "sector": "Soccer league management",
   "services": [
-   "Interaction design",
-   "Web development",
-   "Technical documentation"
+   "Product design",
+   "Platform engineering",
+   "Mobile matchday tools",
+   "League websites",
+   "API development"
   ],
-  "oneLiner": "An interactive matchday and league handbook",
+  "oneLiner": "Soccer league management from registration to playoffs",
   "url": "https://canchie.com/",
   "host": "canchie.com",
   "start": "a sports platform project",
   "resources": [
+   {
+    "label": "PLATFORM",
+    "name": "See the tools",
+    "url": "https://canchie.com/#platform"
+   },
    {
     "label": "HANDBOOK",
     "name": "Read the docs",
@@ -142,83 +149,123 @@
   "img": "assets/work/canchie/cover.webp",
   "mobile": "assets/work/canchie/cover-small.webp",
   "alt": "Canchie homepage with team photographs and a green Matchday 07 ticket",
-  "cardText": "A soccer league walkthrough and handbook, from kickoff to the standings",
+  "cardText": "A soccer league management platform for organizers, referees and players",
   "width": 1440,
   "height": 960,
   "caseStudy": {
-   "intro": "We built Canchie’s interactive website and handbook around one Saturday fixture. Visitors fix a field conflict, review the goals and see how a win changes the league table.",
-   "note": "The walkthrough and API examples use fictional teams, players and results. The photographs show community soccer.",
+   "intro": "We built Canchie, a soccer league management platform. Organizers run tournaments and schedule games, referees record matches offline, and players track their stats across seasons.",
+   "note": "The screens below include Canchie’s FCnoise example from Miami. The sample teams, players and results are fictional.",
    "sections": [
     {
-     "title": "Two matches booked on Field 1",
-     "text": "The ticket on the homepage flips over to reveal a problem. Atlas Finance and Riverside FC are due to play on a field already booked for a cup semifinal. Move the game to Field 2 and that choice follows both teams all the way to the referee’s report.",
+     "title": "One roster for the league and the cup",
+     "text": "Organizers register teams once per season and use the same rosters across divisions, groups and knockout cups. Each tournament has its own points system, tiebreakers and playoff rules. Returning players keep their history even when they change teams.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/season.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "FCnoise administration view listing the tournaments in an example season",
+       "caption": "The FCnoise example pairs a league stage with two knockout cups."
+      }
+     ]
+    },
+    {
+     "title": "A schedule that accounts for every field",
+     "text": "Staff can import fixtures from a spreadsheet or generate a round robin. Canchie checks for overlapping bookings across competitions. If a semifinal takes Field 1, the organizer can move the league game to Field 2 and both teams see the change on the public schedule.",
      "images": [
       {
        "src": "assets/work/canchie/scheduling-conflict.webp",
        "width": 1440,
        "height": 960,
        "alt": "Atlas Finance and Riverside FC match ticket showing Field 1 already booked",
-       "caption": "The organizer can move the game without changing the kickoff time."
+       "caption": "Canchie flags a double booking before Saturday’s kickoff."
       },
       {
        "src": "assets/work/canchie/match-report.webp",
        "width": 1080,
        "height": 1388,
        "alt": "Example match report for Field 2 with five goals and a 3–2 score",
-       "caption": "The report carries the new field number."
+       "caption": "The new field number follows the fixture into the match report."
       }
      ]
     },
     {
-     "title": "The goal that puts Atlas on top",
-     "text": "James Park breaks the tie in the 53rd minute. Visitors can check each scorer and the running score before publishing the example result. The table lets them switch between the two rankings to see exactly what those three points were worth.",
+     "title": "From check-in to the referee’s phone",
+     "text": "Matchday staff confirm who arrived and which shirt each player is wearing. Referees use those numbers to record goals, assists and cards. They can save a match before heading to the field, keep recording offline and confirm delivery when they reconnect.",
      "images": [
       {
-       "src": "assets/work/canchie/winning-goal.webp",
-       "width": 1440,
-       "height": 960,
-       "alt": "Canchie scoreboard showing James Park’s winning goal for Atlas Finance against Riverside FC",
-       "caption": "Park makes it 3–2 after two Riverside equalizers."
+       "src": "assets/work/fc-noise/checkin-detail.webp",
+       "width": 1180,
+       "height": 1000,
+       "alt": "Match check-in screen showing confirmed players for both teams",
+       "caption": "Staff check both squads against their registered rosters."
+      },
+      {
+       "src": "assets/work/fc-noise/mobile.webp",
+       "width": 390,
+       "height": 844,
+       "alt": "Mobile referee view with the running score and event controls",
+       "caption": "The referee can review the score and send the report from the field."
+      }
+     ]
+    },
+    {
+     "title": "One result updates the whole table",
+     "text": "The operations team checks the referee’s report before an administrator publishes the result. Canchie updates standings, player appearances and scoring records together. If a goal goes to the wrong player, staff can correct the credit while keeping the original record and the reason for the change.",
+     "images": [
+      {
+       "src": "assets/work/fc-noise/match-result.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "Match result editor with scores and named scorers for both teams",
+       "caption": "An administrator checks the five goals behind a 3–2 result."
       },
       {
        "src": "assets/work/canchie/mobile-standings.webp",
        "width": 780,
        "height": 1688,
        "alt": "Mobile standings with Atlas Finance in first place on 17 points",
-       "caption": "Atlas moves from third to first."
+       "caption": "In the sample season, the win moves Atlas from third to first."
       }
      ]
     },
     {
-     "title": "Inside the organizer’s workspace",
-     "text": "We used screens from our work with FCnoise, a Miami soccer league, to show how staff run a matchday. Organizers can step through a season, check the players on each roster and see how a referee’s report reaches the person who publishes the result.",
+     "title": "A league website players come back to",
+     "text": "Players can look up their next kickoff, compare seasons on their profiles and find photos tagged to their team. League staff publish news, awards and weekly highlights, manage sponsors and choose which records fans can see.",
      "images": [
       {
-       "src": "assets/work/canchie/player-check-in.webp",
-       "width": 1440,
-       "height": 960,
-       "alt": "Canchie organizer walkthrough showing the FCnoise player check-in lists for both teams",
-       "caption": "Staff confirm names and shirt numbers before kickoff."
+       "src": "assets/work/fc-noise/news.webp",
+       "width": 1600,
+       "height": 1112,
+       "alt": "FCnoise stories page with league articles and match photography",
+       "caption": "The league publishes its own stories and match photography."
+      },
+      {
+       "src": "assets/work/canchie/top-scorers.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Canchie mobile scoring leaderboard with Lucas Reed’s games, goals and goals per game",
+       "caption": "Players can follow the scoring race after each round."
       }
      ]
     },
     {
-     "title": "A handbook for staff and developers",
-     "text": "A volunteer with a paper match sheet and an administrator correcting a score need different instructions. The matchday guide starts with what each person has in hand. Developers can run a sample API request in the handbook and find the same 3–2 result in the response.",
+     "title": "Reports and integrations",
+     "text": "Administrators can compare teams across seasons and export filtered reports as CSV files. Developers can use the public API to build a scoreboard or display fixtures on another site. A read-only MCP connector lets staff ask for a match recap and links to published photos.",
      "images": [
       {
        "src": "assets/work/canchie/handbook.webp",
        "width": 1440,
        "height": 960,
        "alt": "Canchie documentation homepage with search, league guides and an API example",
-       "caption": "Search across the guides or try a request with sample data."
+       "caption": "The handbook covers staff roles, league operations and developer tools."
       },
       {
        "src": "assets/work/canchie/matchday-guide.webp",
        "width": 1440,
        "height": 960,
        "alt": "Run a matchday guide linking each starting situation to the relevant instructions",
-       "caption": "The guide takes staff straight to the step they need."
+       "caption": "Staff can look up how to handle a paper match sheet or correct a published score."
       }
      ]
     }
