@@ -1,5 +1,231 @@
 [
  {
+  "slug": "mutuo",
+  "name": "Mutuo",
+  "kicker": "FAN CLUB PLATFORM",
+  "sector": "Music and fan memberships",
+  "services": [
+   "Product design",
+   "Interactive prototyping",
+   "Web development",
+   "Design system"
+  ],
+  "oneLiner": "First listens and presales for artist fan clubs",
+  "url": "https://mutuohub.com/",
+  "host": "mutuohub.com",
+  "start": "a membership platform project",
+  "resources": [
+   {
+    "label": "PLATFORM",
+    "name": "Explore the demo",
+    "url": "https://mutuohub.com/platform"
+   },
+   {
+    "label": "DESIGN SYSTEM",
+    "name": "Browse patterns",
+    "url": "https://mutuohub.com/system"
+   }
+  ],
+  "img": "assets/work/mutuo/cover.webp",
+  "mobile": "assets/work/mutuo/cover-small.webp",
+  "alt": "Mutuo homepage with a blue record sleeve, vinyl record and red membership pass",
+  "cardText": "An artist-run fan club for early listens, ticket presales and merch drops",
+  "width": 1440,
+  "height": 960,
+  "caseStudy": {
+   "intro": "We designed Mutuo’s fan club experience from both sides of the stage. Artists plan releases and presales. Members listen early and claim codes for the shows they want to see.",
+   "note": "The public site, interactive platform prototype and design system use fictional artists, members and tour data.",
+   "sections": [
+    {
+     "title": "Who gets the first listen?",
+     "text": "On the homepage, visitors can switch between a member and a guest. The same track is ready to play for one listener and still a day away for the other. Inside the club, the artist can send a recording straight to a member’s phone with a note about the show.",
+     "images": [
+      {
+       "src": "assets/work/mutuo/first-listen.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Headphones beside a phone with a play button for Line check in Mutuo’s member preview",
+       "caption": "Switching to Guest replaces the play button with a release time."
+      },
+      {
+       "src": "assets/work/mutuo/member-player.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Afterglow record sleeve, audio controls and a note from Sol Vega on a phone",
+       "caption": "Sol shares a live recording from Lisbon."
+      }
+     ]
+    },
+    {
+     "title": "A reminder for the right fans",
+     "text": "Sol Vega’s team has a presale email, an early release and a vinyl drop to review. Selecting Lisbon on the tour map brings up the local sale time and a count of who needs a reminder. Of 80 eligible fans, 20 already have codes and 12 more have opted out. That leaves 48.",
+     "images": [
+      {
+       "src": "assets/work/mutuo/artist-home.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Mutuo artist dashboard with a review queue, European tour map and Lisbon email audience",
+       "caption": "The artist can check the audience before scheduling the email."
+      },
+      {
+       "src": "assets/work/mutuo/mobile-presale.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile presale screen comparing three required months with six paid months",
+       "caption": "On her phone, Luna can see why she qualifies."
+      }
+     ]
+    },
+    {
+     "title": "One claim, one fewer email",
+     "text": "Luna has six paid months in the club. Lisbon requires three. When she claims a code, Mutuo saves it in her account and takes her off the reminder list. Switch back to the artist view and the audience has dropped from 48 to 47.",
+     "images": [
+      {
+       "src": "assets/work/mutuo/lisbon-code.webp",
+       "width": 1152,
+       "height": 710,
+       "alt": "Lisbon presale code with controls to copy it and visit the official seller",
+       "caption": "Luna can copy her code and go to the official ticket seller."
+      },
+      {
+       "src": "assets/work/mutuo/reminder-list.webp",
+       "width": 982,
+       "height": 1192,
+       "alt": "Lisbon email audience showing 21 claims, 12 opt-outs and 47 people left to email",
+       "caption": "Sol’s team can see who still needs the email."
+      }
+     ]
+    },
+    {
+     "title": "A design system you can try",
+     "text": "We built the same decisions into the design system. A designer can move a slider to see how new claims change the email list, or try the presale with no codes left. Each example sits alongside the code and a map of where the pattern appears.",
+     "images": [
+      {
+       "src": "assets/work/mutuo/design-system.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Mutuo design system with foundations, components and interactive workflow examples",
+       "caption": "The library covers the artist dashboard, member experience and venue tools."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "canchie",
+  "name": "Canchie",
+  "kicker": "SOCCER LEAGUE SOFTWARE",
+  "sector": "Soccer league management",
+  "services": [
+   "Interaction design",
+   "Web development",
+   "Technical documentation"
+  ],
+  "oneLiner": "An interactive matchday and league handbook",
+  "url": "https://canchie.com/",
+  "host": "canchie.com",
+  "start": "a sports platform project",
+  "resources": [
+   {
+    "label": "HANDBOOK",
+    "name": "Read the docs",
+    "url": "https://canchie.com/docs"
+   }
+  ],
+  "related": [
+   {
+    "label": "LEAGUE PROJECT",
+    "slug": "fc-noise"
+   }
+  ],
+  "img": "assets/work/canchie/cover.webp",
+  "mobile": "assets/work/canchie/cover-small.webp",
+  "alt": "Canchie homepage with team photographs and a green Matchday 07 ticket",
+  "cardText": "A soccer league walkthrough and handbook, from kickoff to the standings",
+  "width": 1440,
+  "height": 960,
+  "caseStudy": {
+   "intro": "We built Canchie’s interactive website and handbook around one Saturday fixture. Visitors fix a field conflict, review the goals and see how a win changes the league table.",
+   "note": "The walkthrough and API examples use fictional teams, players and results. The photographs show community soccer.",
+   "sections": [
+    {
+     "title": "Two matches booked on Field 1",
+     "text": "The ticket on the homepage flips over to reveal a problem. Atlas Finance and Riverside FC are due to play on a field already booked for a cup semifinal. Move the game to Field 2 and that choice follows both teams all the way to the referee’s report.",
+     "images": [
+      {
+       "src": "assets/work/canchie/scheduling-conflict.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Atlas Finance and Riverside FC match ticket showing Field 1 already booked",
+       "caption": "The organizer can move the game without changing the kickoff time."
+      },
+      {
+       "src": "assets/work/canchie/match-report.webp",
+       "width": 1080,
+       "height": 1388,
+       "alt": "Example match report for Field 2 with five goals and a 3–2 score",
+       "caption": "The report carries the new field number."
+      }
+     ]
+    },
+    {
+     "title": "The goal that puts Atlas on top",
+     "text": "James Park breaks the tie in the 53rd minute. Visitors can check each scorer and the running score before publishing the example result. The table lets them switch between the two rankings to see exactly what those three points were worth.",
+     "images": [
+      {
+       "src": "assets/work/canchie/winning-goal.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Canchie scoreboard showing James Park’s winning goal for Atlas Finance against Riverside FC",
+       "caption": "Park makes it 3–2 after two Riverside equalizers."
+      },
+      {
+       "src": "assets/work/canchie/mobile-standings.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Mobile standings with Atlas Finance in first place on 17 points",
+       "caption": "Atlas moves from third to first."
+      }
+     ]
+    },
+    {
+     "title": "Inside the organizer’s workspace",
+     "text": "We used screens from our work with FCnoise, a Miami soccer league, to show how staff run a matchday. Organizers can step through a season, check the players on each roster and see how a referee’s report reaches the person who publishes the result.",
+     "images": [
+      {
+       "src": "assets/work/canchie/player-check-in.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Canchie organizer walkthrough showing the FCnoise player check-in lists for both teams",
+       "caption": "Staff confirm names and shirt numbers before kickoff."
+      }
+     ]
+    },
+    {
+     "title": "A handbook for staff and developers",
+     "text": "A volunteer with a paper match sheet and an administrator correcting a score need different instructions. The matchday guide starts with what each person has in hand. Developers can run a sample API request in the handbook and find the same 3–2 result in the response.",
+     "images": [
+      {
+       "src": "assets/work/canchie/handbook.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Canchie documentation homepage with search, league guides and an API example",
+       "caption": "Search across the guides or try a request with sample data."
+      },
+      {
+       "src": "assets/work/canchie/matchday-guide.webp",
+       "width": 1440,
+       "height": 960,
+       "alt": "Run a matchday guide linking each starting situation to the relevant instructions",
+       "caption": "The guide takes staff straight to the step they need."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
   "slug": "eduviola",
   "name": "EduViola",
   "kicker": "LEARNING PLATFORM",
@@ -366,7 +592,13 @@
      ]
     }
    ]
-  }
+  },
+  "related": [
+   {
+    "label": "LEAGUE SOFTWARE",
+    "slug": "canchie"
+   }
+  ]
  },
  {
   "slug": "spatioterra",
