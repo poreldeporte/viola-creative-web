@@ -92,7 +92,7 @@ Google weights profiles with real imagery. Upload from the repo:
 |---|---|
 | Logo | `assets/icon-512.png` (the VC mark, 512×512) |
 | Cover | `assets/og.png` (2400×1260) |
-| Work | Project covers in `assets/work/<slug>/cover.webp`. Mutuo and Canchie lead the portfolio. |
+| Work | Project covers in `assets/work/<slug>/cover.webp`. Mundo Arjona and Mutuo lead the portfolio. |
 
 ## 8. Verification
 

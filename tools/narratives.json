@@ -1,5 +1,138 @@
 [
  {
+  "slug": "mundo-arjona",
+  "name": "Mundo Arjona",
+  "kicker": "ARTIST WEBSITE & FAN CLUB",
+  "sector": "Music and live events",
+  "services": [
+   "Product design",
+   "Web development",
+   "Membership platform",
+   "Interactive venue maps"
+  ],
+  "oneLiner": "Ricardo Arjona’s website and fan club",
+  "url": "https://mundoarjona.com/",
+  "host": "mundoarjona.com",
+  "start": "a music project",
+  "resources": [
+   {
+    "label": "FAN CLUB",
+    "name": "Explore the club",
+    "url": "https://mundoarjona.com/en/club"
+   },
+   {
+    "label": "CONCERTS",
+    "name": "Browse packages",
+    "url": "https://mundoarjona.com/en/experiences"
+   }
+  ],
+  "img": "assets/work/mundo-arjona/cover.webp",
+  "mobile": "assets/work/mundo-arjona/cover-small.webp",
+  "alt": "The Mundo Arjona wordmark above Earth and a bank of clouds against a starry sky",
+  "cardText": "Ricardo Arjona’s bilingual website, fan club and interactive concert maps",
+  "width": 1440,
+  "height": 870,
+  "caseStudy": {
+   "intro": "We built Ricardo Arjona’s website and fan club in Spanish and English. Fans can explore the world of his album Seco, find a show and see where they’d sit.",
+   "note": "The opening scene of Mundo Arjona. The artist’s original films and artwork set the pace for the site.",
+   "sections": [
+    {
+     "title": "A record on the wall",
+     "text": "Scroll past the clouds and a city comes into view. In an alley, a stack of old televisions plays footage of Arjona and his fans. Farther down the street, the cover of Seco hangs among family photos. Tap the frame to reach the music, or take the shortcut in the menu.",
+     "images": [
+      {
+       "src": "assets/work/mundo-arjona/televisions.webp",
+       "width": 1440,
+       "height": 964,
+       "alt": "Vintage televisions playing different clips against a brick wall with a yellow message to fans",
+       "caption": "Six clips play across the television sets in the alley."
+      },
+      {
+       "src": "assets/work/mundo-arjona/seco.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "The Seco album cover in a wooden frame above three portraits on the mobile site",
+       "caption": "Tap the frame to open Seco."
+      }
+     ]
+    },
+    {
+     "title": "What comes with membership?",
+     "text": "Members of the club are known as Cómplices. We gave each benefit its own link. Fans can check presale dates, look for a draw to enter or browse concert packages before deciding whether to join.",
+     "images": [
+      {
+       "src": "assets/work/mundo-arjona/benefits.webp",
+       "width": 1268,
+       "height": 618,
+       "alt": "Concert photograph beside links to presales, draws, merchandise discounts, exclusive content and experiences",
+       "caption": "The club groups five year-round benefits together."
+      },
+      {
+       "src": "assets/work/mundo-arjona/club.webp",
+       "width": 780,
+       "height": 1400,
+       "alt": "Spanish club homepage with buttons to listen to the songs or sign in and a language switch at the bottom",
+       "caption": "Fans can switch between Spanish and English."
+      }
+     ]
+    },
+    {
+     "title": "Two ways to find Austin",
+     "text": "Someone planning a trip might compare Houston, Fort Worth and Austin on consecutive nights. We kept those dates together in the tour calendar. Fans who already know their city can filter the packages to Austin and go straight to the Moody Center map.",
+     "images": [
+      {
+       "src": "assets/work/mundo-arjona/dates.webp",
+       "width": 1260,
+       "height": 716,
+       "alt": "US tour dates with the March 13 Austin show expanded between Fort Worth and Miami",
+       "caption": "Open a date for the venue map or the official ticket seller."
+      },
+      {
+       "src": "assets/work/mundo-arjona/city.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "The mobile city filter set to Austin with a single result for the Moody Center",
+       "caption": "Austin’s date and venue appear together on a phone."
+      }
+     ]
+    },
+    {
+     "title": "Same section, different rows",
+     "text": "At the Moody Center, two packages share floor section FLR3. Zone 3 covers rows 5 through 7. Zone 4 covers row 9. We paired each number on the map with its rows and price in the list. Select a zone in either view and both update.",
+     "images": [
+      {
+       "src": "assets/work/mundo-arjona/zones.webp",
+       "width": 1440,
+       "height": 1040,
+       "alt": "Austin arena diagram with zone 4 highlighted in floor section FLR3 and row 9 selected in the price list",
+       "caption": "The pink 4 marks row 9. The purple 3 beside it is in the same section."
+      }
+     ]
+    },
+    {
+     "title": "A Fan ID that travels with you",
+     "text": "The Fan ID identifies a Cómplice across shows. We gave visitors a sample profile so they can see the card before joining. Members can keep their ID in Apple Wallet or Google Wallet alongside the tickets a venue issues for a specific night.",
+     "images": [
+      {
+       "src": "assets/work/mundo-arjona/wallet.webp",
+       "width": 1440,
+       "height": 800,
+       "alt": "The club’s Fan ID preview showing a digital membership card in a phone wallet",
+       "caption": "The club explains where to keep the card and links to a sample profile."
+      },
+      {
+       "src": "assets/work/mundo-arjona/profile.webp",
+       "width": 780,
+       "height": 1688,
+       "alt": "Public sample profile with an active digital Fan ID above a link to exclusive photos and videos",
+       "caption": "The sample card sits just above the members’ gallery."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
   "slug": "mutuo",
   "name": "Mutuo",
   "kicker": "FAN CLUB PLATFORM",
