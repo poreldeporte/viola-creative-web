@@ -29,6 +29,7 @@ h2 { font-size:clamp(3rem,5.5vw,5.6rem) }
 h3 { font-size:clamp(1.55rem,2.3vw,2.35rem); letter-spacing:-.035em }
 em { font:italic 400 1.12em/.92 "Instrument Serif",serif; letter-spacing:-.025em; color:var(--red) }
 p { text-wrap:pretty }
+p a[target] { text-decoration:underline; text-underline-offset:3px }
 .wrap { width:min(90%,1440px); margin:auto }
 .logo { width:118px }
 header, nav, .actions, footer .wrap, summary, article h3 { display:flex; align-items:center; gap:clamp(16px,2.2vw,38px) }
@@ -78,6 +79,7 @@ nav, footer { font-size:.92rem }
 .platforms { display:flex; align-items:center; gap:5vw; padding:34px 0; border-block:var(--rule) }
 .platforms p { font:12px var(--mono); text-transform:uppercase; letter-spacing:.07em; color:var(--muted) }
 .platforms ul { display:flex; align-items:center; justify-content:space-evenly; gap:5vw; list-style:none; flex:1; padding:0 }
+.platforms a { display:flex; align-items:center; min-height:44px }
 .platforms img { margin:auto }
 .section { padding-block:clamp(76px,8vw,140px) }
 .projects { display:grid; grid-template-columns:1fr 1fr; gap:58px 3vw; margin-top:52px }
@@ -198,6 +200,8 @@ footer a:first-child { margin-right:auto }
   article a:hover img, article a:focus-visible img { transform:scale(1.035) }
   .arrived { animation:arrive .62s ease-out backwards }
   .platforms li.arrived:nth-child(2) { animation-delay:.08s }
+  .platforms li.arrived:nth-child(3) { animation-delay:.16s }
+  .platforms li.arrived:nth-child(4) { animation-delay:.24s }
   details[open] dl { animation:appear .28s ease-out }
   @keyframes fan { from { opacity:.4; transform:translateY(20px) scale(.86) } }
   @keyframes arrive { from { opacity:.2; translate:0 26px } }
