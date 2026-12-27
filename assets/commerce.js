@@ -129,6 +129,6 @@ if ('IntersectionObserver' in window) {
       onView.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('.platforms li, article, .section h2, .examples, .rates, form')
+  document.querySelectorAll('.platforms li, article, .section h2, .examples, form')
     .forEach(el => onView.observe(el));
 }

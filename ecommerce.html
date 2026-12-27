@@ -25,7 +25,6 @@
     <nav aria-label="E-commerce">
       <a href="#work">Our work</a>
       <a href="#automation">AI in action</a>
-      <a href="#pricing">Pricing</a>
       <a class="button" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -166,78 +165,38 @@
       </div>
     </section>
 
-    <section id="pricing" class="wrap section split">
-      <div>
-        <p class="label">Pricing</p>
-        <h2>The first call<br> <em>is on us.</em></h2>
-        <p class="intro">Give us 20 minutes and one problem. We’ll tell you what we’d fix first, what can wait and why.</p>
-        <p class="fine">If a small fix will do it, we’ll say so. You’ll know the scope and price before we start.</p>
-        <a class="line-link" href="#contact">Request a free call ↗</a>
-      </div>
-      <div class="rates">
-        <dl class="start">
-          <dt>First consultation <small>20 minutes, no commitment</small></dt><dd>Free</dd>
-          <dt>One-time store fix <small>For issues like a missing shipping rate</small></dt><dd>$500+</dd>
-        </dl>
-        <p class="fine">See all starting prices in USD</p>
-        <details>
-          <summary>Storefronts &amp; design</summary>
-          <dl>
-            <dt>Store audit and consulting</dt><dd>$500+</dd>
-            <dt>Performance optimization</dt><dd>$1,000+</dd>
-            <dt>Conversion optimization</dt><dd>$1,500+</dd>
-            <dt>Landing page design and development</dt><dd>$1,500+</dd>
-            <dt>Branding and visual identity</dt><dd>$2,500+</dd>
-            <dt>Platform migration</dt><dd>$4,000+</dd>
-            <dt>Storefront design and development</dt><dd>$5,000+</dd>
-            <dt>Headless commerce</dt><dd>$10,000+</dd>
-          </dl>
-        </details>
-        <details>
-          <summary>AI &amp; engineering</summary>
-          <dl>
-            <dt>Workflow automation</dt><dd>$1,500+</dd>
-            <dt>Custom integrations</dt><dd>$2,000+</dd>
-            <dt>AI assistants and agents</dt><dd>$2,500+</dd>
-            <dt>Dashboards and internal tools</dt><dd>$3,000+</dd>
-            <dt>Mobile applications</dt><dd>$10,000+</dd>
-            <dt>Custom software platforms</dt><dd>$15,000+</dd>
-          </dl>
-        </details>
-        <details>
-          <summary>Monthly partnerships</summary>
-          <dl>
-            <dt>Support <small>Maintenance and technical help</small></dt><dd>$750+</dd>
-            <dt>Growth <small>Ongoing improvements and automation</small></dt><dd>$1,500+</dd>
-            <dt>Technology partner <small>Engineering, design and planning</small></dt><dd>$3,000+</dd>
-            <dt>Dedicated team <small>Ongoing product development</small></dt><dd>$6,000+</dd>
-          </dl>
-        </details>
-      </div>
-    </section>
     <section id="contact" class="wrap section split">
       <div>
-        <p class="label">Free 20-minute consultation</p>
+        <p class="label">Free 20-minute call</p>
         <h2>Let’s talk <em>shop.</em></h2>
-        <p class="intro">Tell us what you want to build or fix. We’ll reply within two business days to set up your call.</p>
+        <p class="intro">Tell us where you’re stuck. We’ll help you decide what to fix first and what can wait.</p>
         <a class="line-link" href="mailto:hello@violacreative.com">hello@violacreative.com</a>
       </div>
-      <div>
+      <div class="request">
         <form action="/api/lead" method="post">
           <div class="pair">
             <label>Name<input name="name" autocomplete="name" maxlength="200" required></label>
             <label>Email<input type="email" name="email" autocomplete="email" maxlength="320" required></label>
           </div>
           <label>Store URL (optional)<input type="text" name="store" autocomplete="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="yourstore.com" maxlength="300"></label>
-          <label>What should we tackle first?<textarea name="brief" rows="3" maxlength="5000" placeholder="We spend an hour a day checking tracking numbers." required></textarea></label>
+          <label>What’s on your mind?<textarea name="brief" rows="3" maxlength="5000" placeholder="Shoppers get to checkout and leave. I’m not sure why." required></textarea></label>
           <label hidden>Leave blank<input name="company_url" autocomplete="off" tabindex="-1"></label>
           <input type="hidden" name="request" value="commerce">
           <button class="button accent" type="submit">Request my free call ↗</button>
           <p role="alert"></p>
-          <p class="fine">We’ll use your details to discuss your project. <a class="line-link" href="/privacy">Privacy notice</a></p>
+          <p class="fine">We’ll email you within two business days to set a time. <a class="line-link" href="/privacy">Privacy notice</a></p>
         </form>
         <p id="received" tabindex="-1" hidden>We’ve got your request. We’ll email you within two business days to set up your call.</p>
       </div>
+      <details id="pricing">
+        <summary>See example prices</summary>
+        <p class="fine">Starting prices in USD. We’ll agree on the work and cost before you commit.</p>
+        <dl>
+          <dt>Fix a checkout issue</dt><dd>$500+</dd>
+          <dt>Automate a daily order report</dt><dd>$1,500+</dd>
+          <dt>Move a store to Shopify</dt><dd>$4,000+</dd>
+        </dl>
+      </details>
     </section>
   </main>
   <footer class="dark">
