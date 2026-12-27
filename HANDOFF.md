@@ -120,11 +120,10 @@ Remove the CC from `api/lead.js` once `hello@` works, if you want it gone.
 
 ## Not built, because it needs a decision or real content
 
-**7. Privacy page.** The contact form collects a name and an email address. A
-privacy page is required before launch. `privacy.html` describes the data flow
-this build actually implements, but the legal entity name, registered address,
-governing jurisdiction and retention period are marked `[TO CONFIRM]` and must be
-filled in by you or your counsel.
+**7. Privacy page.** The notice describes inquiries and the optional email
+series separately. Keep it out of the sitemap pending review of the entity,
+jurisdiction and retention policy. Use only a business mailing address approved
+for public use in commercial messages.
 
 **8. No analytics.** Nothing is installed and no vendor was chosen. If you want
 page-level numbers, Vercel Web Analytics is a one-line script tag with no cookie

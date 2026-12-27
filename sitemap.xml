@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.violacreative.com/</loc></url>
+  <url><loc>https://www.violacreative.com/ecommerce</loc></url>
   <url><loc>https://www.violacreative.com/work/mundo-arjona</loc></url>
   <url><loc>https://www.violacreative.com/work/mutuo</loc></url>
   <url><loc>https://www.violacreative.com/work/canchie</loc></url>
@@ -12,7 +13,6 @@
   <url><loc>https://www.violacreative.com/work/por-el-deporte-app</loc></url>
   <url><loc>https://www.violacreative.com/work/moen</loc></url>
   <url><loc>https://www.violacreative.com/work/symplian</loc></url>
-  <url><loc>https://www.violacreative.com/work/cobranzas</loc></url>
   <url><loc>https://www.violacreative.com/work/aeroterra-usa</loc></url>
   <url><loc>https://www.violacreative.com/work/agos</loc></url>
   <url><loc>https://www.violacreative.com/work/veia</loc></url>
@@ -20,5 +20,4 @@
   <url><loc>https://www.violacreative.com/work/por-el-deporte</loc></url>
   <url><loc>https://www.violacreative.com/work/bmg-kids</loc></url>
   <url><loc>https://www.violacreative.com/work/schwarzer-huf</loc></url>
-  <url><loc>https://www.violacreative.com/work/champys-seafood</loc></url>
 </urlset>
