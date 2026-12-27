@@ -55,7 +55,8 @@ nav, footer { font-size:.92rem }
 }
 .label { margin-bottom:22px }
 .label::before { content:''; display:inline-block; width:9px; height:9px; background:currentColor; border-radius:50%; margin-right:11px }
-.showcase { width:min(100%,620px); justify-self:center }
+.showcase { display:grid; width:min(100%,620px); justify-self:center }
+.switcher { grid-row:2; display:flex; justify-content:center; gap:clamp(10px,1.2vw,16px); align-items:center; margin-top:28px }
 .phones { position:relative; aspect-ratio:1.13; isolation:isolate; touch-action:pan-y pinch-zoom }
 .phones::before {
   content:""; position:absolute; inset:5% 10%; border-radius:50%; background:var(--bright);
@@ -63,25 +64,30 @@ nav, footer { font-size:.92rem }
 .phones a {
   position:absolute; left:30%; top:2%; width:40%; border:clamp(3px,.4vw,6px) solid var(--ink);
   overflow:hidden; border-radius:14% / 6.6%; background:white; box-shadow:0 2px 4px #15130e21,0 18px 38px #15130e33;
+  transition:none;
 }
 .phones img { width:100% }
-.phones a:focus-visible { z-index:2 }
+.phones a:focus-visible { z-index:3 }
+[data-slot=left], [data-slot=right] { z-index:0 }
 [data-slot=left] { transform:translate(-69%,5%) rotate(-10deg) scale(.84) }
 [data-slot=right] { transform:translate(69%,5%) rotate(10deg) scale(.84) }
-[data-slot=center] { z-index:1; transform:rotate(-2deg) }
-.switcher { display:flex; justify-content:center; gap:16px; align-items:center; margin-top:28px }
+[data-slot=center] { z-index:2; transform:translate(0,0) rotate(-2deg) scale(1) }
 .switcher button {
   display:grid; place-content:center; width:44px; height:44px; background:none; color:inherit;
   border:1px solid #15130e55; border-radius:50%; cursor:pointer; font:22px var(--mono);
 }
 .switcher button:hover { background:var(--ink); color:white }
 .switcher span { min-width:15ch; text-align:center; font:12px var(--mono); text-transform:uppercase }
+.rotation svg { fill:currentColor }
+.rotation circle { fill:none; stroke:var(--red); stroke-width:2; stroke-dasharray:1; stroke-dashoffset:1 }
+.rotation.paused .pause, .rotation:not(.paused) .play { display:none }
 .platforms { display:flex; align-items:center; gap:5vw; padding:34px 0; border-block:var(--rule) }
 .platforms p { font:12px var(--mono); text-transform:uppercase; letter-spacing:.07em; color:var(--muted) }
 .platforms ul { display:flex; align-items:center; justify-content:space-evenly; gap:5vw; list-style:none; flex:1; padding:0 }
 .platforms a { display:flex; align-items:center; min-height:44px }
 .platforms img { margin:auto }
 .section { padding-block:clamp(76px,8vw,140px) }
+#work h2 { font-size:min(8.6vw,8.6rem) }
 .projects { display:grid; grid-template-columns:1fr 1fr; gap:58px 3vw; margin-top:52px }
 article > a { display:block }
 article picture { display:block; overflow:hidden; border-radius:14px }
@@ -167,6 +173,8 @@ footer a:first-child { margin-right:auto }
   .platforms ul { display:grid; grid-template-columns:1fr 1fr; gap:22px 34px; max-width:360px }
   .platforms img { max-width:95% }
   .section { padding-block:62px }
+  #work h2 { font-size:clamp(3.4rem,15vw,6.3rem) }
+  #work h2 em { display:block }
   .projects { margin-top:34px }
   .label { margin-bottom:15px }
   .fine, .actions, article p { font-size:.94rem }
@@ -191,11 +199,16 @@ footer a:first-child { margin-right:auto }
   .hero h1, .hero .intro, .hero .actions { animation:arrive .65s ease-out backwards }
   .hero .intro { animation-delay:.1s }
   .hero .actions { animation-delay:.2s }
-  .phones a { transition:transform .6s cubic-bezier(.2,.8,.2,1),translate .25s; animation:fan .85s cubic-bezier(.2,.8,.2,1) backwards }
+  .phones a { transition:transform .85s cubic-bezier(.4,0,.2,1), z-index .65s linear, translate .25s; animation:fan .85s cubic-bezier(.2,.8,.2,1) backwards }
   .phones a:nth-child(2) { animation-delay:.12s }
   .phones a:nth-child(3) { animation-delay:.22s }
   .phones a:hover, .phones a:focus-visible { translate:0 -6px }
   .switcher button:active { transform:scale(.93) }
+  .rotation.visible:not(.paused) circle { animation:advance 5s linear infinite }
+  @media (hover:hover) {
+    .showcase:has(.phones:hover) .rotation.visible:not(.paused) circle { animation-play-state:paused }
+  }
+  @keyframes advance { to { stroke-dashoffset:0 } }
   article img { transition:transform .6s cubic-bezier(.22,1,.36,1) }
   article a:hover img, article a:focus-visible img { transform:scale(1.035) }
   .arrived { animation:arrive .62s ease-out backwards }
