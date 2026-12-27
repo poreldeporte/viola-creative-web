@@ -25,6 +25,9 @@ browsers.
 
 ```
 index.html      homepage, including the generated portfolio cards
+ecommerce.html  merchant services, pricing and consultations (/ecommerce)
+assets/commerce.css, assets/commerce.js  styles and consultation form
+api/lead.js     studio inbox notifications for both forms
 main.js         all behaviour (~500 lines of vanilla DOM code), loaded with defer
 work/           generated project pages
 404.html        standalone error page
@@ -73,6 +76,21 @@ sources.
 
 Vercel serves project URLs without `.html`. With Python's static server, open
 detail pages directly by filename, for example `/work/eduviola.html`.
+
+Set `"listed": false` in a project record to keep its direct URL available while
+omitting it from the homepage, related projects and sitemap.
+
+## E-commerce consultations
+
+Open `/ecommerce.html` on the static server to review the page. The server does
+not run the contact API. Only production accepts consultation requests. A preview
+returns an explicit error before reaching the provider.
+
+The form posts to `/api/lead`. The studio gets a consultation request in its
+shared inbox. Checking the optional series box adds the request source, version
+and timestamp to that notification. Never use a consultation alone as permission
+to subscribe someone. Update the version on both sides when changing the offer.
+The website does not enroll contacts, send a campaign or schedule messages.
 
 ## Where the assets came from
 

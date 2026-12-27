@@ -9,6 +9,7 @@ SITE = 'https://www.violacreative.com'
 FACES = (ROOT / 'tools/fontface.css').read_text().rstrip().replace('url(assets/', 'url(../assets/')
 DATA = json.loads((ROOT / 'tools/narratives.json').read_text())
 
+LISTED = [project for project in DATA if project.get('listed', True)]
 PROJECTS = {project['slug']: project for project in DATA}
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -412,7 +413,7 @@ def page(p, nxt):
 def build_home():
     template = Template((ROOT / 'tools/work-card.html').read_text().rstrip())
     cards = []
-    for project in DATA:
+    for project in LISTED:
         study = project.get('caseStudy')
         action = 'Read case study' if study else 'View project'
         pdf = ('\n              ' + pdf_link(project, 'PDF', 'work-pdf')) if study else ''
@@ -434,11 +435,13 @@ def build():
     directory = ROOT / 'work'
     directory.mkdir(exist_ok=True)
     for i, project in enumerate(DATA):
-        following = [DATA[(i + offset) % len(DATA)] for offset in (1, 2)]
+        # Keep direct links to past projects while rotating only the current portfolio.
+        others = DATA[i + 1:] + DATA[:i]
+        following = [item for item in others if item.get('listed', True)][:2]
         (directory / f"{project['slug']}.html").write_text(page(project, following))
     print(f'wrote {len(DATA)} project pages')
 
-    urls = [f'{SITE}/'] + [f"{SITE}/work/{project['slug']}" for project in DATA]
+    urls = [f'{SITE}/', f'{SITE}/ecommerce'] + [f"{SITE}/work/{project['slug']}" for project in LISTED]
     (ROOT / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

@@ -1023,6 +1023,7 @@
  },
  {
   "slug": "cobranzas",
+  "listed": false,
   "name": "Cobranzas",
   "kicker": "FINANCE OPERATIONS",
   "sector": "Accounts receivable",
@@ -1365,6 +1366,7 @@
  },
  {
   "slug": "champys-seafood",
+  "listed": false,
   "name": "Champy's Seafood",
   "client": "Champy's Seafood",
   "kicker": "COMMERCE",
