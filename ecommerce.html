@@ -15,8 +15,8 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="preload" as="font" href="/assets/fonts/space-grotesk-700.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="/assets/fonts/instrument-serif-400-italic.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/commerce.css">
-  <script defer src="/assets/commerce.js"></script>
+  <link rel="stylesheet" href="/assets/commerce.css?v=2">
+  <script defer src="/assets/commerce.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +25,7 @@
     <nav aria-label="E-commerce">
       <a href="#work">Work</a>
       <a href="#automation">AI in action</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#pricing">How to start</a>
       <a class="button" href="#contact">Talk to us <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -35,53 +35,77 @@
         <div>
           <p class="label">E-commerce studio</p>
           <h1>Your store,<br> and everything<br> <em>behind it.</em></h1>
-          <p class="intro">We design storefronts, connect the systems that ship your orders and build AI tools for the work your team still does by hand.</p>
+          <p class="intro">We fix checkout issues, design stores and automate order checks with AI. We can help you stay on SHOPLINE or move to Shopify.</p>
           <div class="actions">
             <a class="button accent" href="#contact">Free 20-minute call <span aria-hidden="true">↗</span></a>
             <a class="line-link" href="#work">See our work ↓</a>
           </div>
         </div>
-        <div class="showcase" aria-hidden="true">
-          <img src="/assets/work/m/moen.webp" width="720" height="1140" alt="">
-          <img src="/assets/work/m/poreldeporte.webp" width="720" height="1140" alt="" fetchpriority="high">
-          <img src="/assets/work/m/bmgkids.webp" width="720" height="1140" alt="">
+        <div class="showcase" role="group" aria-label="Mobile storefronts">
+          <div class="phones">
+            <a href="/work/moen" data-slot="left"><img src="/assets/work/phone/moen.webp" width="620" height="1344" alt="Moen"></a>
+            <a href="/work/por-el-deporte" data-slot="center"><img src="/assets/work/phone/poreldeporte.webp" width="620" height="1344" alt="Por El Deporte" fetchpriority="high"></a>
+            <a href="/work/bmg-kids" data-slot="right"><img src="/assets/work/phone/bmgkids.webp" width="620" height="1344" alt="BMG Kids"></a>
+          </div>
+          <div class="switcher" hidden>
+            <button aria-label="Previous storefront" type="button">←</button>
+            <span aria-live="polite"></span>
+            <button aria-label="Next storefront" type="button">→</button>
+          </div>
         </div>
       </section>
-      <ul class="platforms" aria-label="Platforms we work with">
-        <li>Shopify</li><li>SHOPLINE</li><li>Medusa</li><li>WooCommerce</li><li>Custom builds</li>
-      </ul>
+
+      <div class="platforms">
+        <p>Platforms we build on</p>
+        <ul>
+          <li><img src="/assets/platforms/shopline.svg" alt="SHOPLINE" width="150" height="25"></li>
+          <li><img src="/assets/platforms/medusa.svg" alt="Medusa" width="144" height="35"></li>
+        </ul>
+      </div>
 
       <section id="work" class="section">
-        <p class="label">Selected work</p>
-        <h2>Four ways to <em>sell online.</em></h2>
+        <p class="label">Portfolio</p>
+        <h2>Selected <em>work.</em></h2>
         <div class="projects">
           <article>
             <a href="/work/moen">
-              <img src="/assets/work/moen.webp" alt="Moen’s kitchen and bathroom store" width="1400" height="700" loading="lazy">
+              <picture style="--mobile-ratio:720/668">
+                <source media="(max-width: 600px)" srcset="/assets/work/m/moen.webp">
+                <img src="/assets/work/moen.webp" alt="Moen’s kitchen and bathroom store" width="1400" height="700" loading="lazy">
+              </picture>
               <h3>Moen <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>A Shopify catalog organized for two very different shoppers. One is planning a new kitchen. The other needs a specific replacement part.</p>
+            <p>We organized a deep catalog so shoppers could plan a kitchen or find one replacement part.</p>
           </article>
           <article>
             <a href="/work/por-el-deporte">
-              <img src="/assets/work/poreldeporte.webp" alt="Por El Deporte soccer apparel store" width="1400" height="700" loading="lazy">
+              <picture>
+                <source media="(max-width: 600px)" srcset="/assets/work/m/poreldeporte.webp">
+                <img src="/assets/work/poreldeporte.webp" alt="Por El Deporte soccer apparel store" width="1400" height="700" loading="lazy">
+              </picture>
               <h3>Por El Deporte <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>A headless Shopify store for a Miami soccer community. Fans can buy the jersey, then find their next game in the <a class="line-link" href="/work/por-el-deporte-app">companion app</a>.</p>
+            <p>A Miami soccer community sells jerseys through its headless store and organizes games in a <a class="line-link" href="/work/por-el-deporte-app">companion app</a>.</p>
           </article>
           <article>
             <a href="/work/bmg-kids">
-              <img src="/assets/work/bmgkids.webp" alt="Boy Meets Girl boutique on Shopify" width="1400" height="700" loading="lazy">
+              <picture style="--mobile-ratio:720/865">
+                <source media="(max-width: 600px)" srcset="/assets/work/m/bmgkids.webp">
+                <img src="/assets/work/bmgkids.webp" alt="Boy Meets Girl boutique on Shopify" width="1400" height="700" loading="lazy">
+              </picture>
               <h3>BMG Kids <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>A boutique storefront that lets parents shop by designer, age and stage, from crib shoes to a first pair of sneakers.</p>
+            <p>A boutique where parents shop by designer and find shoes by stage, from crib to first steps.</p>
           </article>
           <article>
             <a href="/work/mundo-arjona">
-              <img src="/assets/work/mundo-arjona/cover.webp" alt="The opening scene of the Mundo Arjona website" width="1440" height="870" loading="lazy">
+              <picture>
+                <source media="(max-width: 600px)" srcset="/assets/work/mundo-arjona/cover-small.webp">
+                <img src="/assets/work/mundo-arjona/cover.webp" alt="The opening scene of the Mundo Arjona website" width="1440" height="870" loading="lazy">
+              </picture>
               <h3>Mundo Arjona <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>A bilingual website and fan club where listeners explore an album, choose concert packages and preview their seats on interactive maps.</p>
+            <p>A bilingual fan club with concert packages and interactive seating maps.</p>
           </article>
         </div>
       </section>
@@ -134,17 +158,21 @@
 
     <section id="pricing" class="wrap section split">
       <div>
-        <p class="label">Services &amp; pricing</p>
-        <h2>Start with<br> <em>one thing.</em></h2>
-        <p class="intro">A checkout fix, a platform migration or a team to work alongside yours. We agree on scope, timing and price before work begins.</p>
-        <p class="fine">Starting prices in USD. Monthly plans include an agreed amount of team time.</p>
-        <a class="line-link" href="#contact">Discuss your project ↗</a>
+        <p class="label">How to start</p>
+        <h2>Let’s talk<br> <em>it through.</em></h2>
+        <p class="intro">Tell us where you’re stuck. In 20 minutes, we’ll help you decide what to fix first and what can wait.</p>
+        <p class="fine">You can keep your current platform. If you want our help, we’ll agree on the work and price before we start.</p>
+        <a class="line-link" href="#contact">Request a free call ↗</a>
       </div>
       <div class="rates">
-        <details open>
+        <dl class="start">
+          <dt>First consultation <small>20 minutes, no commitment</small></dt><dd>Free</dd>
+          <dt>One-time store fix <small>For issues like a missing shipping rate</small></dt><dd>$500+</dd>
+        </dl>
+        <p class="fine">Explore starting prices in USD</p>
+        <details>
           <summary>Storefronts &amp; design</summary>
           <dl>
-            <dt>Technical fixes</dt><dd>$500+</dd>
             <dt>Store audit and consulting</dt><dd>$500+</dd>
             <dt>Performance optimization</dt><dd>$1,000+</dd>
             <dt>Conversion optimization</dt><dd>$1,500+</dd>
@@ -181,8 +209,8 @@
       <div>
         <p class="label">Free 20-minute consultation</p>
         <h2>What would<br> you <em>change?</em></h2>
-        <p class="intro">Bring one problem. We’ll talk through your options and suggest a first step. We’ll reply within two business days to find a time.</p>
-        <p class="fine">Our team has led technical solutions at SHOPLINE North America. Viola Creative is an independent studio.</p>
+        <p class="intro">A few words about your store are enough. We’ll reply within two business days to find a time.</p>
+        <p class="fine">Our team has led technical solutions at SHOPLINE North America. Today we’re an independent studio supporting Shopify, SHOPLINE, Medusa, WooCommerce and custom stores.</p>
         <a class="line-link" href="mailto:hello@violacreative.com">hello@violacreative.com</a>
       </div>
       <div>
@@ -192,7 +220,7 @@
             <label>Work email<input type="email" name="email" autocomplete="email" maxlength="320" required></label>
           </div>
           <label>Store URL (optional)<input type="text" name="store" autocomplete="url" inputmode="url" placeholder="yourstore.com" maxlength="300"></label>
-          <label>What could we help with?<textarea name="brief" rows="4" maxlength="5000" placeholder="Tell us what you’d like to fix, build or automate." required></textarea></label>
+          <label>What would you like help with?<textarea name="brief" rows="4" maxlength="5000" placeholder="Tell us what you’d like to fix, build or automate." required></textarea></label>
           <label hidden>Leave blank<input name="company_url" autocomplete="off" tabindex="-1"></label>
           <input type="hidden" name="request" value="commerce">
           <label class="choice"><input type="checkbox" name="series" value="commerce-v1">Yes, send me Viola Creative’s five emails about e-commerce, AI and studio services over 30 days. I can unsubscribe anytime.</label>

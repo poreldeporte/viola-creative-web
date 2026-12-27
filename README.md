@@ -26,7 +26,7 @@ browsers.
 ```
 index.html      homepage, including the generated portfolio cards
 ecommerce.html  merchant services, pricing and consultations (/ecommerce)
-assets/commerce.css, assets/commerce.js  styles and consultation form
+assets/commerce.css, assets/commerce.js  page styles, storefront gallery and consultation form
 api/lead.js     studio inbox notifications for both forms
 main.js         all behaviour (~500 lines of vanilla DOM code), loaded with defer
 work/           generated project pages
@@ -99,6 +99,7 @@ The website does not enroll contacts, send a campaign or schedule messages.
 | `logo-dark.webp`, `logo-light.webp` | Viola Creative wordmark, supplied with the design as PNG |
 | `og.png` | Generated for this build: the VC mark and hero line on the brand's near-black `#15130E` ground. Rendered at 2400x1260 (2x of the 1.91:1 spec) and composed with no small type, so it stays legible when an unfurl shrinks it to ~340px wide. Regenerate by editing the template and re-capturing at `deviceScaleFactor: 2`. |
 | `anime.min.js` | [anime.js 3.2.1](https://github.com/juliangarnier/anime), MIT. Vendored deliberately — the design file hotlinked jsDelivr, and a third-party CDN is an availability and privacy dependency a marketing site does not need. Pinned; re-vendor by hand to change the version. |
+| `assets/platforms/` | Original wordmarks from [SHOPLINE](https://www.shoplineapp.com/en) and [Medusa](https://medusajs.com/medusa-logo-black.svg) |
 | `assets/work/` | Product screenshots and captures of published sites, encoded as WebP |
 | `assets/case-studies/` | The original Viola Creative case-study PDFs |
 | `assets/svc/*` | Drawn for this build. One system: near-black ground, the design's 135deg hairline texture, cream geometry, one red accent each |
