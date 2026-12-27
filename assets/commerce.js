@@ -12,7 +12,9 @@ form.addEventListener('submit', async event => {
     return;
   }
 
+  const label = button.textContent;
   button.disabled = true;
+  button.textContent = 'Sending request…';
   error.textContent = '';
   try {
     const response = await fetch(form.action, {
@@ -35,6 +37,7 @@ form.addEventListener('submit', async event => {
   } catch {
     error.textContent = 'We couldn’t confirm your request. Please check with hello@violacreative.com.';
   } finally {
+    button.textContent = label;
     button.disabled = false;
   }
 });

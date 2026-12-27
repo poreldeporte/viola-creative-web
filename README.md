@@ -86,11 +86,9 @@ Open `/ecommerce.html` on the static server to review the page. The server does
 not run the contact API. Only production accepts consultation requests. A preview
 returns an explicit error before reaching the provider.
 
-The form posts to `/api/lead`. The studio gets a consultation request in its
-shared inbox. Checking the optional series box adds the request source, version
-and timestamp to that notification. Never use a consultation alone as permission
-to subscribe someone. Update the version on both sides when changing the offer.
-The website does not enroll contacts, send a campaign or schedule messages.
+The form posts to `/api/lead` and sends one consultation request to the shared
+studio inbox. It collects no marketing consent. The handler ignores any signup
+fields sent by older copies of the page.
 
 ## Where the assets came from
 

@@ -33,9 +33,9 @@
     <div class="wrap">
       <section class="hero">
         <div>
-          <p class="label">E-commerce design &amp; engineering</p>
+          <p class="label">Independent commerce &amp; AI studio</p>
           <h1>We design<br> stores people<br> <em>come back to.</em></h1>
-          <p class="intro">We build custom stores, fix checkout and use AI to flag late orders. Staying on SHOPLINE or moving to <a href="https://www.shopify.com/" target="_blank" rel="noreferrer">Shopify</a>? We handle both.</p>
+          <p class="intro">Our team led technical solutions at SHOPLINE North America. We’ll help you improve your store, move to <a href="https://www.shopify.com/" target="_blank" rel="noreferrer">Shopify</a> or build from scratch.</p>
           <div class="actions">
             <a class="button accent" href="#contact">Free 20-minute call <span aria-hidden="true">↗</span></a>
             <a class="line-link" href="#work">See our work ↓</a>
@@ -88,7 +88,7 @@
           </article>
           <article>
             <a href="/work/por-el-deporte">
-              <picture>
+              <picture style="--mobile-ratio:720/1140">
                 <source media="(max-width: 600px)" srcset="/assets/work/m/poreldeporte.webp">
                 <img src="/assets/work/poreldeporte.webp" alt="Por El Deporte soccer apparel store" width="1400" height="700" loading="lazy">
               </picture>
@@ -108,7 +108,7 @@
           </article>
           <article>
             <a href="/work/mundo-arjona">
-              <picture>
+              <picture style="--mobile-ratio:768/464">
                 <source media="(max-width: 600px)" srcset="/assets/work/mundo-arjona/cover-small.webp">
                 <img src="/assets/work/mundo-arjona/cover.webp" alt="The opening scene of the Mundo Arjona website" width="1440" height="870" loading="lazy">
               </picture>
@@ -117,6 +117,7 @@
             <p>We built Ricardo Arjona’s bilingual fan club and interactive concert maps. Fans can see their row before they buy a package.</p>
           </article>
         </div>
+        <a class="button" href="#contact">Let’s talk about your store <span aria-hidden="true">↗</span></a>
       </section>
     </div>
 
@@ -171,7 +172,7 @@
         <h2>The first call<br> <em>is on us.</em></h2>
         <p class="intro">Give us 20 minutes and one problem. We’ll tell you what we’d fix first, what can wait and why.</p>
         <p class="fine">If a small fix will do it, we’ll say so. You’ll know the scope and price before we start.</p>
-        <a class="line-link" href="#contact">Get my free call ↗</a>
+        <a class="line-link" href="#contact">Request a free call ↗</a>
       </div>
       <div class="rates">
         <dl class="start">
@@ -218,24 +219,22 @@
       <div>
         <p class="label">Free 20-minute consultation</p>
         <h2>Let’s talk <em>shop.</em></h2>
-        <p class="intro">Tell us what you want to build or what’s slowing you down. We’ll reply within two business days to set up your call.</p>
-        <p class="fine">Our team led technical solutions at SHOPLINE North America. Today we’re an independent studio building for <a href="https://www.shopify.com/" target="_blank" rel="noreferrer">Shopify</a>, SHOPLINE, Medusa, WooCommerce and custom stores.</p>
+        <p class="intro">Tell us what you want to build or fix. We’ll reply within two business days to set up your call.</p>
         <a class="line-link" href="mailto:hello@violacreative.com">hello@violacreative.com</a>
       </div>
       <div>
         <form action="/api/lead" method="post">
           <div class="pair">
             <label>Name<input name="name" autocomplete="name" maxlength="200" required></label>
-            <label>Work email<input type="email" name="email" autocomplete="email" maxlength="320" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" maxlength="320" required></label>
           </div>
-          <label>Store URL (optional)<input type="text" name="store" autocomplete="url" inputmode="url" placeholder="yourstore.com" maxlength="300"></label>
-          <label>What should we tackle first?<textarea name="brief" rows="4" maxlength="5000" placeholder="We spend an hour a day checking tracking numbers." required></textarea></label>
+          <label>Store URL (optional)<input type="text" name="store" autocomplete="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="yourstore.com" maxlength="300"></label>
+          <label>What should we tackle first?<textarea name="brief" rows="3" maxlength="5000" placeholder="We spend an hour a day checking tracking numbers." required></textarea></label>
           <label hidden>Leave blank<input name="company_url" autocomplete="off" tabindex="-1"></label>
           <input type="hidden" name="request" value="commerce">
-          <label class="choice"><input type="checkbox" name="series" value="commerce-v1">Yes, send me Viola Creative’s five emails about e-commerce, AI and studio services over 30 days. I can unsubscribe anytime.</label>
-          <p class="fine">The email series is optional. Read our <a class="line-link" href="/privacy">privacy notice</a>.</p>
           <button class="button accent" type="submit">Request my free call ↗</button>
           <p role="alert"></p>
+          <p class="fine">We’ll use your details to discuss your project. <a class="line-link" href="/privacy">Privacy notice</a></p>
         </form>
         <p id="received" tabindex="-1" hidden>We’ve got your request. We’ll email you within two business days to set up your call.</p>
       </div>
