@@ -15,14 +15,15 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="preload" as="font" href="/assets/fonts/space-grotesk-700.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="/assets/fonts/instrument-serif-400-italic.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/commerce.css?v=4">
-  <script defer src="/assets/commerce.js?v=3"></script>
+  <link rel="stylesheet" href="/assets/commerce.css?v=5">
+  <script defer src="/assets/commerce.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
     <a href="/"><img class="logo" src="/assets/logo-dark.webp" width="842" height="207" alt="Viola Creative home"></a>
     <nav aria-label="E-commerce">
+      <a href="#services">Services</a>
       <a href="#work">Our work</a>
       <a href="#automation">AI in action</a>
       <a class="button" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
@@ -37,7 +38,7 @@
           <p class="intro">Our team led technical solutions at SHOPLINE North America. We’ll help you improve your store, move to <a href="https://www.shopify.com/" target="_blank" rel="noreferrer">Shopify</a> or build from scratch.</p>
           <div class="actions">
             <a class="button accent" href="#contact">Free 20-minute call <span aria-hidden="true">↗</span></a>
-            <a class="line-link" href="#work">See our work ↓</a>
+            <a class="line-link" href="#services">Our services ↓</a>
           </div>
         </div>
         <div class="showcase" role="group" aria-roledescription="carousel" aria-label="Mobile storefronts">
@@ -70,6 +71,58 @@
           <li><a href="https://woocommerce.com/" target="_blank" rel="noreferrer"><img src="/assets/platforms/woo.svg" alt="WooCommerce" width="109" height="28"></a></li>
         </ul>
       </div>
+
+      <section id="services" class="section">
+        <p class="label">Our services</p>
+        <div class="service-heading">
+          <h2>You sell. <em>We handle the tech.</em></h2>
+          <p>Not sure where to start? <a class="line-link" href="#contact">Let’s talk ↗</a></p>
+        </div>
+        <ul class="services">
+          <li>
+            <a href="#contact" data-brief="I need help fixing an issue with my store.">
+              <img src="/assets/svc/repair.svg" width="160" height="120" alt="">
+              <h3>Fix store issues <span aria-hidden="true">↗</span></h3>
+              <p>We fix checkout errors and shipping glitches on SHOPLINE and Shopify.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" data-brief="I’m thinking about moving my store to a new platform.">
+              <img src="/assets/svc/move.svg" width="160" height="120" alt="">
+              <h3>Switch platforms <span aria-hidden="true">↗</span></h3>
+              <p>Move your products, customers and order history to Shopify or Medusa.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" data-brief="I’d like to build or redesign my storefront.">
+              <img src="/assets/svc/store.svg" width="160" height="120" alt="">
+              <h3>Design your store <span aria-hidden="true">↗</span></h3>
+              <p>Launch a new brand or give your store a mobile-first redesign.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" data-brief="I’d like to understand why shoppers leave without buying.">
+              <img src="/assets/svc/cart.svg" width="160" height="120" alt="">
+              <h3>Turn visits into sales <span aria-hidden="true">↗</span></h3>
+              <p>We find out why shoppers abandon carts and fix what gets in their way.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" data-brief="I’d like to see which tasks our team could automate with AI.">
+              <img src="/assets/svc/ai.svg" width="160" height="120" alt="">
+              <h3>Automate with AI <span aria-hidden="true">↗</span></h3>
+              <p>Draft replies, flag late orders and turn spreadsheets into product pages.</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" data-brief="I need help connecting the tools that run my store.">
+              <img src="/assets/svc/apps.svg" width="160" height="120" alt="">
+              <h3>Connect your tools <span aria-hidden="true">↗</span></h3>
+              <p>Our custom apps keep your store, warehouse and shipping team in sync.</p>
+            </a>
+          </li>
+        </ul>
+      </section>
 
       <section id="work" class="section">
         <p class="label">Our work</p>
@@ -172,7 +225,7 @@
         <p class="intro">Tell us where you’re stuck. We’ll help you decide what to fix first and what can wait.</p>
         <a class="line-link" href="mailto:hello@violacreative.com">hello@violacreative.com</a>
       </div>
-      <div class="request">
+      <div>
         <form action="/api/lead" method="post">
           <div class="pair">
             <label>Name<input name="name" autocomplete="name" maxlength="200" required></label>
@@ -188,15 +241,6 @@
         </form>
         <p id="received" tabindex="-1" hidden>We’ve got your request. We’ll email you within two business days to set up your call.</p>
       </div>
-      <details id="pricing">
-        <summary>See example prices</summary>
-        <p class="fine">Starting prices in USD. We’ll agree on the work and cost before you commit.</p>
-        <dl>
-          <dt>Fix a checkout issue</dt><dd>$500+</dd>
-          <dt>Automate a daily order report</dt><dd>$1,500+</dd>
-          <dt>Move a store to Shopify</dt><dd>$4,000+</dd>
-        </dl>
-      </details>
     </section>
   </main>
   <footer class="dark">

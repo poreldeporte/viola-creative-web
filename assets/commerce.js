@@ -129,6 +129,17 @@ if ('IntersectionObserver' in window) {
       onView.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('.platforms li, article, .section h2, .examples, form')
+  document.querySelectorAll('.platforms li, .services li, article, .section h2, .examples, form')
     .forEach(el => onView.observe(el));
 }
+
+const brief = document.querySelector('textarea[name=brief]');
+let suggestion = '';
+document.querySelectorAll('a[href="#contact"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (brief.value && brief.value !== suggestion) return;
+    suggestion = link.dataset.brief || '';
+    brief.value = suggestion;
+  });
+});
