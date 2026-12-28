@@ -1,4 +1,4 @@
-"""Render the static portfolio cards, project pages, and sitemap."""
+"""Render the site footer, portfolio cards, project pages and sitemap."""
 import html
 import json
 import pathlib
@@ -6,6 +6,7 @@ from string import Template
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = 'https://www.violacreative.com'
+FOOTER = (ROOT / 'tools/footer.html').read_text().rstrip()
 FACES = (ROOT / 'tools/fontface.css').read_text().rstrip().replace('url(assets/', 'url(../assets/')
 DATA = json.loads((ROOT / 'tools/narratives.json').read_text())
 
@@ -33,7 +34,7 @@ CSS = """
   .vc-skip:focus{left:16px!important}
 
   nav.site{position:sticky;top:0;z-index:400;display:flex;align-items:center;
-    justify-content:space-between;gap:16px;padding:18px 5vw;
+    justify-content:space-between;gap:16px;padding-block:18px;
     background:rgba(241,236,226,.86);backdrop-filter:blur(10px);
     -webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(21,19,14,.1)}
   nav.site .cta{text-decoration:none;background:#15130E;color:#F1ECE2;padding:11px 20px;
@@ -44,10 +45,10 @@ CSS = """
   .vc-cover{position:absolute;inset:0;background:#E4DCCB;z-index:2;display:block}
 
   .topbar{display:flex;justify-content:space-between;align-items:baseline;gap:20px;
-    flex-wrap:wrap;padding:34px 5vw 16px;font-size:11.5px;letter-spacing:.14em;color:#6E675B}
+    flex-wrap:wrap;padding-block:34px 16px;font-size:11.5px;letter-spacing:.14em;color:#6E675B}
   .topbar a{color:#6E675B;text-decoration:none}
   .topbar a:hover{color:#BE2D18}
-  .rule{height:1px;margin:0 5vw;display:block;overflow:hidden}
+  .rule{height:1px;display:block;overflow:hidden}
   .rule i{display:block;height:100%;width:100%;background:rgba(21,19,14,.18)}
 
   .hero{width:100%;height:clamp(300px,64vh,660px);margin-top:26px}
@@ -55,7 +56,7 @@ CSS = """
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block}
 
   .band{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.62fr) minmax(0,1.55fr);
-    gap:clamp(28px,4vw,72px);padding:clamp(52px,8vh,110px) 5vw;align-items:start}
+    gap:clamp(28px,4vw,72px);padding-block:clamp(52px,8vh,110px);align-items:start}
   /* the narrative is long; hold the name and the rail alongside it rather than
      leaving a column of dead space */
   .band > .who,.band > .meta{position:sticky;top:104px}
@@ -78,7 +79,7 @@ CSS = """
   .story p:last-child{margin-bottom:0}
 
   .quote{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,80px);
-    align-items:center;padding:clamp(46px,7vh,96px) 5vw}
+    align-items:center;padding-block:clamp(46px,7vh,96px)}
   .quote blockquote{margin:0;font-size:clamp(26px,3.4vw,52px);line-height:1.12;
     letter-spacing:-.028em;text-wrap:balance}
   .quote.solo{grid-template-columns:1fr;justify-items:center;text-align:center}
@@ -96,7 +97,7 @@ CSS = """
   .quote .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);
     width:58px;height:5px;border-radius:3px;background:rgba(241,236,226,.32);z-index:3}
 
-  .next{padding:clamp(46px,7vh,96px) 5vw clamp(60px,9vh,120px)}
+  .next{padding-block:clamp(46px,7vh,96px) clamp(60px,9vh,120px)}
   .next h2{font-size:11.5px;letter-spacing:.16em;color:#BE2D18;font-weight:400;margin:0 0 26px}
   .next ul{list-style:none;margin:0;padding:0;display:grid;
     grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,46px)}
@@ -110,7 +111,8 @@ CSS = """
   .next p{margin:0;font-size:11.5px;letter-spacing:.12em;color:#6E675B}
   .next a:hover h3{color:#BE2D18}
 
-  .cta{background:#15130E;color:#F1ECE2;padding:clamp(52px,8vh,110px) 5vw}
+  section.cta{background:#15130E;color:#F1ECE2;padding-block:clamp(52px,8vh,110px);
+    border-bottom:1px solid rgba(241,236,226,.14)}
   .cta h2{font-size:clamp(30px,4.4vw,64px);font-weight:700;letter-spacing:-.035em;
     line-height:1.02;margin:0 0 30px;max-width:18ch}
   .cta .acts{display:flex;gap:12px;flex-wrap:wrap}
@@ -120,12 +122,6 @@ CSS = """
   .ghost{display:inline-flex;align-items:center;gap:10px;text-decoration:none;
     color:#F1ECE2;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15.5px;
     border:1.5px solid rgba(241,236,226,.32)}
-
-  footer{background:#15130E;color:rgba(241,236,226,.56);padding:26px 5vw 34px;
-    font-size:11px;letter-spacing:.08em;display:flex;justify-content:space-between;
-    flex-wrap:wrap;gap:14px;border-top:1px solid rgba(241,236,226,.14)}
-  footer a{color:rgba(241,236,226,.76);text-decoration:underline;
-    text-underline-offset:3px;text-decoration-color:rgba(241,236,226,.4)}
 
   @media (max-width:1000px){
     .band{grid-template-columns:1fr;gap:34px}
@@ -144,7 +140,7 @@ CSS = """
 
 CASE_CSS = """
   .case-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
-    gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(30px,5vh,66px) 5vw 36px}
+    gap:clamp(24px,5vw,80px);align-items:center;padding-block:clamp(30px,5vh,66px) 36px}
   .case-intro h1{font-size:clamp(46px,6.15vw,96px);line-height:.98;letter-spacing:-.05em;
     text-wrap:balance}
   .case-intro .kicker{margin:0 0 14px}
@@ -154,16 +150,16 @@ CASE_CSS = """
     border:1px solid #BE2D18;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
   .case-pdf:hover{color:#fff;background:#BE2D18}
 
-  .case-hero{margin:0 5vw}
+  .case-hero{margin:0}
   .case-hero .media{padding:clamp(12px,3vw,44px);background:#E1D8C9;border-radius:20px}
-  .case-hero picture{display:block;overflow:hidden;max-width:1160px;margin:auto;
+  .case-hero picture{display:block;overflow:hidden;
     border-radius:10px;box-shadow:0 8px 28px rgba(21,19,14,.14)}
   .case-hero img,.case-image img{display:block;width:100%;height:auto}
   .case-note,.case-image figcaption{color:#5d574c;font-size:13px;line-height:1.45}
   .case-note{margin:12px 0 0}
 
-  .case-body{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,4.5fr);
-    gap:clamp(26px,5vw,86px);align-items:start;padding:clamp(44px,8vw,112px) 5vw}
+  .case-body{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,4.5fr);
+    gap:clamp(26px,5vw,86px);align-items:start;padding-block:clamp(44px,8vw,112px)}
   .case-body .meta{position:sticky;top:102px}
   .case-section + .case-section{border-top:1px solid rgba(21,19,14,.18);
     margin-top:clamp(38px,6vw,78px);padding-top:clamp(36px,5vw,64px)}
@@ -182,7 +178,7 @@ CASE_CSS = """
   @media (max-width:760px){
     .case-intro,.case-body{grid-template-columns:1fr}
     .case-body .meta{position:static}
-    .case-body .meta dl{display:grid;grid-template-columns:auto minmax(0,1fr);
+    .case-body .meta dl{display:grid;grid-template-columns:fit-content(36%) minmax(0,1fr);
       align-items:baseline;gap:12px 18px}
     .case-body .meta dt,.case-body .meta dd{margin:0}
     .case-images{flex-direction:column}
@@ -361,6 +357,7 @@ def page(p, nxt):
 <meta name="theme-color" content="#F1ECE2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-400.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/space-grotesk-700.woff2">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
 {FACES}
 {CSS}{CASE_CSS if study else ''}</style>
@@ -369,14 +366,14 @@ def page(p, nxt):
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
 </head>
-<body>
+<body id="top">
   <a href="#main" class="vc-skip">Skip to content</a>
-  <nav class="site">
+  <nav class="site container">
     <a href="/" aria-label="Viola Creative, home" style="text-decoration:none;display:flex;align-items:center"><img src="../assets/logo-dark.webp" alt="Viola Creative" width="842" height="207" style="height:26px;width:auto;display:block"></a>
     <a class="cta" href="/#contact">Start a project</a>
   </nav>
 
-  <main id="main">
+  <main id="main" class="container">
     <nav class="topbar mono" aria-label="Breadcrumb">
       <span><a href="/">HOME</a> / <a href="/#work">WORK</a> / <span aria-current="page" style="color:#15130E">{esc(name).upper()}</span></span>
     </nav>
@@ -394,17 +391,14 @@ def page(p, nxt):
     </section>
   </main>
 
-  <section class="cta">
+  <section class="cta container">
     <h2>Tell us what you&rsquo;re <span class="ital" style="color:#FF3D23">building.</span></h2>
     <div class="acts">
       <a class="primary" href="/#contact">Start {esc(p['start'])} &rarr;</a>
 {visit}
     </div>
   </section>
-  <footer>
-    <span>&copy; 2026 VIOLA CREATIVE &nbsp;&middot;&nbsp; <a href="/privacy">PRIVACY</a></span>
-    <span><a href="/#work">ALL WORK</a></span>
-  </footer>
+{FOOTER}
 </body>
 </html>
 '''
@@ -430,8 +424,17 @@ def build_home():
     home.write_text(before + start + '\n' + '\n'.join(cards) + '\n' + end + after)
 
 
+def update_footer(path):
+    source = path.read_text()
+    start = source.index('  <footer')
+    end = source.index('</footer>', start) + len('</footer>')
+    path.write_text(source[:start] + FOOTER + source[end:])
+
+
 def build():
     build_home()
+    for name in ('index.html', 'ecommerce.html', 'privacy.html', '404.html'):
+        update_footer(ROOT / name)
     directory = ROOT / 'work'
     directory.mkdir(exist_ok=True)
     for i, project in enumerate(DATA):

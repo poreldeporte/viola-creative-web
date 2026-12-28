@@ -19,6 +19,7 @@
 <meta name="theme-color" content="#F1ECE2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/space-grotesk-400.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/space-grotesk-700.woff2">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
   @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
   @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -36,13 +37,18 @@
   a{color:#BE2D18}
   a:hover{color:#15130E}
   :focus-visible{outline:2.5px solid #FF3D23;outline-offset:3px;border-radius:4px}
-  header{padding:18px 5vw;border-bottom:1px solid rgba(21,19,14,.1);position:sticky;top:0;
+  header{padding-block:18px;border-bottom:1px solid rgba(21,19,14,.1);position:sticky;top:0;
          background:rgba(241,236,226,.86);backdrop-filter:blur(10px);z-index:10}
-  main{padding:9vh 5vw 12vh;max-width:78ch;margin:0 auto}
+  main{padding-block:9vh 12vh}
+  @media (min-width:981px){
+    main{display:grid;grid-template-columns:1fr 1.2fr;gap:min(7vw,112px);align-items:start}
+    main > :first-child{position:sticky;top:112px}
+    h2:first-child{margin-top:0}
+  }
   .kicker{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.16em;
           color:#BE2D18;margin-bottom:18px}
   h1{font-size:clamp(36px,5.4vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.98;
-     margin:0 0 20px}
+     margin:0 0 20px;text-wrap:balance}
   .ital{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;color:#FF3D23}
   .lede{font-size:17.5px;line-height:1.55;color:#5d574c;margin:0 0 14px;text-wrap:pretty}
   .updated{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;color:#6E675B;
@@ -52,51 +58,73 @@
   p{font-size:15.5px;line-height:1.68;color:#5d574c;text-wrap:pretty}
   p{margin:0 0 14px}
   strong{color:#15130E}
-  footer{background:#15130E;color:rgba(241,236,226,.62);padding:26px 5vw;
-         font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;
-         display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
-  footer a{color:rgba(241,236,226,.78);text-decoration:none}
-  footer a:hover{color:#FF3D23}
 </style>
 </head>
-<body>
-  <header>
+<body id="top">
+  <header class="container">
     <a href="/" aria-label="Viola Creative, home" style="text-decoration:none;display:inline-flex"><img src="assets/logo-dark.webp" alt="Viola Creative" width="842" height="207" style="height:26px;width:auto;display:block"></a>
   </header>
-  <main>
-    <div class="kicker">PRIVACY</div>
-    <h1>What we collect, and <span class="ital">why.</span></h1>
-    <p class="lede">Viola Creative is an independent design and engineering studio. This notice explains what happens when you contact us.</p>
-    <p class="updated">UPDATED DECEMBER 27, 2026</p>
+  <main class="container">
+    <div>
+      <div class="kicker">PRIVACY</div>
+      <h1>What we collect, and <span class="ital">why.</span></h1>
+      <p class="lede">Viola Creative is an independent design and engineering studio. This notice explains what happens when you contact us.</p>
+      <p class="updated">UPDATED DECEMBER 27, 2026</p>
+    </div>
+    <div>
+      <h2>Project inquiries and consultations</h2>
+      <p>We ask for your name and email so we can reply. Our project form also accepts your company, timeline and a description of the work. Our <a href="/ecommerce#contact">e-commerce form</a> asks what you need help with and lets you include your store URL.</p>
+      <p>We use those details to discuss your project and arrange a call. Contacting us does not subscribe you to marketing emails. Please leave passwords, order records and customer details out of your message.</p>
 
-    <h2>Project inquiries and consultations</h2>
-    <p>We ask for your name and email so we can reply. Our project form also accepts your company, timeline and a description of the work. Our <a href="/ecommerce#contact">e-commerce form</a> asks what you need help with and lets you include your store URL.</p>
-    <p>We use those details to discuss your project and arrange a call. Contacting us does not subscribe you to marketing emails. Please leave passwords, order records and customer details out of your message.</p>
+      <h2>Where it goes</h2>
+      <p>Vercel hosts the site and processes form submissions. Its server logs can include your IP address, the requested URL and your browser type. Cloudflare manages our domain’s DNS.</p>
+      <p>Resend delivers inquiries to our studio inbox. Google Workspace handles our studio email. The general project form also sends a copy to the person who answers inquiries. E-commerce consultations go to the studio inbox only.</p>
+      <p>We do not sell your information or use it to build advertising profiles.</p>
 
-    <h2>Where it goes</h2>
-    <p>Vercel hosts the site and processes form submissions. Its server logs can include your IP address, the requested URL and your browser type. Cloudflare manages our domain’s DNS.</p>
-    <p>Resend delivers inquiries to our studio inbox. Google Workspace handles our studio email. The general project form also sends a copy to the person who answers inquiries. E-commerce consultations go to the studio inbox only.</p>
-    <p>We do not sell your information or use it to build advertising profiles.</p>
+      <h2>Cookies and analytics</h2>
+      <p><strong>This site sets no cookies and runs no analytics.</strong> There is no tracking pixel, no advertising tag, and no third-party script that profiles you. Nothing is stored in your browser.</p>
 
-    <h2>Cookies and analytics</h2>
-    <p><strong>This site sets no cookies and runs no analytics.</strong> There is no tracking pixel, no advertising tag, and no third-party script that profiles you. Nothing is stored in your browser.</p>
+      <h2>Fonts</h2>
+      <p>The typefaces on this site (Space Grotesk, Space Mono and Instrument Serif) are
+      served from this domain, not from Google Fonts. Loading a page therefore makes no
+      request to any third-party font host, and your IP address is not disclosed to one.</p>
 
-    <h2>Fonts</h2>
-    <p>The typefaces on this site (Space Grotesk, Space Mono and Instrument Serif) are
-    served from this domain, not from Google Fonts. Loading a page therefore makes no
-    request to any third-party font host, and your IP address is not disclosed to one.</p>
+      <h2>Spam protection</h2>
+      <p>We use a hidden field, submission timing and temporary limits by IP address to reduce automated submissions.</p>
 
-    <h2>Spam protection</h2>
-    <p>We use a hidden field, submission timing and temporary limits by IP address to reduce automated submissions.</p>
-
-    <h2>Records and your choices</h2>
-    <p>We store inquiries as email and keep project correspondence with the relevant client records. Our hosting and email providers also keep operational logs under their own retention policies.</p>
-    <p>If you previously asked for marketing emails, you can withdraw that request by emailing <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>. We keep an opt-out record to honor your choice.</p>
-    <p>For questions about retention, to request a copy or correction, or to ask us to delete your information, write to <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>. Your rights depend on where you live.</p>
+      <h2>Records and your choices</h2>
+      <p>We store inquiries as email and keep project correspondence with the relevant client records. Our hosting and email providers also keep operational logs under their own retention policies.</p>
+      <p>If you previously asked for marketing emails, you can withdraw that request by emailing <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>. We keep an opt-out record to honor your choice.</p>
+      <p>For questions about retention, to request a copy or correction, or to ask us to delete your information, write to <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>. Your rights depend on where you live.</p>
+    </div>
   </main>
-  <footer>
-    <span>© 2026 VIOLA CREATIVE</span>
-    <span><a href="/">BACK TO THE SITE</a></span>
+  <footer class="site-footer container">
+    <div class="footer-main">
+      <div>
+        <a href="/"><img src="/assets/logo-light.webp" loading="lazy" decoding="async" alt="Viola Creative home" width="842" height="207"></a>
+        <p>A design and engineering studio. We build the software businesses run on, and the agent workflows behind it.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div>
+          <span>SECTIONS</span>
+          <a href="/#services">Services</a>
+          <a href="/ecommerce">E-commerce</a>
+          <a href="/#work">Work</a>
+          <a href="/#agents">Agents</a>
+          <a href="/#process">Process</a>
+        </div>
+        <div>
+          <span>GET IN TOUCH</span>
+          <a href="/#contact">Start a project</a>
+          <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026 VIOLA CREATIVE &nbsp;·&nbsp; <a href="/privacy">PRIVACY</a></span>
+      <span>DESIGN &amp; ENGINEERING STUDIO</span>
+    </div>
   </footer>
 </body>
 </html>
