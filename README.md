@@ -26,6 +26,8 @@ browsers.
 ```
 index.html      homepage, including the generated portfolio cards
 ecommerce.html  merchant services, portfolio and consultations (/ecommerce)
+assets/site.css  shared content width and footer styles
+tools/footer.html  footer markup for all public pages
 assets/commerce.css, assets/commerce.js  page styles, storefront gallery and consultation form
 api/lead.js     studio inbox notifications for both forms
 main.js         all behaviour (~500 lines of vanilla DOM code), loaded with defer
@@ -66,13 +68,18 @@ Do not rename or remove `data-*` attributes. `main.js` selects on nearly all of
 them (`data-reveal`, `data-svc-item`, `data-hub-chip`, `data-org-node`,
 `data-magnetic`, `data-tilt`, and more).
 
-## Update the portfolio
+## Update the footer or portfolio
 
 Edit `tools/narratives.json` for project order, copy, and image references.
 Place a study's PDF at `assets/case-studies/<slug>.pdf` when adding its
-`caseStudy` content. Run `python3 tools/build-work-pages.py` to regenerate the
-homepage cards, detail pages, and sitemap. Commit the generated files with their
-sources.
+`caseStudy` content. Edit the shared footer in `tools/footer.html`.
+Run `python3 tools/build-work-pages.py` to update the footer on every page,
+the homepage cards, project pages and sitemap. Commit the generated files
+with their sources.
+
+Use `.container` once per full-width section. It sets the side padding for a
+centered content area up to 1,440 pixels wide. Set vertical spacing with
+`padding-block` so page styles preserve the shared side margins.
 
 Vercel serves project URLs without `.html`. With Python's static server, open
 detail pages directly by filename, for example `/work/eduviola.html`.

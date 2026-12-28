@@ -30,12 +30,11 @@ h3 { font-size:clamp(1.55rem,2.3vw,2.35rem); letter-spacing:-.035em }
 em { font:italic 400 1.12em/.92 "Instrument Serif",serif; letter-spacing:-.025em; color:var(--red) }
 p { text-wrap:pretty }
 p a[target] { text-decoration:underline; text-underline-offset:3px }
-.wrap { width:min(90%,1440px); margin:auto }
-.logo { width:118px }
-header, nav, .actions, footer .wrap, article h3, .services h3 { display:flex; align-items:center; gap:clamp(16px,2.2vw,38px) }
+.logo { height:26px; width:auto }
+header, header nav, .actions, article h3, .services h3 { display:flex; align-items:center; gap:clamp(16px,2.2vw,38px) }
 header, article h3, .services h3 { justify-content:space-between }
-header { padding-block:20px; border-bottom:var(--rule) }
-nav, footer { font-size:.92rem }
+header { padding-block:18px; border-bottom:var(--rule) }
+header nav { font-size:.92rem }
 .button {
   display:inline-flex; align-items:center; justify-content:center; gap:14px;
   padding:12px 22px; background:var(--ink); color:var(--paper); border:0;
@@ -141,8 +140,6 @@ button:disabled { opacity:.6; cursor:progress }
 [role=alert] { color:var(--red) }
 [role=alert]:empty { display:none }
 #received { font-size:1.5rem; font-weight:700 }
-footer .wrap { padding-block:42px }
-footer a:first-child { margin-right:auto }
 
 @media (max-width:960px) {
   .hero { grid-template-columns:1.1fr .9fr }
@@ -156,7 +153,7 @@ footer a:first-child { margin-right:auto }
 }
 @media (max-width:760px) {
   header { padding-block:15px }
-  nav a:not(.button) { display:none }
+  header nav a:not(.button) { display:none }
   .hero, .split, .projects { grid-template-columns:1fr; gap:36px }
   .hero { padding:34px 0 48px; gap:26px }
   h1 { font-size:clamp(2.65rem,11.8vw,4.8rem) }
@@ -184,7 +181,6 @@ footer a:first-child { margin-right:auto }
   form .fine { margin:0 }
   .examples label { padding:9px 14px; font-size:.88rem }
   fieldset { gap:7px; flex-wrap:wrap }
-  footer .wrap { flex-wrap:wrap }
 }
 @media (max-width:600px) {
   #services { padding-bottom:32px }
@@ -198,7 +194,6 @@ footer a:first-child { margin-right:auto }
   article h3 { margin-top:16px }
 }
 @media (max-width:375px) {
-  .logo { width:100px }
   .examples label { padding:8px 10px }
 }
 @media (prefers-reduced-motion:no-preference) {

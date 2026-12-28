@@ -15,12 +15,13 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="preload" as="font" href="/assets/fonts/space-grotesk-700.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="/assets/fonts/instrument-serif-400-italic.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/commerce.css?v=5">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/commerce.css?v=6">
   <script defer src="/assets/commerce.js?v=4"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
+  <header class="container">
     <a href="/"><img class="logo" src="/assets/logo-dark.webp" width="842" height="207" alt="Viola Creative home"></a>
     <nav aria-label="E-commerce">
       <a href="#services">Services</a>
@@ -30,7 +31,7 @@
     </nav>
   </header>
   <main id="main">
-    <div class="wrap">
+    <div class="container">
       <section class="hero">
         <div>
           <p class="label">Independent commerce &amp; AI studio</p>
@@ -174,7 +175,7 @@
     </div>
 
     <section id="automation" class="dark">
-      <div class="wrap section split">
+      <div class="container section split">
         <div>
           <p class="label">AI in action</p>
           <h2>We put AI<br> <em>to work.</em></h2>
@@ -218,7 +219,7 @@
       </div>
     </section>
 
-    <section id="contact" class="wrap section split">
+    <section id="contact" class="container section split">
       <div>
         <p class="label">Free 20-minute call</p>
         <h2>Let’s talk <em>shop.</em></h2>
@@ -243,10 +244,32 @@
       </div>
     </section>
   </main>
-  <footer class="dark">
-    <div class="wrap">
-      <a href="/"><img class="logo" src="/assets/logo-light.webp" alt="Viola Creative home" width="842" height="207" loading="lazy"></a>
-      <a href="/privacy">Privacy</a><a href="#main">Back to top ↑</a>
+  <footer class="site-footer container">
+    <div class="footer-main">
+      <div>
+        <a href="/"><img src="/assets/logo-light.webp" loading="lazy" decoding="async" alt="Viola Creative home" width="842" height="207"></a>
+        <p>A design and engineering studio. We build the software businesses run on, and the agent workflows behind it.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div>
+          <span>SECTIONS</span>
+          <a href="/#services">Services</a>
+          <a href="/ecommerce">E-commerce</a>
+          <a href="/#work">Work</a>
+          <a href="/#agents">Agents</a>
+          <a href="/#process">Process</a>
+        </div>
+        <div>
+          <span>GET IN TOUCH</span>
+          <a href="/#contact">Start a project</a>
+          <a href="mailto:hello@violacreative.com">hello@violacreative.com</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026 VIOLA CREATIVE &nbsp;·&nbsp; <a href="/privacy">PRIVACY</a></span>
+      <span>DESIGN &amp; ENGINEERING STUDIO</span>
     </div>
   </footer>
 </body>
