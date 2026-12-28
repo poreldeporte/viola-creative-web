@@ -25,7 +25,7 @@ browsers.
 
 ```
 index.html      homepage, including the generated portfolio cards
-ecommerce.html  merchant services, pricing and consultations (/ecommerce)
+ecommerce.html  merchant services, portfolio and consultations (/ecommerce)
 assets/commerce.css, assets/commerce.js  page styles, storefront gallery and consultation form
 api/lead.js     studio inbox notifications for both forms
 main.js         all behaviour (~500 lines of vanilla DOM code), loaded with defer
@@ -34,7 +34,7 @@ work/           generated project pages
 robots.txt
 sitemap.xml
 assets/
-  svc/                      six abstract SVG panels for the services rows
+  svc/                      illustrations for the e-commerce services
   case-studies/             portfolio PDFs linked from cards and project pages
   work/                     portfolio covers and product screenshots
   work/m/                   alternate covers for narrow screens
@@ -86,11 +86,9 @@ Open `/ecommerce.html` on the static server to review the page. The server does
 not run the contact API. Only production accepts consultation requests. A preview
 returns an explicit error before reaching the provider.
 
-The form posts to `/api/lead`. The studio gets a consultation request in its
-shared inbox. Checking the optional series box adds the request source, version
-and timestamp to that notification. Never use a consultation alone as permission
-to subscribe someone. Update the version on both sides when changing the offer.
-The website does not enroll contacts, send a campaign or schedule messages.
+The form posts to `/api/lead` and sends one consultation request to the shared
+studio inbox. It collects no marketing consent. The handler ignores any signup
+fields sent by older copies of the page.
 
 ## Where the assets came from
 
@@ -102,7 +100,7 @@ The website does not enroll contacts, send a campaign or schedule messages.
 | `assets/platforms/` | Original wordmarks from [Shopify](https://www.shopify.com/brand-assets), [SHOPLINE](https://www.shoplineapp.com/en), [Medusa](https://medusajs.com/medusa-logo-black.svg) and [Woo](https://woocommerce.com/brand-and-logo-guidelines/) |
 | `assets/work/` | Product screenshots and captures of published sites, encoded as WebP |
 | `assets/case-studies/` | The original Viola Creative case-study PDFs |
-| `assets/svc/*` | Drawn for this build. One system: near-black ground, the design's 135deg hairline texture, cream geometry, one red accent each |
+| `assets/svc/*` | Original SVG illustrations for the six e-commerce services |
 | Fonts | Space Grotesk, Space Mono and Instrument Serif from Google Fonts, loaded via `<link>` with `preconnect` |
 
 The two wordmarks were converted from the design's PNGs to **lossless** WebP —

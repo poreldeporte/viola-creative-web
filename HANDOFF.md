@@ -22,14 +22,8 @@ That was deliberately **not** done: the brief said to keep the Google Fonts link
 as they are, and it is a real change to the `<head>`. It would also resolve the
 Google Fonts disclosure in the privacy page. Worth a decision.
 
-**Leads are arriving** — the enquiry email is CC'd to a direct address, verified
-`delivered` end to end through the live form.
-
-**One thing is still not finished:** Cloudflare Email Routing is not enabled, so
-`violacreative.com` has no MX records and the `hello@violacreative.com` leg of
-every notification is undeliverable. The CC covers the studio for now, but the
-address printed in the contact section, the footer and the form's own fallback
-copy still bounces for anyone who emails it directly. See item 5.
+**Contact forms.** Both forms notify the studio inbox. Only the general
+project form copies a direct address. See items 5 and 6 for delivery status.
 
 # What still needs real material
 
@@ -99,29 +93,26 @@ looks like. Both numbers are yours; they just cannot both be the headline.
 **4. No social links.** The footer has none, because none were supplied. There is
 space for them under GET IN TOUCH.
 
-**5. `hello@violacreative.com` does not receive mail.** The DNS zone has no MX
-records, so the address published in the contact section, the footer and the
-form's fallback copy is currently dead. Cloudflare Email Routing is the fix and
-is free — see the DNS notes. Until it is enabled, mail sent to that address
-bounces, and the lead notification from the contact form has nowhere to land.
+**5. Studio inbox.** As of December 27, 2026, the MX record for
+`violacreative.com` points to `smtp.google.com`. Delivery to
+`hello@violacreative.com` needs separate verification.
 
 ## Built, but needs your input to finish
 
-**6. Contact form.** Now posts to `api/lead.js`, a Vercel function that sends
-through Resend (provisioned on the free plan, 3,000 emails/month). Spam handling
-is a honeypot field, a sub-2-second dwell-time reject and a per-IP throttle — no
-third-party CAPTCHA. If the function is unreachable or Resend rejects, the
-browser falls back to the original `mailto:` handoff so a brief is never lost.
+**6. Contact forms.** Both post to `api/lead.js`, a Vercel function that sends
+through Resend. Spam controls include a honeypot field, a 2.5-second minimum
+dwell time and a per-IP throttle. The general form offers a `mailto:` fallback
+if delivery fails.
 
-Resend's domain is verified and the form is delivering. Notifications go to
-`hello@violacreative.com` with a CC to a direct address — the CC is what is
-actually landing today, since the `hello@` leg needs Email Routing (item 5).
-Remove the CC from `api/lead.js` once `hello@` works, if you want it gone.
+The earlier delivery check confirmed receipt of the general project form’s
+direct copy. E-commerce requests go only to `hello@violacreative.com`.
+The consultation form shows a confirmation after the provider accepts a
+request and keeps the form available if submission fails.
 
 ## Not built, because it needs a decision or real content
 
-**7. Privacy page.** The notice describes inquiries and the optional email
-series separately. Keep it out of the sitemap pending review of the entity,
+**7. Privacy page.** The consultation form is for project inquiries only.
+Keep the notice out of the sitemap pending review of the entity,
 jurisdiction and retention policy. Use only a business mailing address approved
 for public use in commercial messages.
 

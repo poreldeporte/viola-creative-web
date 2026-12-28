@@ -81,12 +81,8 @@ module.exports = async function handler(req, res) {
 
   // Record the request in the studio inbox. A form submission never enrolls a contact.
   const title = commerce ? 'E-commerce consultation' : 'New project enquiry';
-  const series = body.series === 'commerce-v1'
-    ? 'Requested · /ecommerce · commerce-v1 · ' + new Date().toISOString()
-    : 'Not requested';
   const rows = commerce ? [
     ['Name', name], ['Email', email], ['Store', clean(body.store, 300) || '—'],
-    ['Five-email series', series],
   ] : [
     ['Name', name], ['Email', email], ['Company', company || '—'],
     ['Timeline', timeline || '—'],

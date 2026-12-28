@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const lead = require('../api/lead');
 
-test('consultations only notify the studio and record an explicit series request', async (t) => {
+test('consultations only notify the studio and ignore legacy signup fields', async (t) => {
   const sent = [];
   t.mock.method(global, 'fetch', async (url, { body }) => {
     assert.equal(url, 'https://api.resend.com/emails');
@@ -23,22 +23,20 @@ test('consultations only notify the studio and record an explicit series request
   };
 
   process.env.VERCEL_ENV = 'preview';
-  await post({ series: 'commerce-v1' }, 403);
+  await post({}, 403);
   process.env.VERCEL_ENV = 'production';
   await post({ brief: ' ' }, 400);
   assert.equal(sent.length, 0);
 
   await post({}, 200);
-  await post({ series: 'false' }, 200);
   await post({ series: 'commerce-v1' }, 200);
-  assert.equal(sent.length, 3);
+  assert.equal(sent.length, 2);
   for (const notification of sent) {
     assert.deepEqual(notification.to, ['hello@violacreative.com']);
     assert.equal(notification.cc, undefined);
     assert.equal(notification.reply_to, form.email);
     assert.match(notification.html, /&lt;inventory&gt;/);
+    assert.match(notification.text, /Store: store\.example/);
+    assert.doesNotMatch(notification.text + notification.html, /series|commerce-v1/i);
   }
-  assert.match(sent[0].text, /Five-email series: Not requested/);
-  assert.match(sent[1].text, /Five-email series: Not requested/);
-  assert.match(sent[2].text, /Requested · \/ecommerce · commerce-v1 · \d{4}-/);
 });
